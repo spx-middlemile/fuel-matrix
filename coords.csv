@@ -492,6 +492,7 @@ Indang Hub,SOL,C-728-IDH-,LM Node,GMA,"Purok 2, Brgy. Mataas na Lupa, Indang, Ca
 Infanta Hub,SOL,C-320-IFN-,LM Node,LUZ,"Brgy. Comon, Infanta Quezon",2711,2711,,14.740027,121.644465
 Ipil Hub,MIN,S-105-IPL-,LM Node,MIN,Purok Airways Sanito Ipil Zamboanga Sibugay Province,318,318,,7.777513,122.599714
 Iriga Hub,SOL,Q-153-IRI-,LM Node,LUZ,Zone 5 Doña Leonila St. San Juan Iriga City Camarines Sur 4431			,1251,1251,,13.421001,123.420404
+Irisan Extension Hub,NOL,O-784-IEH-,LM Node,LUZ,"REL Bldg. Asin Rd. San Luis Village, Baguio City",6817,6817,,16.390774,120.573167
 Irisan Hub,NOL,O-249-IRS-,LM Node,LUZ,"PUROK 4, ASIN RD. SAN LUIS VILLAGE BARANGAY, BAGUIO CITY",1956,1956,,16.406027,120.57632
 Irosin Hub,SOL,Q-497-RSN-,LM Node,LUZ,"84 Maharlika Hwy, Irosin, Sorsogon",3751,3751,,12.703331,124.02853
 Isabela - Aurora Hub,NOL,P-450-SBR-,LM Node,LUZ,"Bacarra Street, San Juan, Aurora, Isabela",3539,3539,,16.990296,121.637627
@@ -825,6 +826,7 @@ MB Malungon Hub,MIN,X-317-GSL-MLG-mob-,LM Node,MIN,"Malalag Cogon, Malungon, Sar
 MB Mambajao Hub,MIN,M-156-GNG-MMB-mob-,LM Node,MIN,"7P37+XH5 Mambajao, Camiguin, Philippines",2693,2693,,9.2549,124.714
 MB Manabo Hub,NOL,O-283-BGD-DRT-mob-,LM Node,LUZ,"Ayyeng, Manabo, Abra",3836,3836,,17.4323,120.706
 MB Manapla Hub,VIS,D-078-CDZ-MNP-mob-,LM Node,VIS,"W4RH+65J Manapla, Negros Occidental",3389,3389,,10.940577,123.127904
+MB Mandamo Agusan Del Norte Hub,MIN,M-097-BUT-MNM-mob-,LM Node,MIN,"Salvacion, Butuan City, Agusan del Norte",6818,6818,,8.880769,125.582342
 MB Mandaon Hub,SOL,C-435-TBO-MND-mob-,LM Node,LUZ,"78WQ+9XX Mandaon, Masbate",2635,2635,,12.296,123.34
 MB Mandaon Hub (mb),SOL,C-435-TBO-MND-mob-,LM Node,LUZ,"78WQ+9XX Mandaon, Masbate",3426,3426,,12.296,123.34
 MB Mandug Hub,MIN,I-361-BHN-MNH-mob-,LM Node,MIN,"5H4G+X6P Davao City, Davao del Sur",5561,5561,,7.158483,125.575468
@@ -1781,6 +1783,7 @@ Pasay Hub,NCR,AD-286-PSY-,LM Node,MM,"Isla Cargo Center, NAIA Avenue, Sto. Nino,
 Pasig Dark Store,NCR,Pasig Dark Store,SC Node,MM,"Pasig C5 Warehouse Site, H3FF+P82, Eulogio Rodriguez Jr. Ave, Pasig, Metro Manila",5766,5766,,14.574377,121.073265
 Pasig Hub,NCR,AD-008-PSG-,LM Node,MM,"8497 Sandoval Ave. Pinagbuhatan, Pasig City",18,18,,14.551745,121.097157
 Pasig-Rosario Hub,NCR,AD-152-PSG-ROS-,LM Node,MM,"18 Alfonso Street, Rosario, Pasig City",1242,1242,,14.590964,121.094153
+Pasong Kawayan Hub,SOL,C-785-PKH-,LM Node,GMA,"Pasong Kawayan 1, General Trias, Cavite",6819,6819,,14.348752,120.881227
 Pasong Tamo Hub,NCR,U-758-PST-,LM Node,MM,"027 San Miguel Rd, Quezon City",6696,6696,,14.676883,121.045336
 Passi Hub,VIS,E-094-PSI-,LM Node,VIS,Beside Refuel Gasoline Station Gines Viejo Passi City Iloilo,380,380,,11.120629,122.621784
 Pateros Dark Store,NCR,Pateros Dark Store,SC Node,MM,"47 Maestrang Pinang St, Brgy. Ligid-Tipas, Taguig City",6095,6095,,14.544988,121.077759
@@ -1893,6 +1896,7 @@ San Antonio NE Hub,NOL,AE-682-SAN-,LM Node,LUZ,"Brgy. San Mariano, San Antonio, 
 San Antonio-Zambales Hub,NOL,AE-771-SAZ-,LM Node,LUZ,"Purok 7, Sitio Loong, Brgy Luna, San Antonio, Zambales",6789,6789,,14.96037,120.11488
 San Carlos Hub,VIS,D-095-SCC-,LM Node,VIS,"National Highway CL Ledesma Avenue, Brgy. II San Carlos City",578,578,,10.483179,123.413417
 San Carlos-San Juan Hub,NOL,B-552-SCJ-,LM Node,LUZ,"Dr. Martin Posadas Ave., San Juan, San Carlos City, Pangasinan",4656,4656,,15.917808,120.333238
+San Dionisio Hub,NCR,AD-782-SDN-,LM Node,MM,Lot 1 gate 3 corner old Kabihasnan Ninoy Aquino ave. Brgy San Dionisio Sucat Parañaque City,6815,6815,,14.488601,120.99109
 San Fabian Hub,NOL,AE-490-SFB-,LM Node,LUZ,"Bantayan Briged, Tempra Guilig, San Fabian, Pangasinan",3737,3737,,16.123046,120.410137
 San Felipe Hub,NOL,AE-335-SFP-,LM Node,LUZ,"Sitio Caarosipan, Brgy. Manglicmot San Felipe zambales",2742,2742,,15.048827,120.07291
 San Fernando Hub,NOL,B-195-SNF-,LM Node,LUZ,"SPX SAN FERNANDO HUB, Gate 2 Warehouse, 2 Baliti Road, San Fernando, Pampanga",1637,1637,,15.10587,120.6252
@@ -1922,6 +1926,7 @@ San Pascual-Batangas Hub,SOL,C-735-BSP-,LM Node,LUZ,"Brgy. Pook ni Banal, San Pa
 San Pedro Hub,SOL,AD-145-SPD-,LM Node,GMA,0741 Serv2 Villaricardo Magsaysay Rd. Brgy San Antonio San Pedro Laguna,1201,1201,,14.357895,121.026109
 San Rafael Hub,NOL,B-064-SNR-,LM Node,GMA,Purok 3 Brgy. Sampaloc San Rafael Bulacan,63,63,,14.986569,120.933209
 San Roque Hub,SOL,C-032-SRQ-,LM Node,LUZ,"National Highway, barangay Bagong sikat near at the back of Suzuki Motors",597,597,,12.371603,121.060056
+San Roque-Tarlac Hub,NOL,B-783-STH-,LM Node,LUZ,Paradise Subd. Mc Arthur Highway Brgy. San Roque Tarlac City,6816,6816,,15.47995,120.597569
 San Simon Hub,NOL,B-538-SSM-,LM Node,LUZ,"Quezon Road, Brgy. San Isidro, San Simon, Pampanga",4554,4554,,15.007715,120.748944
 Sanchez-Mira Hub,NOL,Z-355-SZM-,LM Node,LUZ,"Pukkel, Maharlika Highway, Callungan, Sanchez Mira, Cagayan, Philippines",2823,2823,,18.574917,121.215778
 Santa Ana Hub,NOL,A-218-STN-,LM Node,LUZ,"Centro Poblacion, Santa Ana, Cagayan",1797,1797,,18.459876,122.142987
