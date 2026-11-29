@@ -6756,14 +6756,14 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Zone-Dasma HubSOC 5,Zone-Dasma Hub,SOC 5,GMA,SOL,GMA SOL,,35,4,4,5,9,18,6,,35,2,2,2,2,3,2,,6,6,7,11,21,8
 1,Darangan HubSOC 5,Darangan Hub,SOC 5,GMA,SOL,GMA SOL,,58,7,7,8,15,29,11,,58,2,2,2,2,3,2,,9,9,10,17,32,13
 1,SOC 5Upper GMA Hub,SOC 5,Upper GMA Hub,GMA,SOL,GMA SOL,,23,3,3,3,6,12,4,,23,2,2,2,2,3,2,,5,5,5,8,15,6
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Paradahan-Tanza HubSOC 5,Paradahan-Tanza Hub,SOC 5,GMA,SOL,GMA SOL,,53,7,7,8,13,27,10,,53,2,2,2,2,3,2,,9,9,10,15,30,12
+1,Balibago HubBalibago Dark Store,Balibago Hub,Balibago Dark Store,GMA,SOL,GMA SOL,,0,0,0,0,0,0,0,,0,,,,,,,,0,0,0,0,0,0
+1,Tunasan HubTunasan Dark Store,Tunasan Hub,Tunasan Dark Store,MM,NCR,MM,,0,0,0,0,0,0,0,,0,,,,,,,,0,0,0,0,0,0
+1,Tunasan Dark StoreSOC 5 Parking,Tunasan Dark Store,SOC 5 Parking,GMA,SOL,GMA SOL,,24,3,3,3,6,12,4,,24,2,2,2,2,3,2,,5,5,5,8,15,6
+1,Las Pinas HubLas Pinas Dark Store,Las Pinas Hub,Las Pinas Dark Store,MM,NCR,MM,,0,0,0,0,0,0,0,,0,,,,,,,,0,0,0,0,0,0
+1,SOC 11Alfonso Hub,SOC 11,Alfonso Hub,GMA,SOL,GMA SOL,,49,6,6,7,12,25,9,,49,2,2,2,2,3,2,,8,8,9,14,28,11
+1,Alfonso HubSOC 11,Alfonso Hub,SOC 11,GMA,SOL,GMA SOL,,49,6,6,7,12,25,9,,49,2,2,2,2,3,2,,8,8,9,14,28,11
+1,OP Calzada Taguig HubSOC 11,OP Calzada Taguig Hub,SOC 11,GMA,SOL,GMA SOL,,43,5,5,6,11,22,8,,43,2,2,2,2,3,2,,7,7,8,13,25,10
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
