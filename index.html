@@ -1148,7 +1148,7 @@ function makeRow(k,n){
     '<ul class="list" id="ls'+k+'" role="listbox"></ul>';
   f.querySelector(".inwrap").appendChild(f.querySelector("ul"));
   const cr=document.createElement("div"); cr.className="coordrow";
-  cr.innerHTML='<input type="text" class="coord" inputmode="decimal" autocomplete="off" spellcheck="false" aria-label="Lat, Long ng '+lab+'" placeholder="Lat, Long (hal. 14.5995, 120.9842)"><div class="chint"></div>';
+  cr.innerHTML='<input type="text" class="coord" inputmode="decimal" autocomplete="off" spellcheck="false" aria-label="Lat, Long ng '+lab+'" placeholder="Lat, Long (e.g., 14.5995, 120.9842)"><div class="chint"></div>';
   f.appendChild(cr);
   const coordIn=cr.querySelector(".coord"), chint=cr.querySelector(".chint");
   coordIn.value=llTxt(rc[k]);
@@ -1405,7 +1405,7 @@ function updateAutoMap(){
 }
 function updateCore(){
   const res=$("result");
-  if(!lease){ res.innerHTML='<p class="empty">Pumili muna ng Wet lease o Dry lease.</p>'; lastSummary=""; matrixKm=0; return; }
+  if(!lease){ res.innerHTML='<p class="empty">Select Wet Lease or Dry Lease first.</p>'; lastSummary=""; matrixKm=0; return; }
   if(!region){ res.innerHTML='<p class="empty">Select either Intraluzon or IIS / VIS / MIN first to display the Origin and Destination fields.</p>'; lastSummary=""; matrixKm=0; return; }
   const vehicles = lease==="wet" ? WET_V : DRY_V;
   const cls = lease==="wet" ? "wet" : "dry";
