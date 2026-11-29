@@ -847,7 +847,7 @@ footer{margin-top:8px;color:var(--muted);font-size:.8rem}
 <body>
 <main>
   <h1>Fuel Matrix</h1>
-  <p class="sub">Ilagay ang mga stop ayon sa pagkakasunod-sunod ng biyahe.</p>
+  <p class="sub">Enter stops in order.</p>
 
   <div id="tabFuel">
   <div class="layout">
@@ -857,7 +857,7 @@ footer{margin-top:8px;color:var(--muted);font-size:.8rem}
       <button type="button" class="dry" id="bDry" aria-pressed="false">Dry lease</button>
     </div>
     <div id="regWrap" hidden>
-    <p class="seglabel">Saan ang biyahe?</p>
+    <p class="seglabel">Trip type?</p>
     <div class="seg" id="regSeg" role="group" aria-label="Region">
       <button type="button" class="reg" id="bIntra" aria-pressed="false">Intraluzon</button>
       <button type="button" class="reg" id="bIsl" aria-pressed="false">IIS / VIS / MIN</button>
@@ -1406,7 +1406,7 @@ function updateAutoMap(){
 function updateCore(){
   const res=$("result");
   if(!lease){ res.innerHTML='<p class="empty">Pumili muna ng Wet lease o Dry lease.</p>'; lastSummary=""; matrixKm=0; return; }
-  if(!region){ res.innerHTML='<p class="empty">Pumili muna kung Intraluzon o IIS / VIS / MIN para lumabas ang origin at destination.</p>'; lastSummary=""; matrixKm=0; return; }
+  if(!region){ res.innerHTML='<p class="empty">Select either Intraluzon or IIS / VIS / MIN first to display the Origin and Destination fields.</p>'; lastSummary=""; matrixKm=0; return; }
   const vehicles = lease==="wet" ? WET_V : DRY_V;
   const cls = lease==="wet" ? "wet" : "dry";
   const legs=[];
