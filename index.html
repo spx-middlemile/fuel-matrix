@@ -1260,7 +1260,7 @@ function geoLine(L){
   if(sl>0.5 && mk<sl*0.95) flag='<span class="flag">Mas maikli ang matrix km kaysa straight-line. I-check ang coordinates o ang matrix.</span>';
   else if(sl>0.5 && mk>sl*2.5) flag='<span class="flag">Mas mahaba nang malaki ang matrix km kaysa straight-line. I-check kung tama ang coordinates.</span>';
   return '<div class="geo">'+
-    '<a target="_blank" rel="noopener" href="'+esc(dirUrl([A,B]))+'">Tingnan ang leg na ito sa Google Maps</a>'+flag+'</div>';
+    '<a target="_blank" rel="noopener" href="'+esc(dirUrl([A,B]))+'">View this leg on Google Maps</a>'+flag+'</div>';
 }
 function updateRegHint(){
   const h=$("regHint"); if(!h) return;
