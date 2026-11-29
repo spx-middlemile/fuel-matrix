@@ -1143,8 +1143,8 @@ function makeRow(k,n){
   f.innerHTML =
     '<div class="lblrow"><label for="in'+k+'">'+lab+'</label>'+
     (n>2?'<button type="button" class="rm" aria-label="Alisin ang '+lab+'">Alisin</button>':'')+'</div>'+
-    '<div class="inwrap"><input type="text" id="in'+k+'" autocomplete="off" autocapitalize="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="ls'+k+'" aria-autocomplete="list" placeholder="'+(k===0?"Mag-type ng origin, hal. SOC 5":"Mag-type ng susunod na stop")+'">'+
-    '<button type="button" class="clear" aria-label="Burahin ang '+lab+'">×</button></div>'+
+    '<div class="inwrap"><input type="text" id="in'+k+'" autocomplete="off" autocapitalize="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="ls'+k+'" aria-autocomplete="list" placeholder="'+(k===0?"Enter origin (e.g., SOC 5).":"Enter next stop")+'">'+
+    '<button type="button" class="clear" aria-label="Clear '+lab+'">×</button></div>'+
     '<ul class="list" id="ls'+k+'" role="listbox"></ul>';
   f.querySelector(".inwrap").appendChild(f.querySelector("ul"));
   const cr=document.createElement("div"); cr.className="coordrow";
