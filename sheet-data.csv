@@ -6764,15 +6764,15 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 11Alfonso Hub,SOC 11,Alfonso Hub,GMA,SOL,GMA SOL,,49,6,6,7,12,25,9,,49,2,2,2,2,3,2,,8,8,9,14,28,11
 1,Alfonso HubSOC 11,Alfonso Hub,SOC 11,GMA,SOL,GMA SOL,,49,6,6,7,12,25,9,,49,2,2,2,2,3,2,,8,8,9,14,28,11
 1,OP Calzada Taguig HubSOC 11,OP Calzada Taguig Hub,SOC 11,GMA,SOL,GMA SOL,,43,5,5,6,11,22,8,,43,2,2,2,2,3,2,,7,7,8,13,25,10
+1,IM-WarehouseBiclatan Hub,IM-Warehouse,Biclatan Hub,GMA,SOL,GMA SOL,,38,5,5,5,10,19,7,,38,,,,,,,,5,5,5,10,19,7
+1,Naic HubImus Hub,Naic Hub,Imus Hub,GMA,SOL,GMA SOL,,32,4,4,5,8,16,6,,32,,,,,,,,4,4,5,8,16,6
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-1,IISIIS,IIS,IIS,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,VIS /MINVIS /MIN,VIS /MIN,VIS /MIN,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 1,SOC 8Iloilo DC,SOC 8,Iloilo DC,VIS,VIS,VIS,,456,57,57,65,114,228,83,,456,2,2,2,2,3,2,,59,59,67,116,231,85
 1,Iloilo DCSOC 8,Iloilo DC,SOC 8,GMA,SOL,GMA SOL,,456,57,57,65,114,228,83,,456,2,2,2,2,3,2,,59,59,67,116,231,85
 1,Iloilo DCSOC 8 Parking,Iloilo DC,SOC 8 Parking,GMA,SOL,GMA SOL,,456,57,57,65,114,228,83,,456,2,2,2,2,3,2,,59,59,67,116,231,85
