@@ -1416,7 +1416,7 @@ function updateCore(){
     legs.push({n:k+1,a,b,r:okReg?pair.get(a+"|"+b):undefined, rev:pair.get(b+"|"+a), wrong:!okReg});
   }
   if(!legs.length){
-    res.innerHTML='<p class="empty">Pumili ng origin at destination para lumabas ang resulta.</p>'; lastSummary=""; return;
+    res.innerHTML='<p class="empty">Select an origin and destination to view the results.</p>'; lastSummary=""; return;
   }
   let km=0, tot=vehicles.map(()=>0), found=0;
   for(const L of legs){
