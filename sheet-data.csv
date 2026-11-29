@@ -6775,6 +6775,12 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Darangan HubBinangonan Hub,Darangan Hub,Binangonan Hub,GMA,NCR,MM/GMA,,3,0,0,0,1,2,1,,3,,,,,,,,0,0,0,1,2,1
 1,San Antonio-Zambales HubCastillejos Hub,San Antonio-Zambales Hub,Castillejos Hub,LUZ,NOL,FAR NOL,,13,2,2,2,3,7,2,,13,,,,,,,,2,2,2,3,7,2
 1,Baliwag-San Roque HubSOC 6,Baliwag-San Roque Hub,SOC 6,GMA,NOL,GMA NOL,,37,5,5,5,9,19,7,,37,2,2,2,2,3,2,,7,7,7,11,22,9
+1,Market-Santa Rosa HubSOC 11,Market-Santa Rosa Hub,SOC 11,GMA,SOL,GMA SOL,,16,2,2,2,4,8,3,,16,2,2,2,2,3,2,,4,4,4,6,11,5
+1,OP Sampaga Batangas City HubOP Bauan Batangas Hub,OP Sampaga Batangas City Hub,OP Bauan Batangas Hub,LUZ,SOL,FAR SOL,,28,4,4,4,7,14,5,,28,,,,,,,,4,4,4,7,14,5
+1,OP Bauan Batangas HubBatangas-Bolbok Hub,OP Bauan Batangas Hub,Batangas-Bolbok Hub,LUZ,SOL,FAR SOL,,14,2,2,2,4,7,3,,14,,,,,,,,2,2,2,4,7,3
+1,SOC 5Tayabas Hub,SOC 5,Tayabas Hub,LUZ,SOL,FAR SOL,,88,11,11,13,22,44,16,,88,2,2,2,2,3,2,,13,13,15,24,47,18
+1,Tayabas HubMFM Laguna,Tayabas Hub,MFM Laguna,GMA,SOL,GMA SOL,,89,11,11,13,22,45,16,,89,,,,,,,,11,11,13,22,45,16
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
@@ -6924,7 +6930,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Mamburao HubSOC 5 Parking,Mamburao Hub,SOC 5 Parking,GMA,SOL,GMA SOL,,360,45,45,51,90,180,65,,360,2,2,2,2,3,2,,47,47,53,92,183,67
 1,Victoria HubSocorro Hub,Victoria Hub,Socorro Hub,LUZ,SOL,FAR SOL,,28,4,4,4,7,14,5,,28,2,2,2,2,3,2,,6,6,6,9,17,7
 1,Socorro HubPinamalayan Hub,Socorro Hub,Pinamalayan Hub,LUZ,SOL,FAR SOL,,8,1,1,1,2,4,1,,8,2,2,2,2,3,2,,3,3,3,4,7,3
-1,SOC 5Mamburao Hub,SOC 5,Mamburao Hub,LUZ,SOL,FAR SOL,,#N/A (Did not find value 'SOC 5Mamburao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 5Mamburao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 5Mamburao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 5Mamburao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 5Mamburao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 5Mamburao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 5Mamburao Hub' in XLOOKUP evaluation.),,#N/A (Did not find value 'SOC 5Mamburao Hub' in XLOOKUP evaluation.),2,2,2,2,3,2,,#N/A (Did not find value 'SOC 5Mamburao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 5Mamburao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 5Mamburao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 5Mamburao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 5Mamburao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 5Mamburao Hub' in XLOOKUP evaluation.)
+1,SOC 5Mamburao Hub,SOC 5,Mamburao Hub,LUZ,SOL,FAR SOL,,99,12,12,14,25,50,18,,99,2,2,2,2,3,2,,14,14,16,27,53,20
 1,Tangkalan HubSablayan Hub,Tangkalan Hub,Sablayan Hub,LUZ,SOL,FAR SOL,,81,10,10,12,20,41,15,,81,,,,,,,,10,10,12,20,41,15
 1,Sablayan HubSOC 5 Parking,Sablayan Hub,SOC 5 Parking,GMA,SOL,GMA SOL,,226,28,28,32,57,113,41,,226,2,2,2,2,3,2,,30,30,34,59,116,43
 1,Calapan HubBaco Hub,Calapan Hub,Baco Hub,LUZ,SOL,FAR SOL,,6,1,1,1,2,3,1,,6,,,,,,,,1,1,1,2,3,1
