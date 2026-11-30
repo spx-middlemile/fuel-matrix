@@ -6780,6 +6780,16 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,OP Bauan Batangas HubBatangas-Bolbok Hub,OP Bauan Batangas Hub,Batangas-Bolbok Hub,LUZ,SOL,FAR SOL,,14,2,2,2,4,7,3,,14,,,,,,,,2,2,2,4,7,3
 1,SOC 5Tayabas Hub,SOC 5,Tayabas Hub,LUZ,SOL,FAR SOL,,88,11,11,13,22,44,16,,88,2,2,2,2,3,2,,13,13,15,24,47,18
 1,Tayabas HubMFM Laguna,Tayabas Hub,MFM Laguna,GMA,SOL,GMA SOL,,89,11,11,13,22,45,16,,89,,,,,,,,11,11,13,22,45,16
+1,Cabanatuan HubIbabao-Bana Hub,Cabanatuan Hub,Ibabao-Bana Hub,LUZ,NOL,FAR NOL,,10,1,1,1,3,5,2,,10,,,,,,,,1,1,1,3,5,2
+1,Ibabao-Bana HubSOC 9 Parking,Ibabao-Bana Hub,SOC 9 Parking,GMA,NOL,GMA NOL,,71,9,9,10,18,36,13,,71,2,2,2,2,3,2,,11,11,12,20,39,15
+1,Dona Felicidad HubSOC 6,Dona Felicidad Hub,SOC 6,GMA,NOL,GMA NOL,,23,3,3,3,6,12,4,,23,2,2,2,2,3,2,,5,5,5,8,15,6
+1,SOC 6OP Norzagaray Bulacan Hub,SOC 6,OP Norzagaray Bulacan Hub,GMA,NOL,GMA NOL,,25,3,3,4,6,13,5,,25,2,2,2,2,3,2,,5,5,6,8,16,7
+1,SP Concepcion HubSOC 11,SP Concepcion Hub,SOC 11,GMA,SOL,GMA SOL,,40,5,5,6,10,20,7,,40,2,2,2,2,3,2,,7,7,8,12,23,9
+1,SOC 11Imus Hub,SOC 11,Imus Hub,GMA,SOL,GMA SOL,,36,5,5,5,9,18,7,,36,2,2,2,2,3,2,,7,7,7,11,21,9
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
