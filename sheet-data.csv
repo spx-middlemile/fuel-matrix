@@ -2174,7 +2174,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Morong Rizal HubMabitac Laguna Hub,Morong Rizal Hub,Mabitac Laguna Hub,GMA,SOL,GMA SOL,,31,4,4,4,8,16,6,,31,,,,,,,,4,4,4,8,16,6
 1,Batasan HubMid QC Hub,Batasan Hub,Mid QC Hub,MM,NCR,MM,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
 1,Bagac HubPilar Hub,Bagac Hub,Pilar Hub,LUZ,NOL,FAR NOL,,24,3,3,3,6,12,4,,24,,,,,,,,3,3,3,6,12,4
-1,Limay HubMFM Guiguinto,Limay Hub,MFM Guiguinto,GMA,NOL,GMA NOL,,135,17,17,19,34,68,25,,135,,,,,,,,17,17,19,34,68,25
+1,Limay HubMFM Guiguinto,Limay Hub,MFM Guiguinto,GMA,NOL,GMA NOL,,137,17,17,20,34,69,25,,137,,,,,,,,17,17,20,34,69,25
 1,Mariveles HubMFM Guiguinto,Mariveles Hub,MFM Guiguinto,GMA,NOL,GMA NOL,,152,19,19,22,38,76,28,,152,,,,,,,,19,19,22,38,76,28
 1,Matatalaib-Tarlac HubMFM Guiguinto,Matatalaib-Tarlac Hub,MFM Guiguinto,GMA,NOL,GMA NOL,,96,12,12,14,24,48,17,,96,,,,,,,,12,12,14,24,48,17
 1,Arayat HubMFM Guiguinto,Arayat Hub,MFM Guiguinto,GMA,NOL,GMA NOL,,49,6,6,7,12,25,9,,49,,,,,,,,6,6,7,12,25,9
@@ -6739,7 +6739,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,North Tanza HubParadahan-Tanza Hub,North Tanza Hub,Paradahan-Tanza Hub,GMA,SOL,GMA SOL,,5,1,1,1,1,3,1,,5,,,,,,,,1,1,1,1,3,1
 1,Paradahan-Tanza HubSOC 5 Parking,Paradahan-Tanza Hub,SOC 5 Parking,GMA,SOL,GMA SOL,,53,7,7,8,13,27,10,,53,2,2,2,2,3,2,,9,9,10,15,30,12
 1,Alfonso HubOP Nasugbu Batangas Hub,Alfonso Hub,OP Nasugbu Batangas Hub,LUZ,SOL,FAR SOL,,22,3,3,3,6,11,4,,22,,,,,,,,3,3,3,6,11,4
-1,Balayan HubCalatagan Hub,Balayan Hub,Calatagan Hub,LUZ,SOL,FAR SOL,,20,3,3,3,5,10,4,,20,,,,,,,,3,3,3,5,10,4
+1,Balayan HubCalatagan Hub,Balayan Hub,Calatagan Hub,LUZ,SOL,FAR SOL,,21,3,3,3,5,11,4,,21,,,,,,,,3,3,3,5,11,4
 1,Tayabas HubSOC 5,Tayabas Hub,SOC 5,GMA,SOL,GMA SOL,,88,11,11,13,22,44,16,,88,2,2,2,2,3,2,,13,13,15,24,47,18
 1,Deparo HubBagumbong Hub,Deparo Hub,Bagumbong Hub,MM,NCR,MM,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
 1,Highway 2000 HubSOC 5 Parking,Highway 2000 Hub,SOC 5 Parking,GMA,SOL,GMA SOL,,49,6,6,7,12,25,9,,49,2,2,2,2,3,2,,8,8,9,14,28,11
@@ -6798,14 +6798,14 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 6San Roque-Tarlac Hub,SOC 6,San Roque-Tarlac Hub,LUZ,NOL,FAR NOL,,106,13,13,15,27,53,19,,106,2,2,2,2,3,2,,15,15,17,29,56,21
 1,San Roque-Tarlac HubSOC 6 Parking,San Roque-Tarlac Hub,SOC 6 Parking,GMA,NOL,GMA NOL,,106,13,13,15,27,53,19,,106,2,2,2,2,3,2,,15,15,17,29,56,21
 1,Upper GMA HubSOC 5,Upper GMA Hub,SOC 5,GMA,SOL,GMA SOL,,23,3,3,3,6,12,4,,23,2,2,2,2,3,2,,5,5,5,8,15,6
-1,Ibabao-Bana HubCabanatuan Hub,Ibabao-Bana Hub,Cabanatuan Hub,LUZ,NOL,FAR NOL,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-1,Pasong Tamo HubSOC 6,Pasong Tamo Hub,SOC 6,GMA,NOL,GMA NOL,,,0,0,0,0,0,0,,,2,2,2,2,3,2,,2,2,2,2,3,2
-1,Calumpang HubSariaya Hub,Calumpang Hub,Sariaya Hub,LUZ,SOL,FAR SOL,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Ibabao-Bana HubCabanatuan Hub,Ibabao-Bana Hub,Cabanatuan Hub,LUZ,NOL,FAR NOL,,10,1,1,1,3,5,2,,10,,,,,,,,1,1,1,3,5,2
+1,Pasong Tamo HubSOC 6,Pasong Tamo Hub,SOC 6,GMA,NOL,GMA NOL,,20,3,3,3,5,10,4,,20,2,2,2,2,3,2,,5,5,5,7,13,6
+1,Calumpang HubSariaya Hub,Calumpang Hub,Sariaya Hub,LUZ,SOL,FAR SOL,,6,1,1,1,2,3,1,,6,,,,,,,,1,1,1,2,3,1
+1,SOC 9 ParkingIbabao-Bana Hub,SOC 9 Parking,Ibabao-Bana Hub,LUZ,NOL,FAR NOL,,71,9,9,10,18,36,13,,71,2,2,2,2,3,2,,11,11,12,20,39,15
+1,Ibabao-Bana HubMFM Pulilan,Ibabao-Bana Hub,MFM Pulilan,GMA,NOL,GMA NOL,,78,10,10,11,20,39,14,,78,,,,,,,,10,10,11,20,39,14
+1,Calatagan HubBalayan Hub,Calatagan Hub,Balayan Hub,LUZ,SOL,FAR SOL,,21,3,3,3,5,11,4,,21,,,,,,,,3,3,3,5,11,4
+1,OP Bauan Batangas HubPallocan Hub,OP Bauan Batangas Hub,Pallocan Hub,LUZ,SOL,FAR SOL,,26,3,3,4,7,13,5,,26,,,,,,,,3,3,4,7,13,5
+1,OP Norzagaray Bulacan HubSOC 6,OP Norzagaray Bulacan Hub,SOC 6,GMA,NOL,GMA NOL,,25,3,3,4,6,13,5,,25,2,2,2,2,3,2,,5,5,6,8,16,7
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
