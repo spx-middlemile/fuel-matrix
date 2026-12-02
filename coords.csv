@@ -1118,7 +1118,7 @@ Marcelo Green Hub,NCR,AD-519-MRG-,LM Node,MM,"Armela Compound Rd, Marcelo Green,
 Maribojoc Hub,VIS,F-764-MRJ-,LM Node,VIS,"F. Resonable, Brgy. Punsod, Maribojoc, Bohol",6778,6778,,9.742583,123.855634,
 Marikina Hub,NCR,AD-005-MKN-,LM Node,MM,"Manila Bay Spinning Mills Inc. Compound 107 Lopez Jaena St. Tanong, Marikina",19,19,,14.636181,121.089359,MM
 Marilao Hub,NOL,B-056-MRL-,LM Node,GMA,Guillermo Compound Sta Rosa Uno Marilao Bulacan,520,520,,14.771437,120.965119,GMA NOL
-Marilao-Abangan Hub,NOL,B-779-MAH-,LM Node,GMA,"Sandico St. Abangan Sur, Marilao Bulacan",6812,6812,,14.760918,120.944957,
+Marilao-Abangan Hub,NOL,B-779-MAH-,LM Node,GMA,"Sandico St. Abangan Sur, Marilao Bulacan",6812,6812,,14.760918,120.944957,GMA NOL
 Marinduque Hub,SOL,C-185-MDQ-,LM Node,LUZ,"Sitio Highway Brgy. Landy, Sta. Cruz Marinduque 4902",1589,1589,,13.491173,121.99825,IIS SOL
 Mariveles Hub,NOL,AE-057-MAR-,LM Node,LUZ,"Maharlika Hi-way #4 , Mt. View Freeport, Alas-asin, Mariveles, Bataan			",34,34,,14.458483,120.549799,FAR NOL
 Market-Santa Rosa Hub,SOL,AD-753-MSR-,LM Node,GMA,"Tatlong Hari Street Brgy. Market Area, City of Santa Rosa, 4026 Laguna",6681,6681,,14.3234,121.111726,GMA SOL
@@ -1767,7 +1767,7 @@ Pampanga Hub,NOL,B-058-PMP-,LM Node,LUZ,"Neo Art Compound, Sitio Cubul Sapalibut
 Panabo Hub,MIN,I-263-PNB-,LM Node,MIN,"Paman street, Purok 1 Salvacion Panabo City",2240,2240,,7.315889,125.690194,MIN
 Pandacan Hub,NCR,AD-473-PDC-,LM Node,MM,"2968, Lorenzo Dela Paz, Pandacan Manila",3630,3630,,14.591544,121.014098,MM
 Pandi Hub,NOL,B-240-PAN-,LM Node,GMA,"Purok 4 Cupang- masagana road Cupang, Pandi, Bulacan",1879,1879,,14.89709,120.93803,GMA NOL
-Pandi-Batia Hub,NOL,B-765-PBA-,LM Node,GMA,"W1-B, Batia, Bocaue, Bulacan",6779,6779,,14.831355,120.942992,
+Pandi-Batia Hub,NOL,B-765-PBA-,LM Node,GMA,"W1-B, Batia, Bocaue, Bulacan",6779,6779,,14.831355,120.942992,GMA NOL
 Pangasinan DC,NOL,PGN DC-06,RC Node,LUZ,"Carmen East, Rosales, 2441, Pangasinan",3363,3363,,15.876167,120.605177,FAR NOL
 Pangasinan-San Carlos Hub,NOL,B-159-PNG-SCC-,LM Node,LUZ,"San Carlos-Calasiao Road, Manzon, San Carlos City 2420",1299,1299,,15.947963,120.346883,FAR NOL
 Panglao Hub,VIS,F-168-PNL-,LM Node,VIS,"Jet8Wave Bldg. Purok 1 National Highway, Bilisan, Panglao, Bohol",1468,1468,,9.588183,123.770238,VIS
@@ -1896,7 +1896,7 @@ San Antonio NE Hub,NOL,AE-682-SAN-,LM Node,LUZ,"Brgy. San Mariano, San Antonio, 
 San Antonio-Zambales Hub,NOL,AE-771-SAZ-,LM Node,LUZ,"Purok 7, Sitio Loong, Brgy Luna, San Antonio, Zambales",6789,6789,,14.96037,120.11488,FAR NOL
 San Carlos Hub,VIS,D-095-SCC-,LM Node,VIS,"National Highway CL Ledesma Avenue, Brgy. II San Carlos City",578,578,,10.483179,123.413417,VIS
 San Carlos-San Juan Hub,NOL,B-552-SCJ-,LM Node,LUZ,"Dr. Martin Posadas Ave., San Juan, San Carlos City, Pangasinan",4656,4656,,15.917808,120.333238,FAR NOL
-San Dionisio Hub,NCR,AD-782-SDN-,LM Node,MM,Lot 1 gate 3 corner old Kabihasnan Ninoy Aquino ave. Brgy San Dionisio Sucat Parañaque City,6815,6815,,14.488601,120.99109,
+San Dionisio Hub,NCR,AD-782-SDN-,LM Node,MM,Lot 1 gate 3 corner old Kabihasnan Ninoy Aquino ave. Brgy San Dionisio Sucat Parañaque City,6815,6815,,14.488601,120.99109,MM
 San Fabian Hub,NOL,AE-490-SFB-,LM Node,LUZ,"Bantayan Briged, Tempra Guilig, San Fabian, Pangasinan",3737,3737,,16.123046,120.410137,FAR NOL
 San Felipe Hub,NOL,AE-335-SFP-,LM Node,LUZ,"Sitio Caarosipan, Brgy. Manglicmot San Felipe zambales",2742,2742,,15.048827,120.07291,FAR NOL
 San Fernando Hub,NOL,B-195-SNF-,LM Node,LUZ,"SPX SAN FERNANDO HUB, Gate 2 Warehouse, 2 Baliti Road, San Fernando, Pampanga",1637,1637,,15.10587,120.6252,NEAR NOL
@@ -1926,7 +1926,7 @@ San Pascual-Batangas Hub,SOL,C-735-BSP-,LM Node,LUZ,"Brgy. Pook ni Banal, San Pa
 San Pedro Hub,SOL,AD-145-SPD-,LM Node,GMA,0741 Serv2 Villaricardo Magsaysay Rd. Brgy San Antonio San Pedro Laguna,1201,1201,,14.357895,121.026109,GMA SOL
 San Rafael Hub,NOL,B-064-SNR-,LM Node,GMA,Purok 3 Brgy. Sampaloc San Rafael Bulacan,63,63,,14.986569,120.933209,GMA NOL
 San Roque Hub,SOL,C-032-SRQ-,LM Node,LUZ,"National Highway, barangay Bagong sikat near at the back of Suzuki Motors",597,597,,12.371603,121.060056,IIS SOL
-San Roque-Tarlac Hub,NOL,B-783-STH-,LM Node,LUZ,Paradise Subd. Mc Arthur Highway Brgy. San Roque Tarlac City,6816,6816,,15.47995,120.597569,
+San Roque-Tarlac Hub,NOL,B-783-STH-,LM Node,LUZ,Paradise Subd. Mc Arthur Highway Brgy. San Roque Tarlac City,6816,6816,,15.47995,120.597569,FAR NOL
 San Simon Hub,NOL,B-538-SSM-,LM Node,LUZ,"Quezon Road, Brgy. San Isidro, San Simon, Pampanga",4554,4554,,15.007715,120.748944,NEAR NOL
 Sanchez-Mira Hub,NOL,Z-355-SZM-,LM Node,LUZ,"Pukkel, Maharlika Highway, Callungan, Sanchez Mira, Cagayan, Philippines",2823,2823,,18.574917,121.215778,Intra NOL RC
 Santa Ana Hub,NOL,A-218-STN-,LM Node,LUZ,"Centro Poblacion, Santa Ana, Cagayan",1797,1797,,18.459876,122.142987,
@@ -2054,7 +2054,7 @@ Victoria Hub,SOL,C-386-VTR-,LM Node,LUZ,"Mabini, Victoria, Oriental Mindoro",313
 Victorias City Hub,VIS,D-541-VCS-,LM Node,VIS,"Montinola St. Brgy. 3 in front of Star Cable, Victorias, Negros Occidental",4557,4557,,10.902212,123.07126,VIS
 Viente Reales Hub,NCR,U-395-VNT-,LM Node,MM,"682-686 St. James, Manila, Kalakhang Maynila",3145,3145,,14.716983,120.965152,MM
 Villamonte Hub,VIS,D-293-VMT-,LM Node,VIS,"MXFG+233, Saint Francis Street, Bacolod, 6100 Negros Occidental (Creekside Sports Center)",2383,2383,,10.672554,122.975159,VIS
-Villasis Hub,NOL,B-770-VLS-,LM Node,LUZ,"Unzad, Villasis, Pangasinan",6788,6788,,15.91717,120.540294,
+Villasis Hub,NOL,B-770-VLS-,LM Node,LUZ,"Unzad, Villasis, Pangasinan",6788,6788,,15.91717,120.540294,FAR NOL
 Virac Hub,SOL,Y-334-VRC-,LM Node,LUZ,"San Roque St., Cavinitan, Virac Catanduanes",2733,2733,,13.582551,124.204718,Intra SOL RC
 Vitas Tondo Hub,NCR,AD-417-VTD-,LM Node,MM,"1013 Radial 10, Tondo Manila",3324,3324,,14.62581,120.960247,MM
 Wack Wack Hub,NCR,AC-606-WAC-,LM Node,MM,"854 A. Mabini St. Brgy Addition Hills, Mandaluyong CIty",4892,4892,,14.592799,121.042186,MM
