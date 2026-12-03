@@ -6818,12 +6818,12 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Pandi-Batia HubSOC 5 Parking,Pandi-Batia Hub,SOC 5 Parking,GMA,SOL,GMA SOL,,81,10,10,12,20,41,15,,81,2,2,2,2,3,2,,12,12,14,22,44,17
 1,Cabuyao HubMamatid-Cabuyao Hub,Cabuyao Hub,Mamatid-Cabuyao Hub,GMA,SOL,GMA SOL,,6,1,1,1,2,3,1,,6,,,,,,,,1,1,1,2,3,1
 1,IM-WarehouseParadahan-Tanza Hub,IM-Warehouse,Paradahan-Tanza Hub,GMA,SOL,GMA SOL,,49,6,6,7,12,25,9,,49,,,,,,,,6,6,7,12,25,9
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Tayabas HubLucena Hub,Tayabas Hub,Lucena Hub,LUZ,SOL,FAR SOL,,10,1,1,1,3,5,2,,10,,,,,,,,1,1,1,3,5,2
+1,Tarlac HubSan Roque-Tarlac Hub,Tarlac Hub,San Roque-Tarlac Hub,LUZ,NOL,FAR NOL,,7,1,1,1,2,4,1,,7,,,,,,,,1,1,1,2,4,1
+1,San Roque-Tarlac HubSOC 6,San Roque-Tarlac Hub,SOC 6,GMA,NOL,GMA NOL,,106,13,13,15,27,53,19,,106,2,2,2,2,3,2,,15,15,17,29,56,21
+1,San Fernando HubSan Ildefonso Hub,San Fernando Hub,San Ildefonso Hub,GMA,NOL,GMA NOL,,64,8,8,9,16,32,12,,64,,,,,,,,8,8,9,16,32,12
+1,Calamba HubCache WH 1,Calamba Hub,Cache WH 1,GMA,SOL,GMA SOL,,8,1,1,1,2,4,1,,8,,,,,,,,1,1,1,2,4,1
+1,IM-WarehouseZone-Dasma Hub,IM-Warehouse,Zone-Dasma Hub,GMA,SOL,GMA SOL,,34,4,4,5,9,17,6,,34,,,,,,,,4,4,5,9,17,6
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
