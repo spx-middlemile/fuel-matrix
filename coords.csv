@@ -115,7 +115,7 @@ Bauko Hub,NOL,O-477-BKO-,LM Node,LUZ,"Junction, Abatan, Bauko, Mountain Province
 Bay Dark Store,SOL,Bay Dark Store,SC Node,GMA,Twin Win Steep Corp. Compound Warehosue 3 and 4 National Highway Barangay Maitim Bay Laguna,6686,6686,,14.17654,121.27139,
 Bay Hub,SOL,AD-170-BAY-,LM Node,GMA,Twin Win Steep Corp. Compound Warehosue 3 and 4 National Highway Barangay Maitim Bay Laguna,1470,1470,,14.17654,121.27139,GMA SOL
 Bayambang Hub,NOL,B-044-BYB-,LM Node,LUZ,"Barangay Ligue, Bayambang, Pangasinan			",197,197,,15.82812,120.431099,FAR NOL
-Bayan-San Pedro Hub,SOL,AD-776-BSH-,LM Node,GMA,"KM 30 Amante RD, National Highway, San Pedro, Laguna",6794,6794,,14.360439,121.060048,
+Bayan-San Pedro Hub,SOL,AD-776-BSH-,LM Node,GMA,"KM 30 Amante RD, National Highway, San Pedro, Laguna",6794,6794,,14.360439,121.060048,GMA SOL
 Bayawan Hub,VIS,D-225-BYN-,LM Node,VIS,"T. Diao St., Brgy. Tinago, Bayawan City, NIR",1847,1847,,9.363101,122.807273,VIS
 Bayombong Hub,NOL,P-650-BMG-,LM Node,LUZ,"Barangay Magsaysay, Bayombong, Nueva Vizcaya",5222,5222,,16.481071,121.123131,Intra NOL RC
 Baytown Hub,NCR,V-713-BYT-,LM Node,GMA,"Blk 4 Lot 10 Taytay-Angono Coastal Road, Kalayaan, Angono, Rizal",6186,6186,,14.53137,121.141839,MM/GMA
@@ -1041,7 +1041,7 @@ MB Victorias City Hub,VIS,D-169-SLY-VCT-mob-,LM Node,VIS,"Purok 7, Brgy 9, Daan 
 MB Viga Hub,SOL,Y-536-CTD-VGH-mob-,LM Node,LUZ,"V8F6+G2C Viga, Catanduanes, Philippines",2734,2734,,13.8738,124.31,
 MB Viga Hub (mb),SOL,Y-536-CTD-VGH-mob-,LM Node,LUZ,"V8F6+G2C Viga, Catanduanes, Philippines",5956,5956,,13.8738,124.31,
 MB Vista Alegre Hub,VIS,D-127-ALI-VST-mob-,LM Node,VIS,"Purok Abada-Escay Relocation Site, Vista Alegre, Bacolod City",2774,2774,,10.6422,123.008,
-MDE Cache WH1,VIS,MDE Cache WH1,SC Node,VIS,"P.Sanchez / Pagsabungan Rd, Tingub, Mandaue, 6014 Cebu",6035,6035,,10.359114,123.93249,
+MDE Cache WH1,VIS,MDE Cache WH1,SC Node,VIS,"P.Sanchez / Pagsabungan Rd, Tingub, Mandaue, 6014 Cebu",6035,6035,,10.35693,123.930977,
 MFM Cabuyao,SOL,MFM CBY,MFM Node,GMA,"Light Industry & Science Park 1, Ion Street, corner East Road, Cabuyao City, 4025 Laguna",4871,4871,,14.236384,121.111315,
 MFM Guiguinto,NOL,MFM GUI,MFM Node,GMA,"PHILSTAR LOG HUB BRGY. STA RITA, GUIGUINTO BULACAN",4480,4480,,14.846643,120.865423,
 MFM Laguna,SOL,MFM LGN,MFM Node,GMA,"Light Industry & Science Park 1, Ion Street, corner East Road, Cabuyao, 4025 Laguna",4485,4485,,14.22922,121.1213,
@@ -1783,7 +1783,7 @@ Pasay Hub,NCR,AD-286-PSY-,LM Node,MM,"Isla Cargo Center, NAIA Avenue, Sto. Nino,
 Pasig Dark Store,NCR,Pasig Dark Store,SC Node,MM,"Pasig C5 Warehouse Site, H3FF+P82, Eulogio Rodriguez Jr. Ave, Pasig, Metro Manila",5766,5766,,14.574377,121.073265,
 Pasig Hub,NCR,AD-008-PSG-,LM Node,MM,"8497 Sandoval Ave. Pinagbuhatan, Pasig City",18,18,,14.551745,121.097157,MM
 Pasig-Rosario Hub,NCR,AD-152-PSG-ROS-,LM Node,MM,"18 Alfonso Street, Rosario, Pasig City",1242,1242,,14.590964,121.094153,MM
-Pasong Kawayan Hub,SOL,C-785-PKH-,LM Node,GMA,"Pasong Kawayan 1, General Trias, Cavite",6819,6819,,14.348752,120.881227,
+Pasong Kawayan Hub,SOL,C-785-PKH-,LM Node,GMA,"Pasong Kawayan 1, General Trias, Cavite",6819,6819,,14.348752,120.881227,GMA SOL
 Pasong Tamo Hub,NCR,U-758-PST-,LM Node,MM,"027 San Miguel Rd, Quezon City",6696,6696,,14.676883,121.045336,MM
 Passi Hub,VIS,E-094-PSI-,LM Node,VIS,Beside Refuel Gasoline Station Gines Viejo Passi City Iloilo,380,380,,11.120629,122.621784,VIS
 Pateros Dark Store,NCR,Pateros Dark Store,SC Node,MM,"47 Maestrang Pinang St, Brgy. Ligid-Tipas, Taguig City",6095,6095,,14.544988,121.077759,

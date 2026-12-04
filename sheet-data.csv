@@ -6824,6 +6824,24 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,San Fernando HubSan Ildefonso Hub,San Fernando Hub,San Ildefonso Hub,GMA,NOL,GMA NOL,,64,8,8,9,16,32,12,,64,,,,,,,,8,8,9,16,32,12
 1,Calamba HubCache WH 1,Calamba Hub,Cache WH 1,GMA,SOL,GMA SOL,,8,1,1,1,2,4,1,,8,,,,,,,,1,1,1,2,4,1
 1,IM-WarehouseZone-Dasma Hub,IM-Warehouse,Zone-Dasma Hub,GMA,SOL,GMA SOL,,34,4,4,5,9,17,6,,34,,,,,,,,4,4,5,9,17,6
+1,Urdaneta HubDagupan-Pantal Hub,Urdaneta Hub,Dagupan-Pantal Hub,LUZ,NOL,FAR NOL,,29,4,4,4,7,15,5,,29,,,,,,,,4,4,4,7,15,5
+1,Calamba HubMamatid-Cabuyao Hub,Calamba Hub,Mamatid-Cabuyao Hub,GMA,SOL,GMA SOL,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
+1,Dasa Dark StoreSOC 8 Parking,Dasa Dark Store,SOC 8 Parking,GMA,SOL,GMA SOL,,31,4,4,4,8,16,6,,31,2,2,2,2,3,2,,6,6,6,10,19,8
+1,IM-WarehouseDasa Dark Store,IM-Warehouse,Dasa Dark Store,MM,NCR,MM,,33,4,4,5,8,17,6,,33,,,,,,,,4,4,5,8,17,6
+1,SOC 6Dona Felicidad Hub,SOC 6,Dona Felicidad Hub,MM,NCR,MM,,23,3,3,3,6,12,4,,23,2,2,2,2,3,2,,5,5,5,8,15,6
+1,Pandi HubPandi-Batia Hub,Pandi Hub,Pandi-Batia Hub,GMA,NOL,GMA NOL,,10,1,1,1,3,5,2,,10,,,,,,,,1,1,1,3,5,2
+1,Pandi-Batia HubSOC 6 Parking,Pandi-Batia Hub,SOC 6 Parking,GMA,NOL,GMA NOL,,17,2,2,2,4,9,3,,17,2,2,2,2,3,2,,4,4,4,6,12,5
+1,SOC 11Mamatid-Cabuyao Hub,SOC 11,Mamatid-Cabuyao Hub,GMA,SOL,GMA SOL,,4,1,1,1,1,2,1,,4,2,2,2,2,3,2,,3,3,3,3,5,3
+1,Mambog HubDaang Hari Hub,Mambog Hub,Daang Hari Hub,GMA,SOL,GMA SOL,,5,1,1,1,1,3,1,,5,,,,,,,,1,1,1,1,3,1
+1,Lingayen HubBinmaley Hub,Lingayen Hub,Binmaley Hub,LUZ,NOL,FAR NOL,,8,1,1,1,2,4,1,,8,,,,,,,,1,1,1,2,4,1
+1,Binmaley HubSOC 9,Binmaley Hub,SOC 9,GMA,NOL,GMA NOL,,197,25,25,28,49,99,36,,197,2,2,2,2,3,2,,27,27,30,51,102,38
+1,IM-WarehouseCamanava Dark Store,IM-Warehouse,Camanava Dark Store,MM,NCR,MM,,62,8,8,9,16,31,11,,62,,,,,,,,8,8,9,16,31,11
+1,IM-WarehouseMFM Punturin,IM-Warehouse,MFM Punturin,MM,NCR,MM,,70,9,9,10,18,35,13,,70,,,,,,,,9,9,10,18,35,13
+1,MFM PunturinSOC 5 Parking,MFM Punturin,SOC 5 Parking,GMA,SOL,GMA SOL,,70,9,9,10,18,35,13,,70,2,2,2,2,3,2,,11,11,12,20,38,15
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
@@ -6989,8 +7007,13 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,San Agustin HubRomblon Hub,San Agustin Hub,Romblon Hub,LUZ,SOL,FAR SOL,,17,2,2,2,4,9,3,,17,,,,,,,,2,2,2,4,9,3
 1,Romblon HubMFM Laguna,Romblon Hub,MFM Laguna,GMA,SOL,GMA SOL,,277,35,35,40,69,139,50,,277,,,,,,,,35,35,40,69,139,50
 1,Gasan HubMFM Laguna,Gasan Hub,MFM Laguna,GMA,SOL,GMA SOL,,174,22,22,25,44,87,32,,174,,,,,,,,22,22,25,44,87,32
-,,,,,,,,670,84,84,96,168,335,122,,670,,,,,,,,84,84,96,168,335,122
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,SOC 11Canumay East Hub,SOC 11,Canumay East Hub,MM,NCR,MM,,670,84,84,96,168,335,122,,670,2,2,2,2,3,2,,86,86,98,170,338,124
+1,SOC 11Camanava Hub,SOC 11,Camanava Hub,MM,NCR,MM,,,0,0,0,0,0,0,,,2,2,2,2,3,2,,2,2,2,2,3,2
+1,SOC 11Northwest Caloocan Hub,SOC 11,Northwest Caloocan Hub,MM,NCR,MM,,#N/A (Did not find value 'SOC 11Northwest Caloocan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Northwest Caloocan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Northwest Caloocan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Northwest Caloocan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Northwest Caloocan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Northwest Caloocan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Northwest Caloocan Hub' in XLOOKUP evaluation.),,#N/A (Did not find value 'SOC 11Northwest Caloocan Hub' in XLOOKUP evaluation.),2,2,2,2,3,2,,#N/A (Did not find value 'SOC 11Northwest Caloocan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Northwest Caloocan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Northwest Caloocan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Northwest Caloocan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Northwest Caloocan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Northwest Caloocan Hub' in XLOOKUP evaluation.)
+1,SOC 11Bolinao Hub,SOC 11,Bolinao Hub,LUZ,NOL,FAR NOL,,#N/A (Did not find value 'SOC 11Bolinao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Bolinao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Bolinao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Bolinao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Bolinao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Bolinao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Bolinao Hub' in XLOOKUP evaluation.),,#N/A (Did not find value 'SOC 11Bolinao Hub' in XLOOKUP evaluation.),2,2,2,2,3,2,,#N/A (Did not find value 'SOC 11Bolinao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Bolinao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Bolinao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Bolinao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Bolinao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Bolinao Hub' in XLOOKUP evaluation.)
+1,SOC 11OP Batasan Hub,SOC 11,OP Batasan Hub,MM,NCR,MM,,#N/A (Did not find value 'SOC 11OP Batasan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11OP Batasan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11OP Batasan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11OP Batasan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11OP Batasan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11OP Batasan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11OP Batasan Hub' in XLOOKUP evaluation.),,#N/A (Did not find value 'SOC 11OP Batasan Hub' in XLOOKUP evaluation.),2,2,2,2,3,2,,#N/A (Did not find value 'SOC 11OP Batasan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11OP Batasan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11OP Batasan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11OP Batasan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11OP Batasan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11OP Batasan Hub' in XLOOKUP evaluation.)
+1,SOC 11Payatas B Hub,SOC 11,Payatas B Hub,MM,NCR,MM,,,0,0,0,0,0,0,,,2,2,2,2,3,2,,2,2,2,2,3,2
+1,SOC 11OP Tala Caloocan Hub,SOC 11,OP Tala Caloocan Hub,MM,NCR,MM,,,0,0,0,0,0,0,,,2,2,2,2,3,2,,2,2,2,2,3,2
+1,SOC 11OP Norzagaray Bulacan Hub,SOC 11,OP Norzagaray Bulacan Hub,GMA,NOL,GMA NOL,,,0,0,0,0,0,0,,,2,2,2,2,3,2,,2,2,2,2,3,2
+1,SOC 11San Matias Hub,SOC 11,San Matias Hub,LUZ,NOL,FAR NOL,,,0,0,0,0,0,0,,,2,2,2,2,3,2,,2,2,2,2,3,2
+1,SOC 5Balubad Hub,SOC 5,Balubad Hub,LUZ,SOL,FAR SOL,,,0,0,0,0,0,0,,,2,2,2,2,3,2,,2,2,2,2,3,2
