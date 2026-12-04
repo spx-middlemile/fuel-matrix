@@ -437,7 +437,7 @@ Gama Hub,NOL,AE-050-GAM-,LM Node,LUZ,"Pagatpat, Sta. Cruz, Zambales",189,189,,15
 Gamu Hub,NOL,P-737-GMU-,LM Node,LUZ,"Gamu Roxas Road, Purok 4, Upi Gamu Isabela",6597,6597,,17.072095,121.847011,FAR NOL
 Gapan Hub,NOL,AE-160-GAP-,LM Node,LUZ,"Maharlika Highway, Gapan City, Nueva Ecija",1300,1300,,15.304847,120.94583,NEAR NOL
 Gasan Hub,SOL,C-720-GAH-,LM Node,LUZ,"Matandang Gasan, Gasan, Marinduque",6212,6212,,13.321729,121.850002,IIS SOL
-GenSan Hub,MIN,X-103-GSC-,LM Node,MIN,"Prk San Vicente, Brgy Labangal, General Santos City",65,65,,6.112991,125.148267,MIN
+GenSan Hub,MIN,X-103-GSC-,LM Node,MIN,"Purok San Vicente, Brgy Labangal, General Santos City",65,65,,6.112992,125.148268,MIN
 GenSan Tambler Hub,MIN,X-638-GST-,LM Node,MIN,"National Highway, Brgy Tambler, General Santos City",5057,5057,,6.061392,125.14193,MIN
 General Mamerto Natividad Hub,NOL,AE-161-GMN-,LM Node,LUZ,"Purok 6, Brgy. Sampaloc General Mamerto Natividad",1301,1301,,15.595103,121.052025,FAR NOL
 General Trias Hub,SOL,C-173-GTR-,LM Node,GMA,"Wingi Building Warehouse Compound, Brgy. Pasong Camachile 2, General Trias City",1476,1476,,14.354286,120.897993,GMA SOL
@@ -552,6 +552,7 @@ Lopez Hub,SOL,C-670-LOP-,LM Node,LUZ,"Lopez Bypass Road, Lopez, Quezon",5678,567
 Los Banos Hub,SOL,AD-614-LOB-,LM Node,GMA,"Kalaw Compound, Anos, Los Banos Laguna",4920,4920,,14.178545,121.23858,GMA SOL
 Lower QC Hub,NCR,AC-002-LQC-,LM Node,MM,"Phillipine Band of Mercy, 21 East Ave, Diliman, Quezon City, Metro Manila",7,7,,14.639001,121.047292,MM
 Lubao Hub,NOL,B-594-LUB-,LM Node,LUZ,"San Pablo 2nd, Lubao, Pampanga",4857,4857,,14.916267,120.545098,NEAR NOL
+Lubao-Santa Monica Hub,NOL,B-786-LSM-,LM Node,LUZ,"Santa Monica, Lubao, Pampanga",6821,6821,,14.9688,120.59299,
 Lucban Hub,SOL,C-389-LBN-,LM Node,LUZ,"Tayabas Road, Brgy Tinamnan, Lucban, Quezon",3138,3138,,14.098499,121.57671,NEAR SOL
 Lucena Hub,SOL,C-027-LUC-,LM Node,LUZ,"Maharlika Highway Brgy Mayao Kanluran , Lucena City , Quezon",35,35,,13.9506,121.6407,FAR SOL
 Lupon Hub,MIN,I-419-LUO-,LM Node,MIN,"Purok Pag-asa, Bagumbayan, Lupon, Davao Oriental",3331,3331,,6.910487,126.011855,MIN
@@ -1793,7 +1794,7 @@ Payatas B Hub,NCR,U-730-PYB-,LM Node,MM,"31 Empire Hilltop, Payatas B, Quezon Ci
 Payatas Hub,NCR,U-531-PYT-,LM Node,MM,Blk 7 l6 dona Nicasia Puyat Subd Brgy Commonwealth Quezon city,4546,4546,,14.711029,121.090503,MM
 Penablanca Hub,NOL,Z-655-PBL-,LM Node,LUZ,"Brgy. Dodan, Penablanca, Cagayan",5372,5372,,17.633149,121.790588,Intra NOL RC
 Pequena Hub,SOL,Q-669-PQN-,LM Node,LUZ,"Brgy. Concepcion Pequena, Naga City",5644,5644,,13.619721,123.203303,Intra SOL RC
-Piat Hub,NOL,Z-198-PIA-,LM Node,LUZ,"Cagayan-Apayao Rd. Santo Domingo, Piat, 3527, Cagayan",1704,1704,,17.735596,121.510047,Intra NOL RC
+Piat Hub,NOL,Z-198-PIA-,LM Node,LUZ,"Sta. Barbara, Piat, Cagayan",1704,1704,,17.75394,121.499611,Intra NOL RC
 Pila Hub,SOL,AD-558-PIL-,LM Node,GMA,"418 National Highway Brgy. San Antonio, Pila Laguna",4666,4666,,14.220844,121.359333,GMA SOL
 Pilar Hub,NOL,AE-059-PLR-,LM Node,LUZ,"Panilao National Road, Pilar, Bataan",66,66,,14.671333,120.548418,FAR NOL
 Pili Hub,SOL,Q-421-PLI-,LM Node,LUZ,Zone 1 Santiago Pili Camarines Sur,3342,3342,,13.551364,123.277265,Intra SOL RC
