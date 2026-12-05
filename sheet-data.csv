@@ -6847,8 +6847,8 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 6Pandi-Batia Hub,SOC 6,Pandi-Batia Hub,GMA,NOL,GMA NOL,,15,2,2,2,4,8,3,,15,2,2,2,2,3,2,,4,4,4,6,11,5
 1,SOC 6 ParkingSan Roque-Tarlac Hub,SOC 6 Parking,San Roque-Tarlac Hub,LUZ,NOL,FAR NOL,,106,13,13,15,27,53,19,,106,2,2,2,2,3,2,,15,15,17,29,56,21
 1,San Roque-Tarlac HubMFM Pulilan,San Roque-Tarlac Hub,MFM Pulilan,GMA,NOL,GMA NOL,,77,10,10,11,19,39,14,,77,,,,,,,,10,10,11,19,39,14
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,PHL-MTOSOC 8,PHL-MTO,SOC 8,GMA,SOL,GMA SOL,,8,1,1,1,2,4,1,,8,2,2,2,2,3,2,,3,3,3,4,7,3
+1,PHL-MTOSOC 6,PHL-MTO,SOC 6,GMA,NOL,GMA NOL,,78,10,10,11,20,39,14,,78,2,2,2,2,3,2,,12,12,13,22,42,16
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
