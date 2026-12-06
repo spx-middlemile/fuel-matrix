@@ -6851,13 +6851,13 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,PHL-MTOSOC 6,PHL-MTO,SOC 6,GMA,NOL,GMA NOL,,78,10,10,11,20,39,14,,78,2,2,2,2,3,2,,12,12,13,22,42,16
 1,Calumpit HubCalumpit Dark Store,Calumpit Hub,Calumpit Dark Store,GMA,NOL,GMA NOL,,0,0,0,0,0,0,0,,0,,,,,,,,0,0,0,0,0,0
 1,Calumpit Dark StoreSOC 6 Parking,Calumpit Dark Store,SOC 6 Parking,GMA,NOL,GMA NOL,,32,4,4,5,8,16,6,,32,2,2,2,2,3,2,,6,6,7,10,19,8
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Bulacan HubBulacan Dark Store,Bulacan Hub,Bulacan Dark Store,GMA,NOL,GMA NOL,,0,0,0,0,0,0,0,,0,,,,,,,,0,0,0,0,0,0
+1,Bulacan Dark StoreSOC 6 Parking,Bulacan Dark Store,SOC 6 Parking,GMA,NOL,GMA NOL,,18,2,2,3,5,9,3,,18,2,2,2,2,3,2,,4,4,5,7,12,5
+1,Teresa Rizal HubBaras Dark Store,Teresa Rizal Hub,Baras Dark Store,GMA,SOL,GMA SOL,,10,1,1,1,3,5,2,,10,,,,,,,,1,1,1,3,5,2
+1,SOC 6SJDM-Gaya Gaya Dark Store,SOC 6,SJDM-Gaya Gaya Dark Store,GMA,NOL,GMA NOL,,13,2,2,2,3,7,2,,13,2,2,2,2,3,2,,4,4,4,5,10,4
+1,SJDM-Gaya Gaya Dark StoreSOC 6 Parking,SJDM-Gaya Gaya Dark Store,SOC 6 Parking,GMA,NOL,GMA NOL,,13,2,2,2,3,7,2,,13,2,2,2,2,3,2,,4,4,4,5,10,4
+1,MFM UgongSOC 8 Parking,MFM Ugong,SOC 8 Parking,GMA,SOL,GMA SOL,,66,8,8,9,17,33,12,,66,2,2,2,2,3,2,,10,10,11,19,36,14
+1,SJDM-Gaya Gaya HubSJDM-Gaya Gaya Dark Store,SJDM-Gaya Gaya Hub,SJDM-Gaya Gaya Dark Store,GMA,NOL,GMA NOL,,0,0,0,0,0,0,0,,0,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
