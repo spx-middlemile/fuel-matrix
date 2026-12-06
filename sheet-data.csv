@@ -6862,6 +6862,17 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Canlalay HubMarket-Santa Rosa Hub,Canlalay Hub,Market-Santa Rosa Hub,GMA,SOL,GMA SOL,,7,1,1,1,2,4,1,,7,,,,,,,,1,1,1,2,4,1
 1,SOC 6 ParkingVillasis Hub,SOC 6 Parking,Villasis Hub,LUZ,NOL,FAR NOL,,166,21,21,24,42,83,30,,166,2,2,2,2,3,2,,23,23,26,44,86,32
 1,Villasis HubMFM Pulilan,Villasis Hub,MFM Pulilan,GMA,NOL,GMA NOL,,137,17,17,20,34,69,25,,137,,,,,,,,17,17,20,34,69,25
+1,SOC 5Daang Hari Hub,SOC 5,Daang Hari Hub,GMA,SOL,GMA SOL,,31,4,4,4,8,16,6,,31,2,2,2,2,3,2,,6,6,6,10,19,8
+1,Daang Hari HubSOC 5,Daang Hari Hub,SOC 5,GMA,SOL,GMA SOL,,31,4,4,4,8,16,6,,31,2,2,2,2,3,2,,6,6,6,10,19,8
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
@@ -7036,4 +7047,8 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 11OP Tala Caloocan Hub,SOC 11,OP Tala Caloocan Hub,MM,NCR,MM,,,0,0,0,0,0,0,,,2,2,2,2,3,2,,2,2,2,2,3,2
 1,SOC 11OP Norzagaray Bulacan Hub,SOC 11,OP Norzagaray Bulacan Hub,GMA,NOL,GMA NOL,,,0,0,0,0,0,0,,,2,2,2,2,3,2,,2,2,2,2,3,2
 1,SOC 11San Matias Hub,SOC 11,San Matias Hub,LUZ,NOL,FAR NOL,,,0,0,0,0,0,0,,,2,2,2,2,3,2,,2,2,2,2,3,2
-1,SOC 5Balubad Hub,SOC 5,Balubad Hub,LUZ,SOL,FAR SOL,,,0,0,0,0,0,0,,,2,2,2,2,3,2,,2,2,2,2,3,2
+1,SOC 5Balubad Hub,SOC 5,Balubad Hub,LUZ,SOL,FAR SOL,,126,16,16,18,32,63,23,,126,2,2,2,2,3,2,,18,18,20,34,66,25
+1,Bansud HubBongabon Hub,Bansud Hub,Bongabon Hub,LUZ,NOL,FAR NOL,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Bongabon HubOriental Mindoro-Roxas Hub,Bongabon Hub,Oriental Mindoro-Roxas Hub,LUZ,SOL,FAR SOL,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
