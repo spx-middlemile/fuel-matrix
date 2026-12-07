@@ -6844,7 +6844,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Rosario-La Union HubTubao Hub,Rosario-La Union Hub,Tubao Hub,LUZ,NOL,FAR NOL,,15,2,2,2,4,8,3,,15,,,,,,,,2,2,2,4,8,3
 1,SOC 6Novaliches Hub,SOC 6,Novaliches Hub,MM,NCR,MM,,10,1,1,1,3,5,2,,10,2,2,2,2,3,2,,3,3,3,5,8,4
 1,Binmaley HubSOC 9 Parking,Binmaley Hub,SOC 9 Parking,GMA,NOL,GMA NOL,,197,25,25,28,49,99,36,,197,2,2,2,2,3,2,,27,27,30,51,102,38
-1,SOC 6Pandi-Batia Hub,SOC 6,Pandi-Batia Hub,GMA,NOL,GMA NOL,,15,2,2,2,4,8,3,,15,2,2,2,2,3,2,,4,4,4,6,11,5
+1,SOC 6Pandi-Batia Hub,SOC 6,Pandi-Batia Hub,GMA,NOL,GMA NOL,,16,2,2,2,4,8,3,,16,2,2,2,2,3,2,,4,4,4,6,11,5
 1,SOC 6 ParkingSan Roque-Tarlac Hub,SOC 6 Parking,San Roque-Tarlac Hub,LUZ,NOL,FAR NOL,,106,13,13,15,27,53,19,,106,2,2,2,2,3,2,,15,15,17,29,56,21
 1,San Roque-Tarlac HubMFM Pulilan,San Roque-Tarlac Hub,MFM Pulilan,GMA,NOL,GMA NOL,,77,10,10,11,19,39,14,,77,,,,,,,,10,10,11,19,39,14
 1,PHL-MTOSOC 8,PHL-MTO,SOC 8,GMA,SOL,GMA SOL,,8,1,1,1,2,4,1,,8,2,2,2,2,3,2,,3,3,3,4,7,3
@@ -6860,13 +6860,13 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SJDM-Gaya Gaya HubSJDM-Gaya Gaya Dark Store,SJDM-Gaya Gaya Hub,SJDM-Gaya Gaya Dark Store,GMA,NOL,GMA NOL,,0,0,0,0,0,0,0,,0,,,,,,,,0,0,0,0,0,0
 1,OP University Belt Manila HubSOC 11,OP University Belt Manila Hub,SOC 11,GMA,SOL,GMA SOL,,57,7,7,8,14,29,10,,57,2,2,2,2,3,2,,9,9,10,16,32,12
 1,Canlalay HubMarket-Santa Rosa Hub,Canlalay Hub,Market-Santa Rosa Hub,GMA,SOL,GMA SOL,,7,1,1,1,2,4,1,,7,,,,,,,,1,1,1,2,4,1
-1,SOC 6 ParkingVillasis Hub,SOC 6 Parking,Villasis Hub,LUZ,NOL,FAR NOL,,166,21,21,24,42,83,30,,166,2,2,2,2,3,2,,23,23,26,44,86,32
+1,SOC 6 ParkingVillasis Hub,SOC 6 Parking,Villasis Hub,LUZ,NOL,FAR NOL,,167,21,21,24,42,84,30,,167,2,2,2,2,3,2,,23,23,26,44,87,32
 1,Villasis HubMFM Pulilan,Villasis Hub,MFM Pulilan,GMA,NOL,GMA NOL,,137,17,17,20,34,69,25,,137,,,,,,,,17,17,20,34,69,25
 1,SOC 5Daang Hari Hub,SOC 5,Daang Hari Hub,GMA,SOL,GMA SOL,,31,4,4,4,8,16,6,,31,2,2,2,2,3,2,,6,6,6,10,19,8
 1,Daang Hari HubSOC 5,Daang Hari Hub,SOC 5,GMA,SOL,GMA SOL,,31,4,4,4,8,16,6,,31,2,2,2,2,3,2,,6,6,6,10,19,8
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,SOC 11OP Santa Rosa Laguna Hub,SOC 11,OP Santa Rosa Laguna Hub,GMA,SOL,GMA SOL,,15,2,2,2,4,8,3,,15,2,2,2,2,3,2,,4,4,4,6,11,5
+1,Pandi-Batia HubSOC 6,Pandi-Batia Hub,SOC 6,GMA,NOL,GMA NOL,,16,2,2,2,4,8,3,,16,2,2,2,2,3,2,,4,4,4,6,11,5
+1,MFM PasigMFM Marikina,MFM Pasig,MFM Marikina,MM,NCR,MM,,7,1,1,1,2,4,1,,7,,,,,,,,1,1,1,2,4,1
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
