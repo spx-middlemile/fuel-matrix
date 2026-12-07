@@ -5541,7 +5541,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 9Cabanatuan-Lourdes Hub,SOC 9,Cabanatuan-Lourdes Hub,LUZ,NOL,FAR NOL,,77,10,10,11,19,39,14,,77,2,2,2,2,3,2,,12,12,13,21,42,16
 1,SOC 9Bustos Hub,SOC 9,Bustos Hub,GMA,NOL,GMA NOL,,9,1,1,1,2,5,2,,9,2,2,2,2,3,2,,3,3,3,4,8,4
 1,Pandi HubSan Jose Del Monte Hub,Pandi Hub,San Jose Del Monte Hub,GMA,NOL,GMA NOL,,22,3,3,3,6,11,4,,22,,,,,,,,3,3,3,6,11,4
-1,Dagupan-Pantal HubMFM Pulilan,Dagupan-Pantal Hub,MFM Pulilan,GMA,NOL,GMA NOL,,172,22,22,25,43,86,31,,172,,,,,,,,22,22,25,43,86,31
+1,Dagupan-Pantal HubMFM Pulilan,Dagupan-Pantal Hub,MFM Pulilan,GMA,NOL,GMA NOL,,174,22,22,25,44,87,32,,174,,,,,,,,22,22,25,44,87,32
 1,Tarlac HubMFM Pulilan,Tarlac Hub,MFM Pulilan,GMA,NOL,GMA NOL,,84,11,11,12,21,42,15,,84,,,,,,,,11,11,12,21,42,15
 1,Subic HubSOC 9,Subic Hub,SOC 9,GMA,NOL,GMA NOL,,145,18,18,21,36,73,26,,145,2,2,2,2,3,2,,20,20,23,38,76,28
 1,Dasol HubUrdaneta Hub,Dasol Hub,Urdaneta Hub,LUZ,NOL,FAR NOL,,106,13,13,15,27,53,19,,106,,,,,,,,13,13,15,27,53,19
@@ -6867,10 +6867,10 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 11OP Santa Rosa Laguna Hub,SOC 11,OP Santa Rosa Laguna Hub,GMA,SOL,GMA SOL,,15,2,2,2,4,8,3,,15,2,2,2,2,3,2,,4,4,4,6,11,5
 1,Pandi-Batia HubSOC 6,Pandi-Batia Hub,SOC 6,GMA,NOL,GMA NOL,,16,2,2,2,4,8,3,,16,2,2,2,2,3,2,,4,4,4,6,11,5
 1,MFM PasigMFM Marikina,MFM Pasig,MFM Marikina,MM,NCR,MM,,7,1,1,1,2,4,1,,7,,,,,,,,1,1,1,2,4,1
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Rosario HubLa Union Hub,Rosario Hub,La Union Hub,LUZ,NOL,FAR NOL,,63,8,8,9,16,32,11,,63,,,,,,,,8,8,9,16,32,11
+1,Sta Maria HubMFM Pulilan,Sta Maria Hub,MFM Pulilan,GMA,NOL,GMA NOL,,31,4,4,4,8,16,6,,31,,,,,,,,4,4,4,8,16,6
+1,Rosario-La Union HubSOC 9,Rosario-La Union Hub,SOC 9,GMA,NOL,GMA NOL,,189,24,24,27,47,95,34,,189,2,2,2,2,3,2,,26,26,29,49,98,36
+1,Silang HubMFM Tunasan,Silang Hub,MFM Tunasan,MM,NCR,MM,,25,3,3,4,6,13,5,,25,,,,,,,,3,3,4,6,13,5
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
