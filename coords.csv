@@ -477,6 +477,7 @@ Iba Hub,NOL,AE-052-IBA-,LM Node,LUZ,"W. Mora St., Purok 2, Palanginan, Iba, Zamb
 Ibabao-Bana Hub,NOL,AE-742-IBB-,LM Node,LUZ,"Purok 5 Brgy. Ibabao-Bana, Cabanatuan City, Nueva Ecija",6608,6608,,15.47747,120.91935,NEAR NOL
 Ibajay Hub,VIS,E-583-IBJ-,LM Node,VIS,"Colongcolong, Ibajay",4803,4803,,11.819505,122.168906,VIS
 Ilagan Hub,NOL,P-053-ILA-,LM Node,LUZ,"Gemelina Street Purok 3, Baligatan, Ilagan Isabela 3330",238,238,,17.121619,121.865422,Intra NOL RC
+Ilawod Hub,SOL,AD-788-ILW-,LM Node,LUZ,"190 Arellano Street, Daraga, Albay",6828,6828,,13.146769,123.715164,
 Iligan Hub,MIN,H-104-ILG-,LM Node,MIN,Isidro Emilia Kho Rd. Saray-Tibanga Iligan City,217,217,,8.235172,124.239301,MIN
 Iligan Santa Filomena Hub,MIN,H-420-ISF-,LM Node,MIN,"Purok Talisay,Door 1, Soda Warehouse Compound, Sta. Filomena, Iligan City, Lanao del Norte, Philippines",3332,3332,,8.269733,124.260351,MIN
 Iligan Tubod Hub,MIN,H-521-ILT-,LM Node,MIN,"Macapagal Avenue, Brgy. Tubod, Iligan City, Lanao del Norte",4520,4520,,8.213014,124.229424,MIN
@@ -1076,6 +1077,7 @@ MLQ Hub,NCR,AC-664-MLQ-,LM Node,GMA,"Botong Francisco Road, Feliciano Compound, 
 Mabalacat Hub,NOL,B-136-MAB-,LM Node,LUZ,"Warehouse 1, H Square Clark Compound, Mabalacat - Magalang Road, Magalang, Pampanga",1151,1151,,15.241528,120.629795,NEAR NOL
 Mabalacat-Santa Maria Hub,NOL,B-702-MSM-,LM Node,LUZ,"11-D Santa Maria Libutad Mabalacat City, Pampanga",6014,6014,,15.21574,120.59498,NEAR NOL
 Mabitac Laguna Hub,SOL,AD-331-MBL-,LM Node,GMA,"Brgy. Nanguma, Mabitac, Laguna",2725,2725,,14.44125,121.423242,GMA SOL
+Macalelon Hub,SOL,C-789-MCL-,LM Node,LUZ,"Olongtao Ibaba, Macalelon, Quezon",6829,6829,,13.733152,122.179326,
 Mactan Hub,VIS,F-087-MTN-,LM Node,VIS,Firecrash Airport Rd Bankal Lapu-Lapu City,599,599,,10.310183,123.987386,VIS
 Maddela Hub,NOL,P-222-MAD-,LM Node,LUZ,"Purok 5, Villa Hermosa Norte, Maddela, Quirino",1801,1801,,16.366292,121.675165,Intra NOL RC
 Magalang Hub,NOL,B-311-MAG-,LM Node,LUZ,"BlueshipResort San Pedro 2, Magalang, Pampanga, 2011",2644,2644,,15.216456,120.651747,NEAR NOL
@@ -1467,6 +1469,7 @@ OP Placer Masbate Hub,SOL,C-435-TBO-opr-,LM Node,LUZ,"Brgy. Poblacion, Placer, M
 OP Plaridel Misamis Occidental Hub,MIN,S-223-ORQ-PAE-opr-,LM Node,MIN,"JP86+VG6, Orbita, Plaridel, Misamis Occidental",5428,5428,,8.617,123.711,
 OP Poblacion Lanao Del Norte Hub,MIN,S-572-TNB-TBD-opr-,LM Node,MIN,"2QVR+VJP Tubod, Lanao del Norte",6215,6215,,8.0447,123.791579,
 OP Poblacion Taytay Palawan Hub,SOL,R-644-RPP-TYY-opr-,LM Node,LUZ,"Sitio Montevista Brgy. Poblacion Taytay,Palawan",5138,5138,,10.815612,119.498491,
+OP Pogo Pangasinan Hub,NOL,O-444-PGN-MLD-opr-,LM Node,LUZ,"131 national highway brgy POGO, mangaldan pangasinan",6826,6826,,16.094104,120.392688,
 OP Polillo Quezon Hub,SOL,C-447-RAL-opr-,LM Node,LUZ,"Mh del pilar street, Poblacion polillo quezon",4638,4638,,14.719206,121.938934,
 OP Poro Cebu Hub,VIS,F-083-DAN-opr-,LM Node,VIS,"Teguis Poro, Camotes Cebu",4856,4856,,10.643329,124.402641,
 OP Port Area Metro Manila Hub,NCR,AD-723-SOC-TDO-opr-,LM Node,MM,"131 Malaya St. San Rafael Village Barangay 126 Tondo, Manila",4562,4562,,14.634315,120.963902,MM
@@ -1766,6 +1769,7 @@ Palompon Hub,VIS,G-124-PLP-,LM Node,VIS,"Washington St. Brgy Ipil 2, Palompon Le
 Pambujan Hub,VIS,L-516-PBJ-,LM Node,VIS,"Blanca St., Poblacion, Pambujan, Northern Samar",3897,3897,,12.563119,124.928974,VIS
 Pampanga Hub,NOL,B-058-PMP-,LM Node,LUZ,"Neo Art Compound, Sitio Cubul Sapalibutad, Angeles City",10,10,,15.15297,120.622928,NEAR NOL
 Panabo Hub,MIN,I-263-PNB-,LM Node,MIN,"Paman street, Purok 1 Salvacion Panabo City",2240,2240,,7.315889,125.690194,MIN
+Panay Hub,NCR,U-787-PNY-,LM Node,MM,"102 Panay Ave, Diliman, Quezon City",6827,6827,,14.638255,121.030851,
 Pandacan Hub,NCR,AD-473-PDC-,LM Node,MM,"2968, Lorenzo Dela Paz, Pandacan Manila",3630,3630,,14.591544,121.014098,MM
 Pandi Hub,NOL,B-240-PAN-,LM Node,GMA,"Purok 4 Cupang- masagana road Cupang, Pandi, Bulacan",1879,1879,,14.89709,120.93803,GMA NOL
 Pandi-Batia Hub,NOL,B-765-PBA-,LM Node,GMA,"W1-B, Batia, Bocaue, Bulacan",6779,6779,,14.831355,120.942992,GMA NOL
