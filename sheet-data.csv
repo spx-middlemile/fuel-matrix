@@ -6922,22 +6922,22 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,San Roque-Tarlac HubMatatalaib-Tarlac Hub,San Roque-Tarlac Hub,Matatalaib-Tarlac Hub,LUZ,NOL,FAR NOL,,3,0,0,0,1,2,1,,3,,,,,,,,0,0,0,1,2,1
 1,MFM Guiguinto[AM] NSS Card Fulfillment,MFM Guiguinto,[AM] NSS Card Fulfillment,GMA,SOL,GMA SOL,,85,11,11,12,21,43,15,,85,,,,,,,,11,11,12,21,43,15
 1,Sirang Lupa HubSan Isidro Hub,Sirang Lupa Hub,San Isidro Hub,GMA,SOL,GMA SOL,,6,1,1,1,2,3,1,,6,,,,,,,,1,1,1,2,3,1
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,MFM ValenzuelaSOC 8 Parking,MFM Valenzuela,SOC 8 Parking,GMA,SOL,GMA SOL,,62,8,8,9,16,31,11,,62,2,2,2,2,3,2,,10,10,11,18,34,13
+1,MFM PunturinSOC 8 Parking,MFM Punturin,SOC 8 Parking,GMA,SOL,GMA SOL,,67,8,8,10,17,34,12,,67,2,2,2,2,3,2,,10,10,12,19,37,14
+1,SOC 5 ParkingPHLAG8,SOC 5 Parking,PHLAG8,GMA,SOL,GMA SOL,,8,1,1,1,2,4,1,,8,2,2,2,2,3,2,,3,3,3,4,7,3
+1,PHLAG8MFM Laguna,PHLAG8,MFM Laguna,GMA,SOL,GMA SOL,,5,1,1,1,1,3,1,,5,,,,,,,,1,1,1,1,3,1
+1,SOC 9 ParkingPampanga Hub,SOC 9 Parking,Pampanga Hub,LUZ,NOL,FAR NOL,,59,7,7,8,15,30,11,,59,2,2,2,2,3,2,,9,9,10,17,33,13
+1,Pampanga HubSOC 9 Parking,Pampanga Hub,SOC 9 Parking,GMA,NOL,GMA NOL,,59,7,7,8,15,30,11,,59,2,2,2,2,3,2,,9,9,10,17,33,13
+1,PHLAG8MFM Cabuyao,PHLAG8,MFM Cabuyao,GMA,SOL,GMA SOL,,2,0,0,0,1,1,0,,2,,,,,,,,0,0,0,1,1,0
+1,Matatalaib-Tarlac HubSan Roque-Tarlac Hub,Matatalaib-Tarlac Hub,San Roque-Tarlac Hub,LUZ,NOL,FAR NOL,,3,0,0,0,1,2,1,,3,,,,,,,,0,0,0,1,2,1
+1,San Roque-Tarlac HubTarlac Hub,San Roque-Tarlac Hub,Tarlac Hub,LUZ,NOL,FAR NOL,,7,1,1,1,2,4,1,,7,,,,,,,,1,1,1,2,4,1
+1,SOC 9 ParkingBayambang Hub,SOC 9 Parking,Bayambang Hub,LUZ,NOL,FAR NOL,,169,21,21,24,42,85,31,,169,2,2,2,2,3,2,,23,23,26,44,88,33
+1,SOC 5 ParkingSPX WH PHLAG11,SOC 5 Parking,SPX WH PHLAG11,GMA,SOL,GMA SOL,,15,2,2,2,4,8,3,,15,2,2,2,2,3,2,,4,4,4,6,11,5
+1,SPX WH PHLAG11MFM Laguna,SPX WH PHLAG11,MFM Laguna,GMA,SOL,GMA SOL,,12,2,2,2,3,6,2,,12,,,,,,,,2,2,2,3,6,2
+1,SOC 11SOC 9 Parking,SOC 11,SOC 9 Parking,GMA,NOL,GMA NOL,,93,12,12,13,23,47,17,,93,2,2,2,2,3,2,,14,14,15,25,50,19
+1,SOC 5SOC 9 Parking,SOC 5,SOC 9 Parking,GMA,NOL,GMA NOL,,93,12,12,13,23,47,17,,93,2,2,2,2,3,2,,14,14,15,25,50,19
+1,SOC 5 ParkingSPX WH PHLAG13,SOC 5 Parking,SPX WH PHLAG13,GMA,SOL,GMA SOL,,4,1,1,1,1,2,1,,4,2,2,2,2,3,2,,3,3,3,3,5,3
+1,SPX WH PHLAG13MFM Laguna,SPX WH PHLAG13,MFM Laguna,GMA,SOL,GMA SOL,,8,1,1,1,2,4,1,,8,,,,,,,,1,1,1,2,4,1
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
