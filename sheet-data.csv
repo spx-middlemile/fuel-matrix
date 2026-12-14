@@ -6984,7 +6984,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Malolos HubSan Rafael Hub,Malolos Hub,San Rafael Hub,GMA,NOL,GMA NOL,,27,3,3,4,7,14,5,,27,,,,,,,,3,3,4,7,14,5
 1,SJDM-Gaya Gaya HubSan Jose Del Monte Hub,SJDM-Gaya Gaya Hub,San Jose Del Monte Hub,GMA,NOL,GMA NOL,,7,1,1,1,2,4,1,,7,,,,,,,,1,1,1,2,4,1
 1,Cagayan DCIsabela DC,Cagayan DC,Isabela DC,LUZ,NOL,FAR NOL,,115,14,14,16,29,58,21,,115,,,,,,,,14,14,16,29,58,21
-1,Biclatan hubPasong Kawayan Hub,Biclatan hub,Pasong Kawayan Hub,GMA,SOL,GMA SOL,,10,1,1,1,3,5,2,,10,,,,,,,,1,1,1,3,5,2
+1,Biclatan HubPasong Kawayan Hub,Biclatan Hub,Pasong Kawayan Hub,GMA,SOL,GMA SOL,,10,1,1,1,3,5,2,,10,,,,,,,,1,1,1,3,5,2
 1,Pasong Kawayan HubSOC 5,Pasong Kawayan Hub,SOC 5,GMA,SOL,GMA SOL,,50,6,6,7,13,25,9,,50,2,2,2,2,3,2,,8,8,9,15,28,11
 1,IM-WarehouseBatangas Hub,IM-Warehouse,Batangas Hub,LUZ,SOL,FAR SOL,,55,7,7,8,14,28,10,,55,,,,,,,,7,7,8,14,28,10
 1,Pasong Kawayan HubSOC 5 Parking,Pasong Kawayan Hub,SOC 5 Parking,GMA,SOL,GMA SOL,,50,6,6,7,13,25,9,,50,2,2,2,2,3,2,,8,8,9,15,28,11
@@ -6998,14 +6998,14 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,OP Tala Caloocan HubNorth East Caloocan Hub,OP Tala Caloocan Hub,North East Caloocan Hub,MM,NCR,MM,,5,1,1,1,1,3,1,,5,,,,,,,,1,1,1,1,3,1
 1,Marilao-Abangan HubMFM North Caloocan,Marilao-Abangan Hub,MFM North Caloocan,MM,NCR,MM,,17,2,2,2,4,9,3,,17,,,,,,,,2,2,2,4,9,3
 1,Escoda HubOP Santa Mesa Manila Hub,Escoda Hub,OP Santa Mesa Manila Hub,MM,NCR,MM,,5,1,1,1,1,3,1,,5,,,,,,,,1,1,1,1,3,1
-1,San Jose HubBongabon Hub,San Jose Hub,Bongabon Hub,LUZ,NOL,FAR NOL,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,San Jose HubBongabon Hub,San Jose Hub,Bongabon Hub,LUZ,NOL,FAR NOL,,31,4,4,4,8,16,6,,31,,,,,,,,4,4,4,8,16,6
+1,Rosario-La Union HubSOC 9 Parking,Rosario-La Union Hub,SOC 9 Parking,GMA,NOL,GMA NOL,,189,24,24,27,47,95,34,,189,2,2,2,2,3,2,,26,26,29,49,98,36
+1,Pasong Tamo HubPayatas B Hub,Pasong Tamo Hub,Payatas B Hub,MM,NCR,MM,,14,2,2,2,4,7,3,,14,,,,,,,,2,2,2,4,7,3
+1,Payatas B HubParada Hub,Payatas B Hub,Parada Hub,MM,NCR,MM,,19,2,2,3,5,10,3,,19,,,,,,,,2,2,3,5,10,3
+1,SOC 9San Antonio-Zambales Hub,SOC 9,San Antonio-Zambales Hub,LUZ,NOL,FAR NOL,,159,20,20,23,40,80,29,,159,2,2,2,2,3,2,,22,22,25,42,83,31
+1,Aliaga HubSOC 9 Parking,Aliaga Hub,SOC 9 Parking,GMA,NOL,GMA NOL,,117,15,15,17,29,59,21,,117,2,2,2,2,3,2,,17,17,19,31,62,23
+1,SOC 9 ParkingGuiguinto Hub,SOC 9 Parking,Guiguinto Hub,GMA,NOL,GMA NOL,,12,2,2,2,3,6,2,,12,2,2,2,2,3,2,,4,4,4,5,9,4
+1,Santa Rosa HubFTI Hub,Santa Rosa Hub,FTI Hub,MM,NCR,MM,,41,5,5,6,10,21,7,,41,,,,,,,,5,5,6,10,21,7
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
