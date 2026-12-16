@@ -7020,7 +7020,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 9Binmaley Hub,SOC 9,Binmaley Hub,LUZ,NOL,FAR NOL,,197,25,25,28,49,99,36,,197,2,2,2,2,3,2,,27,27,30,51,102,38
 1,Cabuyao HubPasay Hub,Cabuyao Hub,Pasay Hub,MM,NCR,MM,,44,6,6,6,11,22,8,,44,,,,,,,,6,6,6,11,22,8
 1,San Fabian HubDagupan-Pantal Hub,San Fabian Hub,Dagupan-Pantal Hub,LUZ,NOL,FAR NOL,,15,2,2,2,4,8,3,,15,,,,,,,,2,2,2,4,8,3
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,SOC 9 ParkingBolinao Hub,SOC 9 Parking,Bolinao Hub,LUZ,NOL,FAR NOL,,261,33,33,37,65,131,47,,261,2,2,2,2,3,2,,35,35,39,67,134,49
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0

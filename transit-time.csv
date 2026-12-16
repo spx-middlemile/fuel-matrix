@@ -1,0 +1,3650 @@
+l_from_station_name,l_next_station_name,final_targets
+soc 9,baliuag hub,0.5
+soc 9,pilar hub,2.5
+abra-bucay hub,soc 6,11.0
+agdangan hub,catanauan hub,2.0
+agdangan hub,mfm laguna,5.0
+agdangan hub,atimonan hub,1.0
+agdangan hub,mulanay hub,2.0
+agdangan hub,pagbilao hub,1.0
+agdangan hub,soc 5,4.5
+agoo hub,naguilian hub,1.0
+agoo hub,soc 6,7.5
+agoo hub,tubao hub,0.5
+agoo hub,mfm pulilan,6.0
+agoo hub,mfm guiguinto,6.5
+agoo hub,soc 4,5.0
+agoo hub,tarlac hub,3.5
+aguilar hub,soc 6,8.0
+aguilar hub,soc 6 parking,9.5
+aguilar hub,mfm guiguinto,4.0
+aguilar hub,mangatarem hub,0.5
+aguilar hub,mfm pulilan,4.5
+aguilar hub,soc 4,7.5
+airport loop,airport loop - skyway,0.5
+airport loop,soc 5,1.5
+airport loop,soc 8,2.0
+airport loop - pal,airport loop,0.5
+airport loop - skyway,airport loop,0.5
+airport loop - skyway,soc 5,1.0
+airport loop - skyway,soc 8,1.5
+aklan hub,ibajay hub,0.5
+alaminos hub,soc 6 parking,9.0
+alaminos hub,dasol hub,1.0
+alaminos hub,soc 6,8.5
+alaminos hub,mfm guiguinto,7.0
+alaminos hub,sual hub,0.5
+alaminos hub,mfm pulilan,5.0
+alaminos hub,bolinao hub,1.5
+alaminos hub,soc 4,8.5
+albay dc,soc 5,17.5
+albay dc,soc 5 parking,17.5
+alcala hub,soc 6,7.5
+alcala hub,mfm pulilan,4.0
+alcala hub,mfm guiguinto,5.5
+alcala hub,malasiqui hub,1.0
+alcala hub,bayambang hub,1.0
+alcala hub,soc 4,4.0
+alcala hub,tarlac hub,9.5
+alfonso hub,soc 5,1.5
+alfonso hub,soc 5 parking,2.0
+alfonso hub,soc 8 parking,2.0
+aliaga hub,mfm guiguinto,3.5
+aliaga hub,quezon ne hub,0.5
+aliaga hub,soc 9,5.0
+aliaga hub,mfm pulilan,3.0
+aliaga hub,soc 4,3.0
+aliaga hub,soc 4 parking,4.0
+almanza uno hub,soc 8 parking,1.5
+almanza uno hub,las pinas hub,0.5
+almanza uno hub,soc 5 parking,1.0
+almanza uno hub,soc 8,1.0
+amadeo hub,alfonso hub,1.0
+amadeo hub,soc 5 parking,1.5
+amadeo hub,soc 5,1.5
+amadeo hub,soc 8 parking,1.5
+amang rodriguez hub,soc 5,2.0
+amang rodriguez hub,soc 11,2.5
+amang rodriguez hub,soc 5 parking,2.5
+amang rodriguez hub,ugong pasig hub,1.5
+amang rodriguez hub,soc 6,1.5
+amang rodriguez hub,soc 6 parking,1.5
+amang rodriguez hub,soc 8 parking,4.5
+amparo hub,soc 6 parking,3.0
+amparo hub,soc 6,3.0
+anao hub,soc 6 parking,3.5
+anao hub,soc 9,1.5
+anao hub,soc 6,3.5
+anao hub,magalang hub,0.5
+angat hub,soc 6,2.0
+angat hub,bustos hub,1.0
+angat hub,soc 6 parking,2.0
+angeles hub,mfm pulilan,2.5
+angeles hub,soc 6,2.0
+angeles hub,soc 6 parking,2.5
+angeles hub,soc 5 parking,7.0
+angeles hub,mabalacat hub,1.0
+angono hub,soc 5 parking,2.0
+angono hub,binangonan hub,0.5
+angono hub,soc 5,2.0
+angono hub,taytay hub,2.0
+angono hub,baytown hub,0.5
+angono hub,soc 8 parking,2.0
+Antipolo Hub,Baras Hub,0.5
+antipolo hub,soc 5,2.5
+antipolo hub,soc 8 parking,2.5
+apalit hub,soc 6 parking,2.0
+apalit hub,soc 6,2.0
+apalit hub,calumpit hub,1.0
+apelo hub,arnaiz hub,0.5
+apelo hub,soc 11,1.5
+apelo hub,soc 5 parking,1.5
+apelo hub,makati-magallanes hub,0.5
+apelo hub,soc 6,2.0
+apelo hub,soc 6 parking,2.0
+apelo hub,soc 8 parking,1.0
+arayat hub,soc 9,16.5
+arayat hub,mfm pulilan,2.5
+arayat hub,soc 6 parking,2.0
+arayat hub,soc 6,2.0
+arayat hub,mfm guiguinto,2.0
+arayat hub,soc 8 parking,5.5
+arnaiz hub,apelo hub,0.5
+arnaiz hub,soc 5,1.5
+arnaiz hub,soc 5 parking,1.5
+arnaiz hub,soc 11,1.5
+arnaiz hub,ruhale hub,2.0
+arnaiz hub,soc 6,2.0
+arnaiz hub,soc 6 parking,2.0
+asingan hub,soc 6,7.5
+asingan hub,mfm guiguinto,5.0
+asingan hub,soc 6 parking,4.5
+asingan hub,umingan hub,3.0
+asingan hub,tayug hub,0.5
+asingan hub,soc 9,3.0
+asingan hub,mfm pulilan,4.5
+asingan hub,soc 4,7.5
+atimonan hub,pagbilao hub,1.0
+atimonan hub,balubad hub,0.5
+atimonan hub,soc 5 parking,5.0
+atimonan hub,soc 5,5.0
+atimonan hub,agdangan hub,1.0
+bacolor hub,santa rita hub,0.5
+bacolor hub,soc 6,2.5
+bacolor hub,soc 6 parking,2.5
+bacolor hub,guagua hub,0.5
+bacoor hub,soc 5 parking,1.5
+bacoor hub,soc 5,1.5
+bacoor hub,mambog hub,0.5
+bacoor hub,cavite hub,7.5
+bacoor hub,soc 8 parking,1.5
+bagac hub,mfm pulilan,4.0
+bagac hub,soc 6,3.5
+bagac hub,mfm guiguinto,3.5
+bagac hub,soc 6 parking,6.5
+bagac hub,morong-bataan hub,1.0
+bagong barrio hub,soc 6,3.5
+bagong barrio hub,soc 6 parking,2.0
+bagong barrio hub,camanava hub,0.5
+bagumbayan hub,soc 8 parking,1.5
+bagumbayan hub,soc 5 parking,1.0
+bagumbayan hub,soc 8,1.5
+bagumbayan hub,fti hub,1.0
+bagumbayan hub,canlalay hub,0.5
+bagumbayan hub,taguig hub,0.5
+bagumbong hub,soc 6 parking,1.0
+bagumbong hub,soc 6,1.0
+balaoan hub,soc 6,10.5
+balaoan hub,mfm pulilan,7.0
+balaoan hub,urdaneta hub,3.5
+balaoan hub,soc 6 parking,8.5
+balaoan hub,la union hub,1.5
+balaoan hub,mfm guiguinto,16.5
+balaoan hub,naguilian hub,2.0
+balaoan hub,soc 4,10.0
+balayan hub,mfm laguna,2.5
+balayan hub,soc 8,2.5
+balayan hub,op nasugbu batangas hub,1.0
+balayan hub,soc 8 parking,2.5
+balibago hub,soc 5 parking,1.0
+balibago hub,soc 8 parking,0.5
+balibago hub,soc 5,1.0
+balibago hub,soc 8,0.5
+balibago hub,soc 11,1.0
+balingasa hub,soc 6 parking,1.5
+balingasa hub,soc 6,1.5
+baliuag hub,soc 6 parking,2.0
+baliuag hub,soc 9,0.5
+baliuag hub,san rafael hub,0.5
+baliuag hub,soc 6,2.0
+baliuag hub,plaridel hub,0.5
+baltao hub,cainta hub,0.5
+baltao hub,soc 5,1.5
+baltao hub,soc 8 parking,2.5
+bamban hub,mfm guiguinto,2.0
+bamban hub,soc 6,2.0
+bamban hub,mfm pulilan,2.0
+bamban hub,soc 6 parking,2.0
+bambang hub,soc 6 parking,0.5
+bambang pasig hub,soc 11,2.5
+bambang pasig hub,soc 5 parking,2.0
+bambang pasig hub,soc 8 parking,1.5
+bambang pasig hub,kalawaan hub,0.5
+bambang pasig hub,op kalawaan hub,0.5
+bambang pasig hub,soc 4,8.0
+bambang pasig hub,soc 6,2.0
+bambang pasig hub,soc 6 parking,2.0
+banca-victoria hub,pila hub,0.5
+banca-victoria hub,soc 5,1.5
+bangued hub,soc 4,2.0
+baras hub,soc 5,2.5
+baras hub,soc 5 parking,2.5
+baras hub,soc 8 parking,3.5
+basista hub,soc 6,7.0
+basista hub,bayambang hub,0.5
+basista hub,mfm pulilan,3.5
+basista hub,soc 6 parking,6.5
+batangas hub,soc 5,1.5
+batangas hub,soc 5 parking,1.5
+batangas hub,bauan hub,1.0
+batangas hub,soc 8,2.0
+batangas hub,soc 8 parking,2.0
+batangas san rafael hub,santo tomas hub,0.5
+batangas san rafael hub,mfm laguna,0.5
+batangas san rafael hub,soc 5,0.5
+batangas san rafael hub,soc 8 parking,0.5
+batangas-bolbok hub,mfm laguna,1.5
+batangas-bolbok hub,pallocan hub,0.5
+batangas-bolbok hub,soc 5 parking,2.0
+batangas-bolbok hub,soc 5,1.5
+batangas-bolbok hub,soc 8 parking,2.0
+batangas-san juan hub,soc 5 parking,3.0
+batangas-san juan hub,mfm laguna,2.5
+batangas-san juan hub,soc 5,2.5
+batangas-san juan hub,candelaria hub,1.0
+batangas-san juan hub,soc 8 parking,3.0
+batasan hub,soc 6 parking,1.5
+batasan hub,m.balara hub,1.0
+batasan hub,soc 6,1.5
+bauan hub,soc 5,1.5
+bauan hub,soc 5 parking,2.0
+bauan hub,op mabini batangas hub,1.0
+bauan hub,mfm laguna,1.5
+bauan hub,soc 8 parking,2.0
+bay hub,los banos hub,0.5
+bay hub,soc 5,1.0
+bay hub,soc 5 parking,1.5
+bay hub,soc 8 parking,1.0
+bayambang hub,soc 6,7.5
+bayambang hub,soc 5 parking,7.0
+bayambang hub,alcala hub,1.0
+bayambang hub,mfm guiguinto,5.0
+bayambang hub,basista hub,0.5
+bayambang hub,soc 6 parking,3.5
+bayambang hub,mfm pulilan,4.0
+bayambang hub,soc 4,4.5
+baytown hub,soc 5,2.0
+baytown hub,soc 5 parking,3.0
+bf homes hub,dasa hub,0.5
+bf homes hub,soc 5 parking,1.5
+bf homes hub,soc 8,1.0
+bf homes hub,soc 8 parking,1.0
+biclatan hub,soc 5 parking,1.5
+biclatan hub,silang hub,1.0
+biclatan hub,soc 5,1.5
+biclatan hub,soc 8,1.5
+biclatan hub,soc 8 parking,1.5
+binalonan hub,soc 6,8.0
+binalonan hub,mfm pulilan,4.5
+binalonan hub,mfm guiguinto,4.5
+binalonan hub,soc 6 parking,5.5
+binalonan hub,soc 4,5.0
+binan hub,calamba hub,0.5
+binan hub,soc 11,1.0
+binan hub,soc 5,1.0
+binan hub,calabuso hub,0.5
+binan hub,soc 8,1.0
+binan hub,airport loop - skyway,1.5
+binan hub,canlalay hub,0.5
+binan hub,soc 5 parking,1.5
+binan hub,soc 8 parking,1.0
+binangonan hub,soc 5,2.0
+binangonan hub,im-warehouse,2.0
+binangonan hub,soc 5 parking,2.0
+binangonan hub,soc 8 parking,2.0
+bocaue hub,soc 9,1.0
+bocaue hub,soc 6,1.0
+bocaue hub,soc 6 parking,1.0
+bocaue hub,soc 8 parking,0.5
+bocaue hub,bulacan hub,0.5
+bohol dc,mandaue dc,29.0
+bohol dc,soc 8,91.0
+bohol dc,calbayog dc,44.5
+bohol dc,tacloban dc,33.0
+bolinao hub,sual hub,2.0
+bolinao hub,soc 6,10.0
+bolinao hub,mfm guiguinto,7.5
+bolinao hub,mfm pulilan,7.5
+bolinao hub,dasol hub,3.0
+bolinao hub,alaminos hub,1.5
+bolinao hub,rosales hub,3.5
+bolinao hub,soc 4,6.0
+bongabon hub,soc 9,4.0
+bongabon hub,soc 6,4.5
+bongabon hub,mfm guiguinto,4.5
+bongabon hub,mfm pulilan,4.5
+bongabon hub,cabanatuan-lourdes hub,1.0
+bongabon hub,soc 4,4.0
+bucal hub,soc 5,0.5
+bucal hub,soc 5 parking,0.5
+bucal hub,meycauayan hub,0.5
+bucal hub,mfm laguna,1.0
+bucal hub,soc 8,1.0
+bucal hub,soc 8 parking,1.0
+bulacan hub,soc 6 parking,1.5
+bulacan hub,soc 6,1.5
+bulacan hub,soc 8 parking,0.5
+bulacan hub,calumpit hub,1.0
+bulacan hub,guiguinto hub,1.0
+burgos hub,soc 5,3.0
+burgos hub,soc 8 parking,0.5
+burgos hub,soc 5 parking,3.0
+bustos hub,mfm guiguinto,1.0
+bustos hub,soc 6,1.5
+bustos hub,soc 6 parking,1.5
+bustos hub,san rafael hub,0.5
+bustos hub,angat hub,1.0
+bustos hub,soc 9,0.5
+bustos hub,gapan hub,1.5
+bustos hub,matatalaib-tarlac hub,1.5
+bustos hub,soc 4 parking,1.0
+caa hub,soc 8,1.5
+caa hub,manuyo uno hub,1.0
+caa hub,soc 8 parking,1.5
+caa hub,soc 5 parking,2.0
+caa hub,las pinas hub,1.0
+cabanatuan hub,mfm pulilan,3.5
+cabanatuan hub,mfm guiguinto,3.5
+cabanatuan hub,soc 9,4.0
+cabanatuan hub,soc 6 parking,4.5
+cabanatuan hub,cabanatuan-lourdes hub,0.5
+cabanatuan hub,soc 6,7.0
+cabanatuan hub,soc 4,3.0
+cabanatuan hub,soc 4 parking,3.0
+cabanatuan-lourdes hub,soc 9,4.0
+cabanatuan-lourdes hub,soc 6,9.5
+cabanatuan-lourdes hub,mfm guiguinto,3.5
+cabanatuan-lourdes hub,soc 6 parking,5.5
+cabanatuan-lourdes hub,mfm pulilan,3.5
+cabanatuan-lourdes hub,cabanatuan hub,0.5
+cabanatuan-lourdes hub,soc 4,3.0
+cabanatuan-lourdes hub,soc 4 parking,3.0
+cabuyao hub,san isidro hub,0.5
+cabuyao hub,soc 5,1.0
+cabuyao hub,pulilan hub,0.5
+cabuyao hub,soc 5 parking,1.0
+cabuyao hub,soc 8 parking,0.5
+cache wh 1,soc 11,0.5
+cache wh 1,soc 5,0.5
+cache wh 1,soc 8 parking,0.5
+cache wh 1,loma de gato hub,3.0
+cache wh 1,im-warehouse,0.5
+cache wh 1,taytay hub,1.5
+cache wh 1,las pinas hub,1.5
+cache wh 1,soc 8,0.5
+cache wh 1,soc 5 parking,1.0
+cache wh 1,ruhale hub,1.0
+cache wh 1,tunasan hub,0.5
+cache wh 1,redgold hub,1.5
+cagayan dc,soc 6 parking,14.5
+cagayan dc,soc 6,17.0
+cainta hub,soc 5,2.0
+cainta hub,q plaza hub,0.5
+cainta hub,soc 5 parking,2.0
+cainta hub,soc 8 parking,1.5
+calabuso hub,soc 11,1.0
+calabuso hub,soc 8,1.0
+calabuso hub,im-warehouse,0.5
+calabuso hub,soc 8 parking,1.0
+calabuso hub,binan hub,0.5
+calabuso hub,soc 5 parking,1.5
+calamba hub,soc 5,0.5
+calamba hub,bucal hub,0.5
+calamba hub,las pinas dark store,2.0
+calamba hub,soc 8 parking,0.5
+calamba hub,soc 5 parking,0.5
+calamba hub,binan hub,3.0
+calamba hub,mfm laguna,0.5
+calbayog dc,soc 8,42.0
+caloocan hub,soc 6 parking,1.0
+caloocan hub,soc 6,1.0
+caloocan hub,soc 4,2.5
+caloocan hub,soc 8 parking,3.0
+calumpang hub,lucena hub,0.5
+calumpang hub,soc 5 parking,3.0
+calumpang hub,mfm laguna,3.0
+calumpang hub,soc 5,3.0
+calumpit hub,soc 6 parking,2.0
+calumpit hub,guiguinto hub,0.5
+calumpit hub,soc 6,2.0
+calumpit hub,soc 5 parking,3.5
+calumpit hub,apalit hub,3.5
+calzada taguig hub,ruhale hub,0.5
+calzada taguig hub,soc 6,7.5
+calzada taguig hub,soc 8,1.5
+calzada taguig hub,soc 8 parking,1.5
+camanava hub,soc 5 parking,2.5
+camanava hub,soc 6 parking,2.5
+camanava hub,bagong barrio hub,0.5
+camanava hub,bocaue parking,1.5
+camanava hub,soc 6,1.0
+camarines sur dc,albay dc,4.0
+camarines sur dc,soc 5,12.5
+camarines sur dc,soc 5 parking,11.0
+camarines sur dc,mfm laguna,14.5
+camarines sur dc,soc 8 parking,13.5
+camiling hub,mfm guiguinto,3.5
+camiling hub,soc 6 parking,3.5
+camiling hub,mfm pulilan,3.5
+camiling hub,soc 6,3.5
+camiling hub,bayambang hub,1.0
+candelaria hub,soc 5,2.5
+candelaria hub,mfm laguna,2.5
+candelaria hub,batangas-san juan hub,1.0
+candelaria hub,soc 8 parking,2.0
+candelaria hub,tiaong hub,1.0
+canlalay hub,soc 5 parking,1.0
+canlalay hub,soc 8 parking,1.0
+canlalay hub,soc 11,1.0
+canlalay hub,soc 8,1.0
+canlalay hub,binan hub,0.5
+canlubang hub,majada-canlubang hub,0.5
+canlubang hub,soc 5,0.5
+canlubang hub,soc 5 parking,0.5
+canlubang hub,sirang lupa hub,0.5
+canlubang hub,soc 8 parking,0.5
+canumay east hub,soc 5 parking,1.5
+canumay east hub,soc 6,1.0
+canumay east hub,soc 6 parking,1.0
+canumay east hub,caybiga hub,0.5
+canumay east hub,soc 8 parking,8.5
+capas hub,soc 6,2.5
+capas hub,mfm guiguinto,2.0
+capas hub,mfm pulilan,2.0
+capas hub,bamban hub,0.5
+capas hub,soc 6 parking,2.5
+carmona hub,soc 5 parking,1.5
+carmona hub,soc 5,1.0
+carmona hub,gma hub,0.5
+castillejos hub,subic hub,0.5
+castillejos hub,mfm pulilan,4.5
+castillejos hub,soc 9,4.5
+castillejos hub,soc 6 parking,5.0
+castillejos hub,mfm guiguinto,4.0
+castillejos hub,soc 6,6.0
+castillejos hub,san felipe hub,1.0
+castillejos hub,soc 4,3.5
+catanauan hub,mulanay hub,0.5
+catanauan hub,soc 5,6.5
+catanauan hub,soc 5 parking,6.5
+catanauan hub,agdangan hub,2.0
+catanauan hub,mfm laguna,5.5
+cavite hub,soc 5,2.0
+cavite hub,soc 5 parking,2.0
+cavite hub,lucena hub,5.5
+cavite hub,soc 8,1.5
+cavite hub,soc 8 parking,1.5
+caybiga hub,soc 6,1.0
+caybiga hub,canumay east hub,0.5
+caybiga hub,soc 6 parking,1.0
+caybiga hub,soc 8 parking,3.5
+cdo dc,soc 8,94.0
+cdo dc,surigao dc,11.0
+coloong hub,soc 6 parking,1.0
+coloong hub,soc 6,1.0
+coloong hub,obando hub,0.5
+concepcion hub,soc 6,2.5
+concepcion hub,urdaneta hub,2.0
+concepcion hub,mfm pulilan,2.0
+concepcion hub,soc 6 parking,2.5
+concepcion hub,santa cruz concepcion hub,0.5
+concepcion hub,capas hub,0.5
+concepcion hub,mfm guiguinto,2.0
+congressional hub,soc 6 parking,1.5
+congressional hub,cubao hub,0.5
+congressional hub,soc 6,1.5
+coron hub,soc 8,398.0
+cubao hub,soc 6,2.0
+cubao hub,soc 6 parking,2.0
+cubao hub,soc 8 parking,3.5
+cubao hub,wack wack hub,1.0
+culiat hub,soc 6 parking,1.5
+culiat hub,soc 6,1.5
+cupang hub,soc 8 parking,1.0
+cupang hub,las pinas hub,0.5
+cupang hub,almanza uno hub,0.5
+cupang hub,soc 5 parking,1.0
+cupang hub,soc 8,1.0
+cupang hub,soc 5,1.5
+daanghari navotas hub,soc 6 parking,1.5
+daanghari navotas hub,soc 6,1.5
+dagupan hub,soc 6,8.0
+dagupan hub,mfm pulilan,5.5
+dagupan hub,soc 9,0.5
+dagupan hub,mfm guiguinto,6.0
+dagupan hub,dagupan-pantal hub,0.5
+dagupan hub,soc 4,6.0
+dagupan-pantal hub,mfm pulilan,6.0
+dagupan-pantal hub,umingan hub,1.5
+dagupan-pantal hub,mfm guiguinto,6.5
+dagupan-pantal hub,soc 6 parking,4.0
+dagupan-pantal hub,soc 6,8.0
+dagupan-pantal hub,dagupan hub,0.5
+dagupan-pantal hub,guimba hub,4.0
+dagupan-pantal hub,soc 4,4.5
+dasa hub,bf homes hub,0.5
+dasa hub,soc 8,1.0
+dasa hub,soc 5 parking,1.0
+dasa hub,soc 8 parking,1.0
+dasmarinas hub,soc 5 parking,1.5
+dasmarinas hub,salitran hub,0.5
+dasmarinas hub,soc 5,1.5
+dasmarinas hub,soc 8 parking,1.5
+dasol hub,bolinao hub,2.0
+dasol hub,gama hub,1.0
+dasol hub,alaminos hub,1.5
+dasol hub,soc 6 parking,9.0
+dasol hub,mfm guiguinto,8.0
+dasol hub,soc 6,9.5
+dasol hub,urdaneta hub,3.0
+dasol hub,mfm pulilan,7.5
+dasol hub,soc 4,11.0
+dasol hub,sual hub,1.5
+dau hub,mfm pulilan,1.5
+dau hub,soc 6,2.0
+dau hub,soc 6 parking,2.0
+davao dc,soc 5,76.5
+davao dc,im-warehouse,93.0
+del monte ave hub,soc 6 parking,1.0
+del monte ave hub,soc 6,1.0
+deparo hub,soc 6,2.0
+deparo hub,soc 6 parking,1.5
+deparo hub,north east caloocan hub,0.5
+dimasalang hub,soc 5 parking,1.5
+dimasalang hub,soc 8,1.0
+dimasalang hub,soc 8 parking,1.0
+east qc hub,soc 6 parking,2.0
+east qc hub,soc 6,2.0
+escoda hub,im-warehouse,0.5
+escoda hub,mandaluyong hub,2.0
+escoda hub,op santa ana manila hub,0.5
+escoda hub,soc 8,0.5
+escoda hub,soc 11,2.0
+escoda hub,paco hub,0.5
+escoda hub,soc 5 parking,1.5
+escoda hub,soc 5,1.5
+escoda hub,palanca hub,0.5
+escoda hub,mini hub garden plaza,0.5
+escoda hub,soc 6,1.5
+escoda hub,soc 6 parking,1.5
+floridablanca hub,mfm pulilan,3.5
+floridablanca hub,soc 6,3.0
+floridablanca hub,soc 6 parking,3.0
+floridablanca hub,soc 4 parking,4.0
+fti hub,soc 5 parking,1.0
+fti hub,bagumbayan hub,1.0
+fti hub,soc 8,1.0
+fti hub,soc 8 parking,1.0
+gama hub,soc 9,8.5
+gama hub,mfm pulilan,8.0
+gama hub,mfm guiguinto,8.0
+gama hub,dasol hub,1.0
+gama hub,masinloc hub,1.5
+gama hub,soc 4,7.0
+gapan hub,soc 6 parking,2.5
+gapan hub,san antonio ne hub,1.0
+gapan hub,soc 6,5.0
+gapan hub,mfm pulilan,2.5
+gapan hub,mfm guiguinto,2.0
+gapan hub,soc 9,2.5
+gapan hub,san isidro ne hub,0.5
+gapan hub,soc 4,2.0
+gapan hub,soc 4 parking,2.5
+general mamerto natividad hub,mfm pulilan,3.5
+general mamerto natividad hub,mfm guiguinto,5.0
+general mamerto natividad hub,soc 6,3.5
+general mamerto natividad hub,soc 9,5.0
+general mamerto natividad hub,palayan ne hub,1.5
+general mamerto natividad hub,soc 4,4.0
+general trias hub,soc 5 parking,1.5
+general trias hub,soc 5,1.5
+general trias hub,soc 8,1.5
+general trias hub,soc 8 parking,1.5
+gensan dc,soc 5,85.0
+gma hub,soc 5 parking,1.0
+gma hub,soc 5,1.0
+gma hub,dasmarinas hub,1.5
+gma hub,soc 8,1.0
+gma hub,soc 8 parking,1.0
+gordon heights hub,soc 6 parking,4.0
+gordon heights hub,soc 9,4.5
+gordon heights hub,mfm guiguinto,3.0
+gordon heights hub,mfm pulilan,3.5
+gordon heights hub,soc 6,4.0
+gordon heights hub,soc 4,3.0
+gordon heights hub,soc 4 parking,4.0
+gordon heights hub,soc 5,6.5
+guagua hub,soc 9,2.0
+guagua hub,soc 6 parking,2.0
+guagua hub,soc 6,2.0
+guagua hub,lubao hub,0.5
+guiguinto hub,soc 9,2.5
+guiguinto hub,calumpit hub,1.0
+guiguinto hub,soc 6,1.5
+guiguinto hub,soc 5 parking,2.0
+guiguinto hub,soc 6 parking,2.5
+guimba hub,mfm pulilan,3.5
+guimba hub,mfm guiguinto,5.0
+guimba hub,quezon ne hub,0.5
+guimba hub,soc 6 parking,3.0
+guimba hub,soc 9,4.5
+guimba hub,soc 4,4.0
+guimba hub,talavera hub,1.0
+gumaca hub,soc 5,5.5
+gumaca hub,mfm laguna,5.5
+gumaca hub,lopez hub,1.0
+gumaca hub,atimonan hub,2.0
+gumaca hub,san narciso hub,3.0
+gumaca hub,tagkawayan hub,3.0
+hermosa hub,mfm pulilan,3.0
+hermosa hub,soc 6,3.0
+hermosa hub,mfm guiguinto,2.0
+hermosa hub,soc 6 parking,3.0
+holy spirit hub,m.balara hub,0.5
+holy spirit hub,soc 5,4.0
+holy spirit hub,soc 6,1.5
+holy spirit hub,soc 6 parking,1.5
+holy spirit hub,soc 8,2.5
+hugo perez hub,soc 5 parking,1.5
+hugo perez hub,soc 5,1.5
+iba hub,masinloc hub,1.0
+iba hub,soc 9,7.0
+iba hub,mfm guiguinto,6.0
+iba hub,mfm pulilan,6.0
+iba hub,san felipe hub,1.5
+iba hub,soc 6,7.5
+iba hub,soc 4,5.0
+iba hub,soc 4 parking,11.0
+iba hub,soc 8 parking,8.5
+im-warehouse,soc 6 parking,2.5
+im-warehouse,makati hub,1.0
+im-warehouse,loma de gato hub,4.5
+im-warehouse,atimonan hub,4.5
+im-warehouse,ugong pasig hub,1.0
+im-warehouse,redgold dark store,2.0
+im-warehouse,majada-canlubang hub,1.0
+im-warehouse,san isidro hub,1.0
+im-warehouse,mfm valenzuela,4.5
+im-warehouse,san ildefonso hub,2.5
+im-warehouse,pasig hub,2.0
+im-warehouse,airport loop - pal,1.5
+im-warehouse,second avenue hub,3.5
+im-warehouse,soc 6,2.5
+im-warehouse,mfm pulilan,4.5
+im-warehouse,mfm marikina,3.0
+im-warehouse,payatas hub,3.0
+im-warehouse,tunasan hub,1.0
+im-warehouse,mfm ugong,1.5
+im-warehouse,ruhale hub,2.5
+im-warehouse,soc 8 parking,0.5
+im-warehouse,mfm tipas,2.5
+im-warehouse,canumay east hub,1.5
+im-warehouse,upper marikina hub,3.5
+im-warehouse,mfm north caloocan,3.5
+im-warehouse,mabalacat hub,2.5
+im-warehouse,pasig-rosario hub,1.5
+im-warehouse,soc 9,4.0
+im-warehouse,san juan hub,2.0
+im-warehouse,san pedro hub,1.0
+im-warehouse,bayambang hub,5.5
+im-warehouse,calumpit hub,4.0
+im-warehouse,cache wh 1,1.0
+im-warehouse,porac hub,3.5
+im-warehouse,mfm guiguinto,2.5
+im-warehouse,indang hub,2.0
+im-warehouse,calamba hub,13.5
+im-warehouse,plaridel hub,3.0
+im-warehouse,guiguinto hub,3.0
+im-warehouse,soc 5,0.5
+im-warehouse,sp del remedio hub,1.5
+im-warehouse,airport loop - skyway,2.0
+im-warehouse,mfm plaridel,4.5
+im-warehouse,pulong santa cruz hub,1.0
+im-warehouse,soc 8,0.5
+im-warehouse,san jose del monte hub,14.0
+im-warehouse,tandang sora dark store,3.5
+im-warehouse,sjdm-gaya gaya dark store,2.5
+im-warehouse,soc 5 parking,0.5
+im-warehouse,angeles hub,6.5
+im-warehouse,tanauan hub,0.5
+im-warehouse,pila hub,1.5
+im-warehouse,camanava hub,1.5
+im-warehouse,amang rodriguez hub,6.5
+im-warehouse,bambang pasig hub,2.5
+im-warehouse,paombong hub,5.0
+im-warehouse,dimasalang hub,1.0
+im-warehouse,mfm pasig,2.0
+im-warehouse,taytay dark store,1.5
+im-warehouse,airport loop,1.5
+im-warehouse,burgos hub,2.0
+im-warehouse,binangonan hub,2.5
+im-warehouse,pagsanjan hub,2.0
+im-warehouse,pasay hub,1.5
+im-warehouse,soc 11,0.5
+im-warehouse,marilao hub,2.0
+im-warehouse,escoda hub,1.5
+im-warehouse,tanza hub,3.0
+im-warehouse,mercedes hub,2.0
+im-warehouse,arnaiz hub,1.0
+im-warehouse,pampanga hub,3.5
+im-warehouse,mfm south,1.5
+im-warehouse,pulilan hub,4.5
+im-warehouse,lower qc hub,2.0
+im-warehouse,apelo hub,1.5
+im-warehouse,arayat hub,4.5
+im-warehouse,balibago hub,1.0
+im-warehouse,bauan hub,1.5
+im-warehouse,cubao hub,3.0
+im-warehouse,cupang hub,3.5
+im-warehouse,lipa hub,1.0
+im-warehouse,mexico hub,5.0
+im-warehouse,nasugbu hub,3.0
+im-warehouse,northwest caloocan hub,4.5
+im-warehouse,paliparan hub,1.5
+im-warehouse,q plaza hub,3.5
+im-warehouse,redgold hub,3.5
+im-warehouse,salitran hub,1.0
+im-warehouse,san jose hub,10.0
+im-warehouse,san miguel hub,3.5
+im-warehouse,santa rosa hub,1.0
+im-warehouse,sjdm-gaya gaya hub,4.0
+im-warehouse,sjdm-kaypian hub,4.5
+im-warehouse,soc 4,4.0
+im-warehouse,subic hub,11.5
+im-warehouse,taal hub,2.5
+im-warehouse,trece martires hub,2.0
+im-warehouse,upper antipolo hub,3.0
+imus hub,molino hub,0.5
+imus hub,soc 5 parking,1.5
+imus hub,soc 5,1.5
+imus hub,malagasang hub,0.5
+imus hub,soc 8,1.5
+imus hub,soc 8 parking,1.5
+indang hub,soc 5 parking,2.0
+infanta hub,real hub,0.5
+infanta hub,soc 5,5.0
+infanta hub,soc 5 parking,5.5
+infanta hub,mfm laguna,4.5
+isabela dc,mfm pulilan,12.5
+isabela dc,soc 6,10.0
+isabela dc,mfm guiguinto,14.0
+isabela dc,soc 6 parking,10.0
+jaboneros hub,soc 11,2.5
+jaboneros hub,mini hub lavezares,0.5
+jaboneros hub,soc 5 parking,2.0
+jaboneros hub,soc 6,1.5
+jaboneros hub,soc 6 parking,1.5
+jaen hub,mfm guiguinto,2.5
+jaen hub,soc 9,4.0
+jaen hub,san leonardo hub,1.0
+jaen hub,gapan hub,1.0
+jaen hub,san antonio ne hub,0.5
+jaen hub,cabanatuan hub,1.0
+jaen hub,mfm pulilan,3.0
+jaen hub,mini hub garden plaza,1.5
+jaen hub,soc 4,2.0
+jaen hub,soc 4 parking,3.0
+kalawaan hub,bambang pasig hub,0.5
+kalawaan hub,soc 6,3.0
+la paz-tarlac hub,mfm pulilan,3.0
+la paz-tarlac hub,soc 6 parking,3.0
+la paz-tarlac hub,cabanatuan hub,1.0
+la paz-tarlac hub,mfm guiguinto,2.5
+la paz-tarlac hub,soc 6,3.0
+la paz-tarlac hub,abra-bucay hub,1.0
+la paz-tarlac hub,bamban hub,1.5
+la paz-tarlac hub,camiling hub,1.0
+la union hub,mfm guiguinto,7.0
+la union hub,soc 6,15.0
+la union hub,naguilian hub,1.0
+la union hub,balaoan hub,1.0
+la union hub,mfm pulilan,7.0
+la union hub,soc 4,6.0
+las pinas dark store,soc 5 parking,0.5
+las pinas hub,soc 8,1.5
+las pinas hub,soc 5 parking,1.5
+las pinas hub,almanza uno hub,0.5
+las pinas hub,soc 8 parking,1.5
+las pinas hub,im-warehouse,1.0
+las pinas hub,cupang hub,0.5
+las pinas hub,caa hub,1.0
+las pinas hub,manuyo uno hub,1.0
+legazpi hub,soc 5 parking,19.5
+legazpi hub,soc 8 parking,18.5
+lemery hub,soc 5 parking,2.0
+lemery hub,mfm laguna,2.0
+lemery hub,taal hub,0.5
+lemery hub,soc 5,2.0
+lemery hub,soc 8,2.5
+lemery hub,soc 8 parking,2.5
+liliw hub,soc 5 parking,2.0
+liliw hub,soc 5,2.0
+liliw hub,mfm laguna,2.0
+liliw hub,soc 8,2.5
+liliw hub,soc 8 parking,2.5
+limay hub,soc 6,3.5
+limay hub,soc 6 parking,3.5
+limay hub,mfm guiguinto,3.0
+lingayen hub,mfm pulilan,6.0
+lingayen hub,soc 6 parking,8.5
+lingayen hub,mfm guiguinto,6.5
+lingayen hub,soc 6,8.5
+lingayen hub,san fabian hub,2.0
+lingayen hub,aguilar hub,8.5
+lingayen hub,alaminos hub,1.5
+lingayen hub,soc 4,5.0
+lingunan hub,soc 6,1.0
+lingunan hub,soc 6 parking,1.0
+lingunan hub,viente reales hub,1.0
+lipa hub,soc 5,1.0
+lipa hub,soc 5 parking,1.5
+lipa hub,padre garcia hub,1.0
+lipa hub,sabang hub,0.5
+lipa hub,soc 8 parking,1.0
+loma de gato hub,soc 5 parking,5.0
+loma de gato hub,soc 6,1.5
+loma de gato hub,soc 6 parking,1.5
+loma de gato hub,meycauayan hub,4.0
+loma de gato hub,sjdm-gaya gaya hub,0.5
+lopez hub,gumaca hub,1.0
+lopez hub,soc 5 parking,7.0
+lopez hub,soc 5,5.5
+los banos hub,soc 5 parking,1.5
+los banos hub,soc 8 parking,1.0
+los banos hub,bay hub,0.5
+los banos hub,soc 5,1.0
+lower qc hub,soc 5 parking,3.0
+lower qc hub,cubao hub,0.5
+lower qc hub,im-warehouse,2.0
+lower qc hub,reliance hub,2.0
+lower qc hub,soc 5,1.0
+lower qc hub,soc 6,1.5
+lower qc hub,soc 6 parking,1.5
+lower qc hub,soc 8 parking,2.0
+lubao hub,soc 6,2.0
+lubao hub,soc 9,36.0
+lubao hub,mfm guiguinto,1.5
+lubao hub,soc 6 parking,2.0
+lubao hub,mfm pulilan,2.0
+lubao hub,guagua hub,0.5
+lubao hub,soc 5,5.5
+lubao hub,soc 8 parking,4.0
+lucban hub,mauban hub,1.0
+lucban hub,mfm laguna,3.0
+lucena hub,mfm laguna,2.5
+lucena hub,calumpang hub,0.5
+lucena hub,soc 5 parking,4.0
+lucena hub,soc 5,3.0
+lucena hub,soc 8 parking,3.5
+m lozada hub,soc 5 parking,1.5
+m lozada hub,soc 8 parking,1.5
+m lozada hub,soc 8,1.5
+m lozada hub,mfm tipas,12.5
+m.balara hub,batasan hub,1.0
+m.balara hub,holy spirit hub,0.5
+m.balara hub,soc 6,1.5
+m.balara hub,soc 6 parking,1.5
+mabalacat hub,mabalacat-santa maria hub,0.5
+mabalacat hub,soc 6,2.5
+mabalacat hub,soc 5 parking,4.0
+mabalacat hub,soc 6 parking,2.5
+mabalacat hub,mfm pulilan,1.5
+mabalacat hub,soc 8 parking,2.5
+mabalacat-santa maria hub,soc 6,3.0
+mabalacat-santa maria hub,soc 6 parking,3.5
+mabalacat-santa maria hub,mabalacat hub,0.5
+mabitac laguna hub,soc 11,3.5
+mabitac laguna hub,soc 5,3.0
+mabitac laguna hub,soc 5 parking,3.0
+mabitac laguna hub,pakil hub,0.5
+magalang hub,anao hub,0.5
+magalang hub,soc 6,2.0
+magalang hub,soc 6 parking,4.5
+magalang hub,apalit hub,1.5
+magalang hub,mfm guiguinto,2.0
+majada-canlubang hub,sirang lupa hub,0.5
+majada-canlubang hub,soc 5,0.5
+majada-canlubang hub,canlubang hub,0.5
+majada-canlubang hub,soc 5 parking,1.5
+makati hub,soc 11,2.0
+makati hub,soc 5 parking,1.5
+makati hub,soc 8 parking,0.5
+makati hub,soc 5,1.5
+makati hub,soc 6,3.0
+makati hub,soc 6 parking,3.0
+makati-magallanes hub,soc 5 parking,0.5
+makati-magallanes hub,apelo hub,0.5
+makati-magallanes hub,soc 6,1.5
+makati-magallanes hub,soc 6 parking,4.0
+malabon hub,soc 6 parking,1.5
+malabon hub,soc 6,1.5
+malabon hub,tinajeros hub,0.5
+malabon hub,coloong hub,1.0
+malagasang hub,general trias hub,0.5
+malagasang hub,soc 5 parking,1.5
+malagasang hub,soc 5,2.0
+malagasang hub,mfm laguna,1.5
+malagasang hub,mfm south,1.5
+malagasang hub,soc 8,1.5
+malagasang hub,soc 8 parking,1.5
+malasiqui hub,soc 6 parking,3.5
+malasiqui hub,mfm guiguinto,7.0
+malasiqui hub,soc 6,8.0
+malasiqui hub,mfm pulilan,3.5
+malasiqui hub,alcala hub,1.0
+malasiqui hub,bayambang hub,1.5
+malasiqui hub,soc 4,4.0
+malaya ibaba hub,soc 11,2.0
+malaya ibaba hub,soc 5 parking,2.0
+malaya ibaba hub,soc 6,1.5
+malaya ibaba hub,soc 6 parking,1.5
+mallig hub,soc 6 parking,11.5
+malolos hub,soc 6,1.5
+malolos hub,soc 6 parking,1.5
+malolos hub,soc 9,4.0
+malolos hub,pulilan hub,0.5
+malolos hub,bamban hub,2.5
+malvar hub,soc 5,1.0
+malvar hub,soc 5 parking,1.0
+malvar hub,mfm laguna,1.0
+malvar hub,soc 8 parking,1.0
+malvar hub,talisay batangas hub,1.0
+malvar hub,tanauan hub,0.5
+mambog hub,bacoor hub,0.5
+mambog hub,soc 5 parking,1.5
+mambog hub,soc 5,1.5
+mambog hub,soc 8,1.5
+mambog hub,soc 8 parking,1.5
+mambugan hub,redgold hub,0.5
+mambugan hub,soc 5,2.0
+mambugan hub,soc 8 parking,2.5
+mandaluyong hub,op santa ana manila hub,2.0
+mandaluyong hub,soc 5 parking,2.0
+mandaluyong hub,op santa mesa manila hub,0.5
+mandaluyong hub,soc 11,2.0
+mandaluyong hub,soc 5,3.0
+mandaluyong hub,soc 6,2.0
+mandaluyong hub,soc 6 parking,2.0
+mangaldan hub,mfm guiguinto,6.0
+mangaldan hub,mfm pulilan,5.5
+mangaldan hub,santa barbara hub,1.0
+mangaldan hub,lingayen hub,1.5
+mangaldan hub,soc 6,8.0
+mangaldan hub,san fabian hub,0.5
+mangaldan hub,soc 6 parking,3.5
+mangaldan hub,soc 4,6.0
+mangatarem hub,mfm pulilan,4.5
+mangatarem hub,aguilar hub,0.5
+mangatarem hub,soc 6,6.5
+mangatarem hub,mfm guiguinto,4.5
+mangatarem hub,camiling hub,1.0
+mangatarem hub,soc 4,4.0
+manuyo uno hub,soc 8 parking,1.5
+manuyo uno hub,soc 5 parking,1.5
+manuyo uno hub,soc 8,1.5
+manuyo uno hub,caa hub,1.0
+marcelo green hub,soc 8 parking,1.0
+marcelo green hub,soc 8,1.0
+marcelo green hub,sun valley hub,1.0
+marcelo green hub,soc 5 parking,1.0
+marcelo green hub,arnaiz hub,1.0
+marcelo green hub,im-warehouse,1.0
+marikina hub,soc 8 parking,0.5
+marikina hub,soc 5 parking,2.0
+marikina hub,soc 11,2.0
+marikina hub,upper marikina hub,1.0
+marikina hub,soc 5,5.5
+marikina hub,soc 6,2.0
+marikina hub,soc 6 parking,2.0
+marilao hub,soc 6,1.0
+marilao hub,soc 5 parking,2.0
+marilao hub,soc 6 parking,1.0
+marilao hub,bocaue hub,0.5
+marilao hub,sta maria hub,1.0
+marinduque hub,gasan hub,1.5
+mariveles hub,mfm guiguinto,3.5
+mariveles hub,soc 6,4.0
+mariveles hub,soc 6 parking,4.0
+mariveles hub,limay hub,0.5
+mariveles hub,soc 4,6.5
+masinloc hub,soc 6,6.0
+masinloc hub,soc 9,7.5
+masinloc hub,mfm guiguinto,7.5
+masinloc hub,soc 6 parking,8.5
+masinloc hub,gama hub,1.0
+masinloc hub,mfm pulilan,7.5
+masinloc hub,iba hub,1.0
+masinloc hub,soc 4,9.0
+matatalaib-tarlac hub,tarlac hub,0.5
+matatalaib-tarlac hub,soc 6,3.0
+matatalaib-tarlac hub,soc 6 parking,3.0
+matatalaib-tarlac hub,mfm guiguinto,2.5
+matatalaib-tarlac hub,mfm pulilan,2.5
+mauban hub,soc 5 parking,4.0
+mauban hub,soc 5,4.0
+mauban hub,lucban hub,1.0
+mauban hub,mfm laguna,4.5
+maybunga hub,soc 5 parking,2.0
+maybunga hub,soc 11,2.0
+maybunga hub,mini hub felix ave,0.5
+maybunga hub,soc 6,2.0
+maybunga hub,soc 6 parking,2.0
+mercedes hub,soc 5 parking,2.0
+mercedes hub,soc 11,2.0
+mexico hub,soc 6,1.5
+mexico hub,soc 6 parking,1.5
+mexico hub,mfm pulilan,1.5
+mexico hub,mfm guiguinto,1.0
+mexico hub,soc 8 parking,5.0
+meycauayan hub,soc 8 parking,0.5
+meycauayan hub,soc 6 parking,1.0
+meycauayan hub,soc 6,1.0
+meycauayan hub,malaya ibaba hub,1.5
+meycauayan hub,san fernando hub,1.5
+meycauayan hub,san jose del monte hub,7.0
+mfm cabuyao,soc 11,1.0
+mfm cabuyao,soc 8,0.5
+mfm cabuyao,soc 5,1.0
+mfm cabuyao,soc 9,3.0
+mfm cabuyao,soc 6,4.5
+mfm guiguinto,soc 9,1.0
+mfm guiguinto,mfm marikina,1.5
+mfm guiguinto,cache wh 1,2.5
+mfm guiguinto,soc 6,1.5
+mfm guiguinto,soc 5 parking,3.0
+mfm guiguinto,soc 8,3.0
+mfm guiguinto,soc 5,2.0
+mfm guiguinto,soc 11,3.0
+mfm guiguinto,soc 6 parking,1.5
+mfm guiguinto,soc 4,1.0
+mfm guiguinto,soc 4 parking,1.0
+mfm laguna,soc 9,3.0
+mfm laguna,soc 8,0.5
+mfm laguna,soc 5 parking,0.5
+mfm laguna,soc 5,0.5
+mfm laguna,soc 6,4.0
+mfm laguna,cache wh 1,1.0
+mfm laguna,soc 11,0.5
+mfm laguna,soc 8 parking,0.5
+mfm laguna,soc 4,3.0
+mfm marikina,soc 5 parking,2.0
+mfm marikina,soc 5,2.5
+mfm marikina,soc 11,2.5
+mfm marikina,soc 6,3.0
+mfm marikina,cache wh 1,2.5
+mfm marikina,soc 8,2.5
+mfm marikina,soc 9,2.0
+mfm north caloocan,soc 5 parking,3.5
+mfm north caloocan,soc 5,3.0
+mfm north caloocan,soc 8,3.0
+mfm north caloocan,soc 9,2.0
+mfm north caloocan,soc 6,1.5
+mfm north caloocan,cache wh 1,3.0
+mfm north caloocan,soc 11,3.0
+mfm pasig,soc 11,2.5
+mfm pasig,san juan hub,1.0
+mfm pasig,soc 6,3.0
+mfm pasig,cache wh 1,1.5
+mfm pasig,soc 9,2.5
+mfm pasig,soc 5 parking,3.5
+mfm pasig,soc 8,2.0
+mfm pasig,soc 5,2.5
+mfm plaridel,soc 9,0.5
+mfm plaridel,soc 5,3.0
+mfm plaridel,soc 6,2.5
+mfm plaridel,soc 5 parking,3.0
+mfm plaridel,cache wh 1,2.0
+mfm plaridel,soc 8,3.0
+mfm plaridel,soc 11,3.0
+mfm plaridel,mfm marikina,1.0
+mfm pulilan,soc 9 parking,2.5
+mfm pulilan,soc 5,3.0
+mfm pulilan,soc 11,3.5
+mfm pulilan,soc 6,1.0
+mfm pulilan,soc 5 parking,4.0
+mfm pulilan,soc 9,1.5
+mfm pulilan,soc 6 parking,1.0
+mfm pulilan,cache wh 1,3.0
+mfm pulilan,soc 8,3.0
+mfm south,soc 9,2.5
+mfm south,soc 8,1.0
+mfm south,soc 6,2.5
+mfm south,soc 5 parking,1.0
+mfm south,cache wh 1,1.5
+mfm south,soc 5,1.5
+mfm south,soc 11,1.0
+mfm south,soc 4,2.5
+mfm tipas,soc 5,2.0
+mfm tipas,soc 5 parking,1.0
+mfm tipas,soc 6,2.5
+mfm tipas,soc 11,2.0
+mfm tipas,soc 9,2.5
+mfm tipas,soc 8,2.0
+mfm tunasan,soc 5,1.0
+mfm tunasan,soc 6,4.0
+mfm tunasan,soc 8,1.0
+mfm tunasan,soc 11,1.0
+mfm tunasan,soc 9,2.5
+mfm tunasan,cache wh 1,1.0
+mfm ugong,soc 8,2.5
+mfm ugong,soc 11,2.5
+mfm ugong,soc 5,2.5
+mfm ugong,soc 9,1.5
+mfm ugong,soc 5 parking,2.5
+mfm ugong,cache wh 1,3.0
+mfm ugong,soc 6,2.0
+mfm valenzuela,soc 5 parking,3.0
+mfm valenzuela,soc 8,3.0
+mfm valenzuela,soc 5,3.0
+mfm valenzuela,soc 11,3.0
+mfm valenzuela,soc 9,1.5
+mfm valenzuela,cache wh 1,5.0
+mfm valenzuela,soc 6,3.0
+mini hub felix ave,soc 6,3.0
+mini hub felix ave,soc 6 parking,3.0
+mini hub garden plaza,soc 6,1.5
+mini hub garden plaza,soc 6 parking,1.5
+mini hub lavezares,soc 5 parking,2.0
+mini hub lavezares,soc 11,2.0
+mini hub lavezares,jaboneros hub,0.5
+mini hub lavezares,soc 6,2.0
+mini hub lavezares,soc 6 parking,2.0
+molino hub,soc 5 parking,1.5
+molino hub,imus hub,0.5
+molino hub,soc 5,2.0
+molino hub,mfm laguna,1.0
+molino hub,soc 8 parking,1.5
+morong rizal hub,tanay hub,0.5
+morong rizal hub,soc 5,2.5
+morong rizal hub,soc 5 parking,2.5
+morong rizal hub,soc 8 parking,3.0
+morong-bataan hub,mfm pulilan,4.5
+morong-bataan hub,mfm guiguinto,5.5
+morong-bataan hub,soc 6,9.0
+morong-bataan hub,bagac hub,1.0
+morong-bataan hub,soc 4,4.5
+mulanay hub,catanauan hub,0.5
+mulanay hub,soc 5,6.5
+mulanay hub,soc 5 parking,6.5
+mulanay hub,agdangan hub,2.0
+mulanay hub,mfm laguna,7.5
+mulanay hub,san narciso hub,0.5
+munoz ne hub,soc 9,5.0
+munoz ne hub,soc 6,4.5
+munoz ne hub,quezon ne hub,1.5
+munoz ne hub,guimba hub,1.5
+munoz ne hub,mfm guiguinto,5.0
+munoz ne hub,mfm pulilan,4.0
+munoz ne hub,soc 4,3.5
+munoz ne hub,talavera hub,1.0
+nagcarlan hub,liliw hub,0.5
+naguilian hub,soc 6,9.0
+naguilian hub,mfm guiguinto,7.0
+naguilian hub,soc 6 parking,7.0
+naguilian hub,tubao hub,2.0
+naguilian hub,mfm pulilan,5.5
+naguilian hub,agoo hub,1.5
+naguilian hub,balaoan hub,2.0
+naic hub,soc 5,1.5
+naic hub,op magallanes cavite hub,1.0
+naic hub,soc 5 parking,1.5
+naic hub,op ternate cavite hub,0.5
+naic hub,soc 8 parking,2.0
+nasugbu hub,soc 8,2.0
+nasugbu hub,mfm laguna,2.5
+nasugbu hub,op lian batangas hub,0.5
+nasugbu hub,soc 8 parking,2.0
+navotas hub,soc 6 parking,1.0
+navotas hub,soc 6,1.0
+north east caloocan hub,deparo hub,1.5
+north east caloocan hub,soc 6,1.5
+north east caloocan hub,soc 6 parking,1.5
+north east caloocan hub,amparo hub,0.5
+north tanza hub,soc 5,2.0
+north tanza hub,tanza hub,1.0
+north tanza hub,soc 5 parking,2.0
+north tanza hub,soc 8,2.0
+north tanza hub,soc 8 parking,2.0
+northwest caloocan hub,soc 6 parking,1.0
+northwest caloocan hub,soc 6,1.0
+northwest caloocan hub,soc 8 parking,4.5
+noveleta hub,tejero hub,0.5
+noveleta hub,soc 5,2.0
+noveleta hub,soc 5 parking,2.0
+noveleta hub,soc 8 parking,2.0
+obando hub,soc 6 parking,1.5
+obando hub,soc 6,1.5
+obando hub,coloong hub,0.5
+op batasan hub,soc 6 parking,3.0
+op batasan hub,payatas hub,0.5
+op batasan hub,soc 6,3.5
+op calzada taguig hub,soc 5 parking,7.0
+op calzada taguig hub,soc 8,1.5
+op calzada taguig hub,ruhale hub,1.5
+op calzada taguig hub,soc 8 parking,1.5
+op kalawaan hub,soc 5 parking,2.0
+op kalawaan hub,soc 11,1.5
+op kalawaan hub,bambang pasig hub,0.5
+op laurel batangas hub,talisay batangas hub,0.5
+op laurel batangas hub,soc 5,2.0
+op laurel batangas hub,mfm laguna,1.5
+op laurel batangas hub,soc 5 parking,2.0
+op lian batangas hub,mfm laguna,3.0
+op lian batangas hub,soc 8 parking,2.5
+op lian batangas hub,soc 5 parking,4.0
+op lian batangas hub,soc 8,3.0
+op lian batangas hub,nasugbu hub,0.5
+op mabini batangas hub,soc 5 parking,2.5
+op mabini batangas hub,mfm laguna,3.5
+op mabini batangas hub,soc 5,2.5
+op mabini batangas hub,bauan hub,2.5
+op magallanes cavite hub,soc 5 parking,2.5
+op magallanes cavite hub,soc 5,2.5
+op nasugbu batangas hub,soc 5 parking,2.0
+op nasugbu batangas hub,balayan hub,1.5
+op nasugbu batangas hub,soc 8 parking,2.0
+op nasugbu batangas hub,mfm laguna,2.5
+op nasugbu batangas hub,soc 8,2.5
+op pililla rizal hub,soc 5 parking,3.5
+op pililla rizal hub,soc 5,4.0
+op port area metro manila hub,soc 5 parking,2.5
+op port area metro manila hub,soc 11,2.5
+op port area metro manila hub,soc 5,5.5
+op sampaga batangas city hub,soc 5,2.5
+op sampaga batangas city hub,mfm laguna,2.0
+op sampaga batangas city hub,im-warehouse,1.5
+op sampaga batangas city hub,soc 5 parking,2.0
+op sampaga batangas city hub,pallocan hub,0.5
+op santa ana manila hub,soc 5 parking,2.0
+op santa ana manila hub,mandaluyong hub,1.0
+op santa ana manila hub,soc 11,1.5
+op santa mesa manila hub,soc 11,3.0
+op santa mesa manila hub,soc 5 parking,2.0
+op sheridan mandaluyong hub,soc 5 parking,2.0
+op sheridan mandaluyong hub,op kalawaan hub,0.5
+op sheridan mandaluyong hub,soc 11,1.5
+op tala caloocan hub,mfm north caloocan,0.5
+op tala caloocan hub,soc 6 parking,3.0
+op tala caloocan hub,soc 6,3.0
+op taysan batangas hub,mfm laguna,2.0
+op taysan batangas hub,soc 5 parking,2.5
+op taysan batangas hub,padre garcia hub,1.0
+op taysan batangas hub,soc 5,2.0
+op ternate cavite hub,op magallanes cavite hub,1.0
+ortigas east hub,soc 5 parking,2.0
+ortigas east hub,pasig-rosario hub,0.5
+paco hub,soc 11,1.5
+paco hub,soc 5 parking,1.5
+paco hub,palanca hub,0.5
+paco hub,pandacan hub,0.5
+paco hub,escoda hub,0.5
+paco hub,soc 6,2.0
+paco hub,soc 6 parking,2.0
+padre garcia hub,soc 5 parking,2.0
+padre garcia hub,op taysan batangas hub,1.0
+padre garcia hub,mfm laguna,1.5
+padre garcia hub,soc 5,2.0
+padre garcia hub,soc 8 parking,1.5
+pagbilao hub,mfm laguna,3.5
+pagbilao hub,atimonan hub,1.0
+pagbilao hub,agdangan hub,1.0
+pagsanjan hub,soc 5,1.5
+pagsanjan hub,soc 5 parking,1.5
+pagsanjan hub,soc 8 parking,2.0
+pakil hub,mabitac laguna hub,0.5
+pakil hub,soc 5,2.5
+pakil hub,soc 5 parking,2.5
+palanca hub,escoda hub,0.5
+palanca hub,mandaluyong hub,1.5
+palanca hub,soc 5 parking,2.0
+palanca hub,soc 11,2.0
+palanca hub,soc 6,1.5
+palanca hub,soc 6 parking,1.5
+palawan dc,soc 8,70.0
+palayan ne hub,mfm guiguinto,4.0
+palayan ne hub,soc 9,5.0
+palayan ne hub,soc 6,11.0
+palayan ne hub,mfm pulilan,4.0
+palayan ne hub,general mamerto natividad hub,1.5
+palayan ne hub,soc 4,3.5
+paliparan hub,soc 5 parking,1.0
+paliparan hub,soc 5,1.0
+paliparan hub,soc 8 parking,1.0
+paliparan hub,salawag hub,0.5
+paliparan hub,soc 8,1.0
+pallocan hub,soc 5 parking,1.5
+pallocan hub,batangas-bolbok hub,0.5
+pallocan hub,op sampaga batangas city hub,0.5
+pallocan hub,mfm laguna,1.5
+pallocan hub,soc 5,1.5
+pallocan hub,soc 8 parking,2.0
+pampanga hub,soc 9,1.5
+pampanga hub,soc 6 parking,2.0
+pampanga hub,soc 6,2.0
+pampanga hub,mfm pulilan,3.0
+pampanga hub,soc 5 parking,7.0
+pampanga hub,dau hub,1.5
+pampanga hub,soc 4,5.5
+pandacan hub,soc 5 parking,2.0
+pandacan hub,soc 11,2.0
+pandacan hub,paco hub,0.5
+pandacan hub,soc 6,1.5
+pandacan hub,soc 6 parking,1.5
+pandi hub,soc 6,3.0
+pandi hub,soc 9,0.5
+pandi hub,san jose del monte hub,1.0
+pandi hub,soc 6 parking,3.0
+pandi hub,bustos hub,0.5
+pangasinan dc,mfm pulilan,3.0
+pangasinan dc,soc 6 parking,5.5
+pangasinan dc,soc 6,7.0
+pangasinan dc,mfm guiguinto,3.0
+pangasinan dc,la paz abra hub,3.0
+pangasinan dc,soc 4,3.5
+pangasinan-san carlos hub,mfm guiguinto,5.5
+pangasinan-san carlos hub,san carlos-san juan hub,0.5
+pangasinan-san carlos hub,dagupan hub,0.5
+pangasinan-san carlos hub,soc 6,7.5
+pangasinan-san carlos hub,mfm pulilan,4.5
+pangasinan-san carlos hub,malasiqui hub,1.0
+pangasinan-san carlos hub,soc 4,4.5
+paniqui hub,mfm guiguinto,3.5
+paniqui hub,soc 6 parking,3.5
+paniqui hub,mfm pulilan,3.0
+paniqui hub,soc 6,3.5
+paombong hub,soc 6 parking,2.0
+paombong hub,soc 6,2.0
+paombong hub,soc 5 parking,5.0
+paombong hub,soc 9,2.0
+pasay hub,soc 5 parking,2.0
+pasay hub,soc 8,1.5
+pasay hub,soc 8 parking,1.5
+pasay hub,tambo hub,0.5
+pasig dark store,tandang sora dark store,0.5
+pasig hub,soc 8 parking,0.5
+pasig hub,san juan hub,1.5
+pasig hub,soc 5 parking,2.0
+pasig hub,tandang sora hub,0.5
+pasig hub,tandang sora dark store,1.5
+pasig hub,mercedes hub,0.5
+pasig hub,soc 11,2.0
+pasig hub,im-warehouse,2.0
+pasig hub,pasig-rosario hub,2.5
+pasig hub,soc 6,2.0
+pasig hub,soc 6 parking,2.0
+pasig-rosario hub,pasig hub,0.5
+pasig-rosario hub,im-warehouse,1.0
+pasig-rosario hub,soc 5,3.0
+pasig-rosario hub,soc 5 parking,2.0
+pasig-rosario hub,soc 11,2.0
+pasig-rosario hub,ortigas east hub,0.5
+pasig-rosario hub,soc 6,2.0
+pasig-rosario hub,soc 6 parking,2.0
+pasig-rosario hub,soc 8 parking,1.5
+pateros hub,m lozada hub,0.5
+pateros hub,soc 8,1.5
+pateros hub,soc 5 parking,1.5
+pateros hub,soc 8 parking,1.5
+pateros hub,abulug hub,5.0
+payatas hub,soc 5 parking,2.5
+payatas hub,soc 6 parking,1.5
+payatas hub,soc 6,1.5
+payatas hub,op batasan hub,0.5
+payatas hub,batasan hub,0.5
+pha,phf,0.5
+pha,phr,0.5
+phae batino warehouse,soc 5,1.0
+phae batino warehouse,soc 9,11.5
+phae batino warehouse,phb scommerce,2.5
+phae batino warehouse,soc 6,3.0
+phb scommerce,soc 9,3.0
+phb scommerce,soc 8,3.0
+phb scommerce,soc 11,3.5
+phb scommerce,soc 6,1.0
+phb scommerce,mfm marikina,1.5
+phb scommerce,soc 5,3.5
+phbul1,phg,0.5
+phbul2,phixp,1.0
+phcav1,phx,1.5
+phcav1,phlg12,1.0
+phcav1,phlg11,1.0
+phe,pha,0.5
+phe,phl,1.0
+phe,phr,0.5
+phf,phixc,2.0
+phf,phcav1,1.0
+phf,phlg11,3.5
+phf,phlag1,5.0
+phf,nss card fulfillment,0.5
+phf,phe,0.5
+phf,phr,1.0
+phf,phlag3,0.5
+phg,phbul1,1.0
+phg,phu,0.5
+phixc,nss card fulfillment,0.5
+phixc,phlag1,1.0
+phixp,phj,1.0
+phl,phlag1,0.5
+phl,phixc,1.0
+phl,phf,0.5
+phl,phlag5,1.0
+phlag2,phlag5,0.5
+phlag3,phlag4,0.5
+phlag3,soc 5,0.5
+phlag4,phlg11,1.0
+phlag4,phlag2,2.0
+phlag5,phlg11,1.0
+phlag5,nss card fulfillment,1.0
+phlag5,phlag2,1.0
+phlg11,phx,1.5
+phlg12,phx,2.0
+phr,phlg11,1.5
+phr,phixc,1.5
+phr,phlag9,0.5
+phr,phcav1,2.0
+phr,phlag1,3.0
+phr,phf,0.5
+phsip,soc 5 parking,1.0
+phsip,soc 5,0.5
+phu,phg,0.5
+phx,phpsg1,1.5
+phx warehouse,soc 5,1.0
+pila hub,soc 5,1.5
+pila hub,soc 5 parking,1.5
+pila hub,banca-victoria hub,0.5
+pila hub,santa cruz hub,0.5
+pila hub,mfm laguna,1.0
+pilar hub,soc 6 parking,3.0
+pilar hub,soc 6,3.0
+pilar hub,mfm guiguinto,2.5
+pili hub,pila hub,3.0
+plaridel hub,pandi hub,0.5
+plaridel hub,soc 6 parking,1.5
+plaridel hub,bustos hub,0.5
+plaridel hub,soc 6,1.5
+plaridel hub,soc 9,0.5
+plaridel hub,soc 5 parking,3.5
+plaridel hub,pulilan hub,1.0
+podium wh (people team),soc 8 parking,0.5
+podium wh (people team),soc 5,1.5
+porac hub,soc 5 parking,4.5
+porac hub,soc 6,4.0
+porac hub,soc 6 parking,4.0
+pulilan hub,soc 9,0.5
+pulilan hub,soc 8 parking,0.5
+pulilan hub,soc 6,1.5
+pulilan hub,soc 6 parking,1.5
+pulilan hub,pulilan-santa peregrina hub,0.5
+pulilan hub,im-warehouse,4.0
+pulilan hub,baliuag hub,0.5
+pulilan-santa peregrina hub,soc 6,1.5
+pulilan-santa peregrina hub,soc 6 parking,1.5
+pulilan-santa peregrina hub,soc 9,1.0
+pulilan-santa peregrina hub,mfm guiguinto,1.0
+pulilan-santa peregrina hub,mfm pulilan,1.0
+pulilan-santa peregrina hub,pulilan hub,0.5
+pulilan-santa peregrina hub,soc 4,1.0
+pulong santa cruz hub,soc 5 parking,1.0
+pulong santa cruz hub,soc 5,1.0
+pulong santa cruz hub,soc 8 parking,0.5
+q plaza hub,soc 5,2.5
+q plaza hub,soc 5 parking,2.5
+q plaza hub,soc 8 parking,2.0
+quezon ne hub,aliaga hub,0.5
+quezon ne hub,mfm pulilan,2.5
+quezon ne hub,soc 9,4.5
+quezon ne hub,mfm guiguinto,4.5
+quezon ne hub,soc 6,13.5
+quezon ne hub,guimba hub,0.5
+quezon ne hub,soc 4,5.5
+quezon ne hub,talavera hub,1.0
+quezon-dolores hub,tiaong hub,0.5
+quezon-dolores hub,soc 5,2.0
+quezon-dolores hub,soc 5 parking,2.5
+real hub,infanta hub,0.5
+real hub,mfm laguna,4.0
+real hub,san isidro hub,4.0
+redgold dark store,soc 5 parking,0.5
+redgold hub,soc 5 parking,2.0
+redgold hub,mambugan hub,0.5
+redgold hub,soc 5,2.0
+redgold hub,soc 8 parking,2.0
+reliance hub,soc 5 parking,2.0
+reliance hub,malaya ibaba hub,0.5
+reliance hub,soc 11,1.5
+reliance hub,mandaluyong hub,0.5
+reliance hub,soc 6,2.0
+reliance hub,soc 6 parking,2.0
+rodriguez hub,soc 5 parking,3.0
+rodriguez hub,soc 5,2.5
+rodriguez hub,burgos hub,0.5
+rodriguez hub,soc 8 parking,2.5
+rosales hub,bolinao hub,3.5
+rosario hub,mfm pulilan,4.5
+rosario hub,tubao hub,1.0
+rosario hub,mfm guiguinto,5.5
+rosario hub,soc 6,8.0
+rosario hub,binalonan hub,0.5
+rosario hub,soc 4,4.5
+ruhale hub,mfm pasig,0.5
+ruhale hub,soc 5,1.5
+ruhale hub,soc 5 parking,1.5
+ruhale hub,soc 8,1.5
+ruhale hub,soc 8 parking,1.5
+ruhale hub,op calzada taguig hub,1.5
+ruhale hub,calzada taguig hub,0.5
+sabang hub,soc 5,1.5
+sabang hub,padre garcia hub,1.0
+sabang hub,im-warehouse,0.5
+sabang hub,mfm laguna,1.0
+sabang hub,soc 5 parking,1.0
+sabang hub,lipa hub,0.5
+sabang hub,soc 8 parking,1.5
+salawag hub,soc 5 parking,1.0
+salawag hub,soc 5,1.0
+salawag hub,soc 6 parking,1.0
+salawag hub,soc 8,1.0
+salawag hub,soc 8 parking,1.0
+salitran hub,soc 5 parking,1.5
+salitran hub,soc 5,1.0
+salitran hub,dasmarinas hub,0.5
+salitran hub,soc 8 parking,1.0
+samal hub,mfm guiguinto,3.0
+samal hub,soc 6,4.5
+samal hub,soc 6 parking,4.5
+samal hub,mfm pulilan,3.0
+samal hub,soc 4,2.5
+samal hub,soc 5,7.5
+san andres hub,soc 5,8.5
+san andres hub,san narciso hub,1.0
+san antonio ne hub,soc 6 parking,3.5
+san antonio ne hub,san leonardo hub,1.0
+san antonio ne hub,gapan hub,0.5
+san antonio ne hub,soc 9,3.5
+san antonio ne hub,mfm pulilan,4.0
+san antonio ne hub,soc 6,6.0
+san antonio ne hub,jaen hub,0.5
+san antonio ne hub,mfm guiguinto,2.5
+san carlos-san juan hub,mfm pulilan,4.0
+san carlos-san juan hub,mfm guiguinto,6.0
+san carlos-san juan hub,soc 6 parking,11.5
+san carlos-san juan hub,soc 6,7.5
+san carlos-san juan hub,pangasinan-san carlos hub,0.5
+san carlos-san juan hub,soc 4,8.0
+san fabian hub,soc 6 parking,6.5
+san fabian hub,mangaldan hub,1.0
+san fabian hub,mfm guiguinto,9.0
+san fabian hub,mfm pulilan,6.0
+san fabian hub,soc 6,8.5
+san fabian hub,bayambang hub,2.5
+san fabian hub,santa barbara hub,1.0
+san fabian hub,soc 4,8.5
+san felipe hub,soc 9,6.5
+san felipe hub,mfm guiguinto,7.5
+san felipe hub,iba hub,1.0
+san felipe hub,soc 6,6.5
+san felipe hub,soc 6 parking,3.5
+san felipe hub,mfm pulilan,4.5
+san felipe hub,castillejos hub,1.0
+san felipe hub,soc 11,4.5
+san felipe hub,soc 4,7.0
+san fernando hub,soc 6,3.5
+san fernando hub,soc 6 parking,3.5
+san fernando hub,dau hub,0.5
+san fernando-dolores hub,san matias hub,2.0
+san fernando-dolores hub,soc 6 parking,2.0
+san fernando-dolores hub,soc 6,2.0
+san fernando-sindalan hub,soc 6 parking,3.0
+san fernando-sindalan hub,soc 6,3.0
+san ildefonso hub,soc 9,1.0
+san ildefonso hub,soc 5 parking,3.5
+san ildefonso hub,soc 6 parking,1.5
+san ildefonso hub,soc 6,1.5
+san isidro hub,soc 5,0.5
+san isidro hub,carmona hub,1.5
+san isidro hub,soc 5 parking,1.0
+san isidro hub,soc 8 parking,0.5
+san isidro ne hub,mfm pulilan,2.5
+san isidro ne hub,soc 9,4.0
+san isidro ne hub,soc 6 parking,4.5
+san isidro ne hub,mfm guiguinto,2.5
+san isidro ne hub,soc 6,7.5
+san isidro ne hub,gapan hub,0.5
+san isidro ne hub,soc 4,2.0
+san isidro ne hub,soc 4 parking,3.0
+san isidro ne hub,soc 5,5.0
+san isidro rodriguez hub,soc 5,2.5
+san isidro rodriguez hub,soc 5 parking,3.0
+san isidro rodriguez hub,antipolo hub,0.5
+san isidro rodriguez hub,soc 8 parking,3.0
+san jose del monte hub,soc 6 parking,2.0
+san jose del monte hub,soc 6,2.0
+san jose del monte hub,sjdm-gaya gaya dark store,0.5
+san jose del monte hub,soc 9,2.0
+san jose del monte hub,soc 8 parking,4.0
+san jose del monte hub,sjdm-kaypian hub,0.5
+san jose hub,mfm pulilan,4.0
+san jose hub,soc 6 parking,0.5
+san jose hub,mfm guiguinto,5.5
+san jose hub,soc 6,12.0
+san jose hub,pandi hub,0.5
+san jose hub,soc 9,5.5
+san jose hub,munoz ne hub,0.5
+san jose hub,soc 4,3.5
+san jose hub,soc 8 parking,10.0
+san juan hub,soc 11,2.0
+san juan hub,soc 8 parking,1.0
+san juan hub,soc 5,2.5
+san juan hub,soc 5 parking,2.0
+san juan hub,arnaiz hub,1.5
+san juan hub,im-warehouse,3.0
+san juan hub,pasig hub,2.5
+san juan hub,reliance hub,0.5
+san juan hub,soc 4,3.0
+san juan hub,soc 6,2.0
+san juan hub,soc 6 parking,2.0
+san juan hub,wack wack hub,0.5
+san leonardo hub,soc 9,3.5
+san leonardo hub,cabanatuan hub,1.0
+san leonardo hub,soc 6 parking,3.5
+san leonardo hub,mfm guiguinto,2.5
+san leonardo hub,cabanatuan-lourdes hub,1.0
+san leonardo hub,mfm pulilan,3.5
+san leonardo hub,gapan hub,1.0
+san leonardo hub,soc 4,2.0
+san leonardo hub,soc 4 parking,3.0
+san luis hub,mfm guiguinto,8.5
+san luis hub,soc 6,10.5
+san luis hub,soc 4,6.5
+san mateo hub,rodriguez hub,1.0
+san mateo hub,soc 5,2.0
+san mateo hub,soc 8 parking,2.0
+san matias hub,mfm pulilan,1.0
+san matias hub,soc 6 parking,2.0
+san matias hub,san simon hub,0.5
+san matias hub,porac hub,0.5
+san matias hub,san fernando-dolores hub,0.5
+san matias hub,soc 6,2.0
+san miguel hub,soc 6,2.5
+san miguel hub,soc 6 parking,2.5
+san miguel hub,soc 8 parking,4.5
+san narciso hub,san andres hub,1.0
+san narciso hub,mfm laguna,9.5
+san narciso hub,catanauan hub,1.5
+san narciso hub,gumaca hub,3.0
+san narciso hub,mulanay hub,0.5
+san narciso hub,soc 5,8.5
+san pablo hub,soc 5 parking,2.0
+san pablo hub,sp del remedio hub,0.5
+san pablo hub,soc 5,2.0
+san pablo hub,sariaya hub,2.0
+san pablo hub,soc 8 parking,2.5
+san pedro hub,soc 8,1.0
+san pedro hub,soc 5 parking,1.0
+san pedro hub,soc 11,1.0
+san pedro hub,canlalay hub,1.0
+san pedro hub,soc 8 parking,1.0
+san pedro hub,soc 5,2.0
+san rafael hub,soc 9,1.0
+san rafael hub,soc 6,1.5
+san rafael hub,baliuag hub,1.0
+san rafael hub,soc 6 parking,1.5
+san roque hub,sablayan hub,0.5
+san simon hub,san matias hub,0.5
+san simon hub,soc 6,2.0
+san simon hub,soc 6 parking,2.0
+santa barbara hub,mfm pulilan,5.0
+santa barbara hub,soc 6 parking,6.0
+santa barbara hub,mangatarem hub,1.5
+santa barbara hub,mfm guiguinto,5.5
+santa barbara hub,mangaldan hub,1.0
+santa barbara hub,soc 6,7.5
+santa barbara hub,dagupan hub,0.5
+santa barbara hub,san fabian hub,1.0
+santa barbara hub,soc 4,4.0
+santa cruz concepcion hub,soc 6 parking,5.0
+santa cruz concepcion hub,mfm pulilan,2.5
+santa cruz concepcion hub,concepcion hub,0.5
+santa cruz concepcion hub,soc 6,5.0
+santa cruz concepcion hub,mfm guiguinto,4.0
+santa cruz hub,pagsanjan hub,0.5
+santa cruz hub,soc 5 parking,2.0
+santa cruz hub,soc 5,2.0
+santa cruz hub,pila hub,0.5
+santa cruz hub,pili hub,3.0
+santa cruz hub,soc 8 parking,2.0
+santa elena hub,soc 5,8.0
+santa elena hub,tagkawayan hub,1.5
+santa elena hub,soc 5 parking,7.5
+santa elena hub,mfm laguna,8.0
+santa lucia hub,soc 6 parking,2.0
+santa lucia hub,soc 6,2.0
+santa lucia hub,mfm pulilan,1.5
+santa lucia hub,mexico hub,0.5
+santa maria-mahabang parang hub,soc 6 parking,1.0
+santa maria-mahabang parang hub,soc 6,1.0
+santa maria-mahabang parang hub,soc 5 parking,0.5
+santa maria-mahabang parang hub,pandi hub,1.0
+santa maria-mahabang parang hub,sta maria hub,3.5
+santa rita hub,soc 6 parking,3.0
+santa rita hub,soc 6,3.5
+santa rosa hub,soc 8 parking,1.0
+santa rosa hub,balibago hub,0.5
+santa rosa hub,soc 11,1.0
+santa rosa hub,soc 5 parking,1.0
+santa rosa hub,pulong santa cruz hub,0.5
+santa rosa hub,soc 8,1.0
+santa rosa hub,soc 5,2.0
+santo tomas hub,batangas san rafael hub,0.5
+santo tomas hub,mfm laguna,1.0
+santo tomas hub,soc 5,1.0
+santo tomas hub,soc 5 parking,1.0
+santo tomas hub,soc 8 parking,1.0
+santo tomas hub,mfm guiguinto,2.0
+santo tomas hub,san pablo hub,1.0
+sariaya hub,soc 5 parking,3.0
+sariaya hub,soc 5,3.5
+sariaya hub,mfm laguna,2.5
+sariaya hub,soc 8 parking,3.0
+second avenue hub,soc 5 parking,2.0
+second avenue hub,soc 6 parking,1.0
+second avenue hub,soc 6,1.0
+second avenue hub,soc 8 parking,5.5
+silang hub,biclatan hub,1.0
+silang hub,soc 5,1.5
+silang hub,soc 5 parking,1.5
+silang hub,soc 8 parking,1.0
+silang hub,tagaytay hub,1.0
+sirang lupa hub,soc 8,2.5
+sirang lupa hub,majada-canlubang hub,1.0
+sirang lupa hub,soc 5 parking,0.5
+sirang lupa hub,soc 5,0.5
+sirang lupa hub,lemery hub,2.0
+sirang lupa hub,mfm laguna,0.5
+sirang lupa hub,soc 8 parking,0.5
+sjdm-gaya gaya dark store,soc 5 parking,8.5
+sjdm-gaya gaya hub,mfm guiguinto,1.5
+sjdm-gaya gaya hub,soc 6 parking,1.5
+sjdm-gaya gaya hub,soc 9,1.0
+sjdm-gaya gaya hub,soc 6,1.5
+sjdm-gaya gaya hub,loma de gato hub,0.5
+sjdm-gaya gaya hub,soc 8 parking,4.5
+sjdm-kaypian hub,soc 9,1.5
+sjdm-kaypian hub,soc 6 parking,1.5
+sjdm-kaypian hub,soc 6,1.5
+sjdm-kaypian hub,mexico hub,1.5
+sjdm-kaypian hub,mfm guiguinto,1.0
+sjdm-kaypian hub,soc 8 parking,6.0
+soc 10,soc 4,3.0
+soc 10,soc 5,1.0
+soc 10,soc 6,2.5
+soc 10,soc 8,1.0
+soc 10,soc 11,1.0
+soc 10,soc 4 parking,3.5
+soc 10,soc 5 parking,1.0
+soc 10,soc 6 parking,2.5
+soc 10,soc 8 parking,1.0
+soc 10,soc 11 parking,1.0
+soc 10,soc 10 parking,0.5
+soc 10 parking,soc 4,3.0
+soc 10 parking,soc 5,1.0
+soc 10 parking,soc 6,2.5
+soc 10 parking,soc 8,1.0
+soc 10 parking,soc 11,1.0
+soc 10 parking,soc 4 parking,3.5
+soc 10 parking,soc 5 parking,1.0
+soc 10 parking,soc 6 parking,2.5
+soc 10 parking,soc 8 parking,1.0
+soc 10 parking,soc 11 parking,1.0
+soc 10 parking,soc 10,0.5
+soc 11,pasig hub,2.0
+soc 11,mandaluyong hub,2.0
+soc 11,apelo hub,1.5
+soc 11,op port area metro manila hub,1.5
+soc 11,escoda hub,1.5
+soc 11,maybunga hub,2.0
+soc 11,ortigas east hub,3.0
+soc 11,vitas tondo hub,2.0
+soc 11,amang rodriguez hub,2.0
+soc 11,soc 8,0.5
+soc 11,cache wh 1,1.0
+soc 11,nasugbu hub,2.5
+soc 11,im-warehouse,0.5
+soc 11,soc 8 parking,0.5
+soc 11,mabitac laguna hub,2.5
+soc 11,soc 6,3.0
+soc 11,ugong pasig hub,1.5
+soc 11,pandacan hub,2.0
+soc 11,malaya ibaba hub,1.5
+soc 11,mercedes hub,2.0
+soc 11,op sheridan mandaluyong hub,1.5
+soc 11,bambang pasig hub,1.5
+soc 11,pasig-rosario hub,2.0
+soc 11,mini hub lavezares,2.0
+soc 11,calabuso hub,1.0
+soc 11,op kalawaan hub,1.5
+soc 11,balayan hub,3.5
+soc 11,marikina hub,2.0
+soc 11,paco hub,1.5
+soc 11,soc 5,0.5
+soc 11,upper marikina hub,2.5
+soc 11,palanca hub,2.0
+soc 11,soc 5 parking,0.5
+soc 11,san juan hub,2.0
+soc 11,soc 6 parking,3.0
+soc 11,binan hub,1.0
+soc 11,tondo hub,2.0
+soc 11,soc 9,3.0
+soc 11,canlalay hub,1.0
+soc 11,reliance hub,1.5
+soc 11,santa rosa hub,1.5
+soc 11,ruhale hub,1.0
+soc 11,mfm marikina,2.5
+soc 11,airport loop,2.0
+soc 11,arnaiz hub,1.5
+soc 11,san pedro hub,1.0
+soc 11,balibago hub,1.0
+soc 11,airport loop - skyway,2.0
+soc 11,makati hub,1.5
+soc 11,jaboneros hub,2.0
+soc 11,soc 4,3.0
+soc 11,soc 10,1.0
+soc 11,soc 4 parking,3.5
+soc 11,soc 10 parking,1.0
+soc 11,soc 11 parking,0.5
+soc 11 parking,soc 4,3.0
+soc 11 parking,soc 5,0.5
+soc 11 parking,soc 6,3.0
+soc 11 parking,soc 8,0.5
+soc 11 parking,soc 10,1.0
+soc 11 parking,soc 4 parking,3.5
+soc 11 parking,soc 5 parking,0.5
+soc 11 parking,soc 6 parking,3.0
+soc 11 parking,soc 8 parking,0.5
+soc 11 parking,soc 10 parking,1.0
+soc 11 parking,soc 11,0.5
+soc 4,agoo hub,5.0
+soc 4,aguilar hub,7.5
+soc 4,alaminos hub,8.5
+soc 4,alcala hub,4.0
+soc 4,aliaga hub,3.0
+soc 4,arayat hub,2.5
+soc 4,asingan hub,7.5
+soc 4,balaoan hub,10.0
+soc 4,bamban hub,1.5
+soc 4,bangued hub,2.0
+soc 4,bayambang hub,4.5
+soc 4,binalonan hub,5.0
+soc 4,bolinao hub,6.0
+soc 4,bongabon hub,4.0
+soc 4,bustos hub,0.5
+soc 4,cabanatuan hub,3.0
+soc 4,cabanatuan-lourdes hub,3.0
+soc 4,camiling hub,3.0
+soc 4,capas hub,2.0
+soc 4,castillejos hub,3.5
+soc 4,dagupan hub,6.0
+soc 4,dagupan-pantal hub,4.5
+soc 4,floridablanca hub,2.5
+soc 4,gama hub,7.0
+soc 4,gapan hub,2.0
+soc 4,general mamerto natividad hub,4.0
+soc 4,gordon heights hub,3.0
+soc 4,guimba hub,4.0
+soc 4,iba hub,5.0
+soc 4,jaen hub,2.0
+soc 4,la paz-tarlac hub,4.0
+soc 4,la union hub,6.0
+soc 4,lingayen hub,5.0
+soc 4,lubao hub,2.5
+soc 4,malasiqui hub,4.0
+soc 4,mangaldan hub,6.0
+soc 4,mangatarem hub,4.0
+soc 4,masinloc hub,9.0
+soc 4,matatalaib-tarlac hub,3.5
+soc 4,mexico hub,1.0
+soc 4,munoz ne hub,3.5
+soc 4,naguilian hub,6.0
+soc 4,palayan ne hub,3.5
+soc 4,pangasinan dc,3.5
+soc 4,pangasinan-san carlos hub,4.5
+soc 4,quezon ne hub,5.5
+soc 4,rosario hub,4.5
+soc 4,samal hub,2.5
+soc 4,san carlos-san juan hub,8.0
+soc 4,san fabian hub,8.5
+soc 4,san felipe hub,7.0
+soc 4,san isidro ne hub,2.0
+soc 4,san jose hub,3.5
+soc 4,san leonardo hub,2.0
+soc 4,san luis hub,6.5
+soc 4,santa barbara hub,4.0
+soc 4,santa cruz concepcion hub,1.5
+soc 4,sjdm-kaypian hub,1.5
+soc 4,solano hub,8.0
+soc 4,sual hub,4.5
+soc 4,subic hub,3.5
+soc 4,talavera hub,5.5
+soc 4,tarlac hub,4.0
+soc 4,tayug hub,4.5
+soc 4,umingan hub,4.5
+soc 4,urdaneta hub,5.0
+soc 4,zambales hub,2.5
+soc 4,soc 5,3.0
+soc 4,soc 6,1.5
+soc 4,soc 8,2.5
+soc 4,soc 10,3.0
+soc 4,soc 11,3.0
+soc 4,soc 5 parking,3.0
+soc 4,soc 6 parking,1.5
+soc 4,soc 8 parking,2.5
+soc 4,soc 10 parking,3.0
+soc 4,soc 11 parking,3.0
+soc 4,soc 4 parking,0.5
+soc 4 parking,soc 6,2.0
+soc 4 parking,soc 8 parking,3.0
+soc 4 parking,mfm pulilan,0.5
+soc 4 parking,soc 6 parking,2.0
+soc 4 parking,umingan hub,2.5
+soc 4 parking,soc 9,0.5
+soc 4 parking,[test] station 1,0.5
+soc 4 parking,soc 5 parking,3.5
+soc 4 parking,soc 9 parking,0.5
+soc 4 parking,jaen hub,3.0
+soc 4 parking,soc 5,3.5
+soc 4 parking,soc 8,3.0
+soc 4 parking,soc 10,3.5
+soc 4 parking,soc 11,3.5
+soc 4 parking,soc 10 parking,3.5
+soc 4 parking,soc 11 parking,3.5
+soc 4 parking,soc 4,0.5
+soc 5,bauan hub,1.5
+soc 5,lucban hub,3.0
+soc 5,binangonan hub,2.0
+soc 5,soc 11,0.5
+soc 5,north tanza hub,2.0
+soc 5,carmona hub,1.0
+soc 5,canlubang hub,0.5
+soc 5,batangas-san juan hub,2.5
+soc 5,nagcarlan hub,1.5
+soc 5,lipa hub,1.0
+soc 5,paliparan hub,1.0
+soc 5,tagkawayan hub,12.5
+soc 5,phsip,0.5
+soc 5,general trias hub,1.5
+soc 5,san narciso hub,7.5
+soc 5,gma hub,1.0
+soc 5,soc 5 parking,0.5
+soc 5,spx batino warehouse,0.5
+soc 5,mfm marikina,2.0
+soc 5,mambog hub,1.5
+soc 5,cabuyao hub,1.0
+soc 5,airport loop - skyway,1.5
+soc 5,escoda hub,2.5
+soc 5,batangas hub,1.5
+soc 5,tejero hub,2.0
+soc 5,sp del remedio hub,1.5
+soc 5,phcav1,1.5
+soc 5,dasmarinas hub,1.5
+soc 5,camarines sur dc,12.5
+soc 5,bucal hub,0.5
+soc 5,pha,1.0
+soc 5,phe,1.0
+soc 5,tanay hub,2.5
+soc 5,sirang lupa hub,0.5
+soc 5,albay dc,16.5
+soc 5,pila hub,1.5
+soc 5,molino hub,2.0
+soc 5,lucena hub,3.0
+soc 5,majada-canlubang hub,1.0
+soc 5,soc 6 parking,3.0
+soc 5,soc 8,0.5
+soc 5,bay hub,1.0
+soc 5,biclatan hub,1.5
+soc 5,angono hub,2.0
+soc 5,gumaca hub,5.5
+soc 5,nasugbu hub,2.5
+soc 5,salawag hub,1.0
+soc 5,cavite hub,2.0
+soc 5,taytay hub,2.0
+soc 5,lemery hub,2.0
+soc 5,tanauan hub,1.0
+soc 5,malagasang hub,2.0
+soc 5,salitran hub,1.0
+soc 5,malvar hub,1.0
+soc 5,pulong santa cruz hub,1.0
+soc 5,pakil hub,2.5
+soc 5,op taysan batangas hub,2.0
+soc 5,phr,1.5
+soc 5,valenzuela hub,2.5
+soc 5,pagsanjan hub,1.5
+soc 5,san isidro rodriguez hub,2.5
+soc 5,san pablo hub,2.0
+soc 5,phf,1.0
+soc 5,op sampaga batangas city hub,2.5
+soc 5,amadeo hub,1.5
+soc 5,san isidro hub,0.5
+soc 5,rodriguez hub,2.5
+soc 5,santo tomas hub,1.0
+soc 5,phl,2.5
+soc 5,soc 9,3.0
+soc 5,cache wh 1,1.0
+soc 5,padre garcia hub,2.0
+soc 5,op mabini batangas hub,2.0
+soc 5,lopez hub,4.5
+soc 5,pateros hub,0.5
+soc 5,alfonso hub,1.5
+soc 5,naic hub,1.5
+soc 5,santa cruz hub,2.0
+soc 5,baytown hub,1.5
+soc 5,sariaya hub,3.5
+soc 5,talisay batangas hub,1.0
+soc 5,batangas san rafael hub,0.5
+soc 5,calumpang hub,2.5
+soc 5,real hub,3.5
+soc 5,los banos hub,1.0
+soc 5,morong rizal hub,2.5
+soc 5,phlag5,0.5
+soc 5,tanza hub,2.5
+soc 5,taal hub,2.0
+soc 5,balayan hub,3.0
+soc 5,hugo perez hub,1.0
+soc 5,pagbilao hub,6.0
+soc 5,phlg11,4.0
+soc 5,bacoor hub,1.5
+soc 5,im-warehouse,0.5
+soc 5,soc 8 parking,0.5
+soc 5,op laurel batangas hub,1.5
+soc 5,burgos hub,2.5
+soc 5,tiaong hub,2.5
+soc 5,agdangan hub,4.5
+soc 5,batangas-bolbok hub,1.5
+soc 5,calamba hub,0.5
+soc 5,tagaytay hub,1.5
+soc 5,mauban hub,4.0
+soc 5,noveleta hub,2.0
+soc 5,sabang hub,1.5
+soc 5,phlag3,1.0
+soc 5,soc 6,3.0
+soc 5,imus hub,1.5
+soc 5,pallocan hub,1.5
+soc 5,silang hub,1.5
+soc 5,airport loop,2.5
+soc 5,banca-victoria hub,1.5
+soc 5,teresa rizal hub,2.0
+soc 5,trece martires hub,2.0
+soc 5,candelaria hub,2.5
+soc 5,antipolo hub,2.5
+soc 5,baltao hub,1.5
+soc 5,baras hub,2.5
+soc 5,cainta hub,2.0
+soc 5,caybiga hub,3.5
+soc 5,cupang hub,1.5
+soc 5,infanta hub,5.0
+soc 5,liliw hub,2.0
+soc 5,lower qc hub,1.0
+soc 5,mabitac laguna hub,3.0
+soc 5,mambugan hub,2.0
+soc 5,mulanay hub,6.5
+soc 5,q plaza hub,2.5
+soc 5,redgold hub,2.0
+soc 5,san juan hub,2.5
+soc 5,san mateo hub,2.0
+soc 5,tambo hub,1.5
+soc 5,upper antipolo hub,2.0
+soc 5,wh_sdd,2.0
+soc 5,soc 4,3.0
+soc 5,soc 10,1.0
+soc 5,soc 4 parking,3.5
+soc 5,soc 10 parking,1.0
+soc 5,soc 11 parking,0.5
+soc 5 parking,nasugbu hub,2.0
+soc 5 parking,balayan hub,2.0
+soc 5 parking,im-warehouse,0.5
+soc 5 parking,santa cruz hub,0.5
+soc 5 parking,escoda hub,2.0
+soc 5 parking,mfm tunasan,1.0
+soc 5 parking,pasig dark store,2.0
+soc 5 parking,carmona hub,0.5
+soc 5 parking,mfm laguna,0.5
+soc 5 parking,soc 6,3.0
+soc 5 parking,santo tomas hub,0.5
+soc 5 parking,makati-magallanes hub,14.5
+soc 5 parking,pasig hub,2.0
+soc 5 parking,pasig-rosario hub,1.5
+soc 5 parking,soc 11,0.5
+soc 5 parking,soc 8,0.5
+soc 5 parking,amadeo hub,1.5
+soc 5 parking,bagumbayan hub,0.5
+soc 5 parking,airport loop - skyway,1.5
+soc 5 parking,tondo hub,0.5
+soc 5 parking,cache wh 1,0.5
+soc 5 parking,silang hub,2.0
+soc 5 parking,liliw hub,0.5
+soc 5 parking,san pablo hub,9.5
+soc 5 parking,calamba hub,1.0
+soc 5 parking,cabuyao hub,0.5
+soc 5 parking,airport loop,1.5
+soc 5 parking,binan hub,2.0
+soc 5 parking,general trias hub,0.5
+soc 5 parking,lucena hub,3.5
+soc 5 parking,angono hub,4.5
+soc 5 parking,soc 5,0.5
+soc 5 parking,soc 9,3.0
+soc 5 parking,op lian batangas hub,2.5
+soc 5 parking,santa rosa hub,6.0
+soc 5 parking,marcelo green hub,11.0
+soc 5 parking,soc 8 parking,0.5
+soc 5 parking,san juan hub,2.0
+SOC 5 Parking,Albay DC,16.5
+soc 5 parking,agdangan hub,4.5
+soc 5 parking,bucal hub,0.5
+soc 5 parking,caloocan hub,3.5
+soc 5 parking,gordon heights hub,6.5
+soc 5 parking,legazpi hub,19.5
+soc 5 parking,lubao hub,5.5
+soc 5 parking,m lozada hub,3.0
+soc 5 parking,mexico hub,4.5
+soc 5 parking,payatas hub,2.5
+soc 5 parking,salitran hub,1.0
+soc 5 parking,samal hub,7.5
+soc 5 parking,san isidro ne hub,5.0
+soc 5 parking,soc 4,3.0
+soc 5 parking,soc 10,1.0
+soc 5 parking,soc 4 parking,3.5
+soc 5 parking,soc 6 parking,3.0
+soc 5 parking,soc 10 parking,1.0
+soc 5 parking,soc 11 parking,0.5
+soc 6,soc 9,1.5
+soc 6,castillejos hub,3.5
+soc 6,la union hub,7.0
+soc 6,soc 8,3.0
+soc 6,san felipe hub,4.0
+soc 6,soc 5 parking,3.0
+soc 6,san carlos-san juan hub,5.0
+soc 6,amparo hub,3.0
+soc 6,bocaue hub,1.0
+soc 6,sjdm-kaypian hub,1.5
+soc 6,tandang sora hub,1.5
+soc 6,del monte ave hub,1.0
+soc 6,malolos hub,1.5
+soc 6,cabanatuan-lourdes hub,3.5
+soc 6,tarlac hub,3.0
+soc 6,naguilian hub,6.5
+soc 6,tala hub,1.0
+soc 6,calumpit hub,2.0
+soc 6,mabalacat hub,2.5
+soc 6,balaoan hub,8.5
+soc 6,sta maria hub,2.0
+soc 6,plaridel hub,1.5
+soc 6,culiat hub,1.5
+soc 6,congressional hub,1.5
+soc 6,zambales hub,3.0
+soc 6,camiling hub,3.5
+soc 6,tinajeros hub,1.0
+soc 6,san isidro ne hub,2.5
+soc 6,malabon hub,1.5
+soc 6,hermosa hub,3.0
+soc 6,marilao hub,1.0
+soc 6,dagupan-pantal hub,6.0
+soc 6,mabalacat-santa maria hub,2.5
+soc 6,san matias hub,2.0
+soc 6,northwest caloocan hub,1.0
+soc 6,jaen hub,2.5
+soc 6,angeles hub,2.0
+soc 6,soc 8 parking,3.0
+soc 6,gordon heights hub,4.0
+soc 6,asingan hub,5.5
+soc 6,coloong hub,1.0
+soc 6,camanava hub,1.0
+soc 6,pulilan hub,1.5
+soc 6,west grace park hub,1.5
+soc 6,binalonan hub,4.5
+soc 6,op tala caloocan hub,1.0
+soc 6,op batasan hub,3.5
+soc 6,pangasinan-san carlos hub,5.0
+soc 6,lingunan hub,1.0
+soc 6,umingan hub,4.5
+soc 6,san jose hub,4.0
+soc 6,san antonio ne hub,3.0
+soc 6,matatalaib-tarlac hub,3.0
+soc 6,soc 11,3.0
+soc 6,la paz-tarlac hub,3.0
+soc 6,bamban hub,2.0
+soc 6,valenzuela hub,1.0
+soc 6,capas hub,2.5
+soc 6,gama hub,6.0
+soc 6,angat hub,2.0
+soc 6,pampanga hub,2.0
+soc 6,mangaldan hub,5.0
+soc 6,samal hub,4.5
+soc 6,guagua hub,2.0
+soc 6,mariveles hub,4.0
+soc 6,north east caloocan hub,1.5
+soc 6,bagong barrio hub,1.0
+soc 6,morong-bataan hub,4.0
+soc 6,san ildefonso hub,1.5
+soc 6,magalang hub,2.0
+soc 6,bagac hub,3.5
+soc 6,sjdm-gaya gaya hub,1.5
+soc 6,baliuag hub,2.0
+soc 6,isabela dc,10.5
+soc 6,san simon hub,2.0
+soc 6,pandi hub,3.0
+soc 6,paombong hub,2.0
+soc 6,obando hub,1.5
+soc 6,bongabon hub,4.0
+soc 6,arayat hub,2.0
+soc 6,caloocan hub,1.0
+soc 6,santa maria-mahabang parang hub,1.0
+soc 6,navotas hub,1.0
+soc 6,cabanatuan hub,3.0
+soc 6,alaminos hub,6.0
+soc 6,loma de gato hub,1.5
+soc 6,munoz ne hub,3.5
+soc 6,santa rita hub,2.0
+soc 6,viente reales hub,1.0
+soc 6,agoo hub,5.5
+soc 6,mfm marikina,1.5
+soc 6,alcala hub,4.5
+soc 6,palayan ne hub,3.5
+soc 6,guiguinto hub,1.5
+soc 6,floridablanca hub,3.0
+soc 6,im-warehouse,3.5
+soc 6,dagupan hub,5.0
+soc 6,malasiqui hub,6.0
+soc 6,pulilan-santa peregrina hub,1.5
+soc 6,santa barbara hub,5.0
+soc 6,balingasa hub,1.5
+soc 6,payatas hub,1.5
+soc 6,south caloocan hub,1.0
+soc 6,bacolor hub,2.5
+soc 6,san miguel hub,2.5
+soc 6,soc 4,1.5
+soc 6,talavera hub,3.5
+soc 6,tubao hub,11.0
+soc 6,daanghari navotas hub,1.5
+soc 6,lubao hub,2.0
+soc 6,bagumbong hub,1.0
+soc 6,san leonardo hub,2.5
+soc 6,porac hub,2.0
+soc 6,lingayen hub,5.5
+soc 6,soc 6 parking,0.5
+soc 6,iba hub,5.0
+soc 6,apalit hub,2.0
+soc 6,paniqui hub,3.5
+soc 6,sual hub,5.5
+soc 6,subic hub,3.0
+soc 6,concepcion hub,2.5
+soc 6,san jose del monte hub,2.0
+soc 6,tayug hub,4.5
+soc 6,san fernando-sindalan hub,2.0
+soc 6,santa cruz concepcion hub,5.0
+soc 6,caybiga hub,1.0
+soc 6,san rafael hub,1.5
+soc 6,dau hub,2.0
+soc 6,dasol hub,8.0
+soc 6,second avenue hub,1.0
+soc 6,san fernando-dolores hub,2.0
+soc 6,bolinao hub,6.5
+soc 6,soc 5,3.0
+soc 6,urdaneta hub,4.5
+soc 6,canumay east hub,1.0
+soc 6,mexico hub,1.5
+soc 6,west qc hub,1.0
+soc 6,san fabian hub,6.5
+soc 6,bayambang hub,4.5
+soc 6,mallig hub,10.5
+soc 6,deparo hub,1.0
+soc 6,rosario hub,4.5
+soc 6,san fernando hub,3.5
+soc 6,aguilar hub,6.5
+soc 6,guimba hub,3.0
+soc 6,santa lucia hub,2.0
+soc 6,limay hub,3.5
+soc 6,san luis hub,7.0
+soc 6,gapan hub,2.5
+soc 6,east qc hub,2.0
+soc 6,anao hub,2.0
+soc 6,bulacan hub,1.5
+soc 6,pangasinan dc,3.5
+soc 6,general mamerto natividad hub,4.0
+soc 6,basista hub,5.0
+soc 6,pilar hub,3.0
+soc 6,aliaga hub,3.0
+soc 6,cagayan dc,13.5
+soc 6,taliba hub,1.5
+soc 6,mangatarem hub,4.5
+soc 6,bustos hub,1.5
+soc 6,meycauayan hub,1.0
+soc 6,upper qc hub,1.0
+soc 6,amang rodriguez hub,1.5
+soc 6,apelo hub,2.0
+soc 6,arnaiz hub,2.0
+soc 6,bambang pasig hub,2.0
+soc 6,batasan hub,1.5
+soc 6,cubao hub,2.0
+soc 6,escoda hub,1.5
+soc 6,holy spirit hub,1.5
+soc 6,jaboneros hub,1.5
+soc 6,kalawaan hub,3.0
+soc 6,lower qc hub,1.5
+soc 6,m.balara hub,1.5
+soc 6,makati hub,3.0
+soc 6,makati-magallanes hub,1.5
+soc 6,malaya ibaba hub,1.5
+soc 6,mandaluyong hub,2.0
+soc 6,marikina hub,2.0
+soc 6,masinloc hub,6.0
+soc 6,maybunga hub,2.0
+soc 6,mini hub felix ave,3.0
+soc 6,mini hub garden plaza,1.5
+soc 6,mini hub lavezares,2.0
+soc 6,op kalawaan hub,1.5
+soc 6,paco hub,2.0
+soc 6,palanca hub,1.5
+soc 6,pandacan hub,1.5
+soc 6,pasig hub,2.0
+soc 6,pasig-rosario hub,2.0
+soc 6,reliance hub,2.0
+soc 6,san juan hub,2.0
+soc 6,tondo hub,1.5
+soc 6,upper marikina hub,2.0
+soc 6,vitas tondo hub,1.5
+soc 6,wack wack hub,1.5
+soc 6,soc 10,3.0
+soc 6,soc 4 parking,2.0
+soc 6,soc 10 parking,3.0
+soc 6,soc 11 parking,3.0
+soc 6 parking,san felipe hub,4.5
+soc 6 parking,dagupan hub,6.5
+soc 6 parking,san isidro ne hub,2.5
+soc 6 parking,mabalacat hub,8.0
+soc 6 parking,alaminos hub,6.5
+soc 6 parking,subic hub,4.0
+soc 6 parking,jaen hub,3.5
+soc 6 parking,mangatarem hub,5.5
+soc 6 parking,tubao hub,4.0
+soc 6 parking,paniqui hub,4.0
+soc 6 parking,bolinao hub,7.0
+soc 6 parking,san leonardo hub,3.5
+soc 6 parking,gama hub,7.0
+soc 6 parking,porac hub,2.5
+soc 6 parking,mfm plaridel,1.0
+soc 6 parking,urdaneta hub,4.0
+soc 6 parking,bayambang hub,4.5
+soc 6 parking,camanava hub,1.5
+soc 6 parking,san matias hub,1.5
+soc 6 parking,camiling hub,4.5
+soc 6 parking,cagayan dc,27.0
+soc 6 parking,morong-bataan hub,5.5
+soc 6 parking,gapan hub,2.5
+soc 6 parking,lubao hub,2.0
+soc 6 parking,tayug hub,4.0
+soc 6 parking,quezon ne hub,3.0
+soc 6 parking,mabalacat-santa maria hub,2.5
+soc 6 parking,san antonio ne hub,4.5
+soc 6 parking,valenzuela hub,0.5
+soc 6 parking,zambales hub,5.0
+soc 6 parking,castillejos hub,5.5
+soc 6 parking,pangasinan dc,2.0
+soc 6 parking,soc 8 parking,3.0
+soc 6 parking,angeles hub,20.5
+soc 6 parking,san fabian hub,4.5
+soc 6 parking,anao hub,3.0
+soc 6 parking,upper qc hub,2.5
+soc 6 parking,san jose hub,7.5
+soc 6 parking,mangaldan hub,1.5
+soc 6 parking,asingan hub,4.0
+soc 6 parking,aliaga hub,2.5
+soc 6 parking,soc 6,0.5
+soc 6 parking,san miguel hub,30.5
+soc 6 parking,santa rita hub,2.0
+soc 6 parking,general mamerto natividad hub,5.0
+soc 6 parking,dagupan-pantal hub,5.0
+soc 6 parking,soc 9,1.5
+soc 6 parking,la union hub,5.0
+soc 6 parking,lingunan hub,1.5
+soc 6 parking,matatalaib-tarlac hub,3.5
+soc 6 parking,santa cruz concepcion hub,3.0
+soc 6 parking,santa lucia hub,4.5
+soc 6 parking,agoo hub,4.5
+soc 6 parking,santa barbara hub,4.0
+soc 6 parking,hermosa hub,3.0
+soc 6 parking,soc 8,3.0
+soc 6 parking,dasol hub,8.0
+soc 6 parking,la paz-tarlac hub,3.0
+soc 6 parking,bambang hub,5.0
+soc 6 parking,aguilar hub,2.0
+soc 6 parking,gordon heights hub,4.0
+soc 6 parking,arayat hub,3.0
+soc 6 parking,talavera hub,3.5
+soc 6 parking,guiguinto hub,2.0
+soc 6 parking,guimba hub,3.5
+soc 6 parking,balaoan hub,9.0
+soc 6 parking,plaridel hub,3.0
+soc 6 parking,san luis hub,6.5
+soc 6 parking,cabanatuan-lourdes hub,3.5
+soc 6 parking,tarlac hub,3.0
+soc 6 parking,sta maria hub,0.5
+soc 6 parking,san simon hub,7.5
+soc 6 parking,soc 5 parking,3.0
+soc 6 parking,bamban hub,2.5
+soc 6 parking,san carlos-san juan hub,5.0
+soc 6 parking,malasiqui hub,5.0
+soc 6 parking,cabanatuan hub,3.5
+soc 6 parking,munoz ne hub,3.5
+soc 6 parking,bongabon hub,4.5
+soc 6 parking,lapaz hub,0.5
+soc 6 parking,samal hub,3.5
+soc 6 parking,concepcion hub,3.5
+soc 6 parking,lingayen hub,5.0
+soc 6 parking,baliuag hub,1.5
+soc 6 parking,binalonan hub,4.5
+soc 6 parking,bagac hub,4.0
+soc 6 parking,san fernando hub,8.5
+soc 6 parking,pangasinan-san carlos hub,5.5
+soc 6 parking,capas hub,3.5
+soc 6 parking,[virtual ]spx return reverse,1.0
+soc 6 parking,umingan hub,5.5
+soc 6 parking,basista hub,5.0
+soc 6 parking,naguilian hub,5.0
+soc 6 parking,san fernando-sindalan hub,2.0
+soc 6 parking,pampanga hub,2.5
+soc 6 parking,alcala hub,3.0
+soc 6 parking,angat hub,2.0
+soc 6 parking,bustos hub,1.5
+soc 6 parking,coloong hub,1.0
+soc 6 parking,floridablanca hub,3.0
+soc 6 parking,loma de gato hub,1.5
+soc 6 parking,m.balara hub,1.5
+soc 6 parking,makati-magallanes hub,4.0
+soc 6 parking,malabon hub,1.5
+soc 6 parking,podium wh (people team),2.5
+soc 6 parking,san jose del monte hub,2.0
+soc 6 parking,santa maria-mahabang parang hub,1.0
+soc 6 parking,sjdm-gaya gaya hub,1.5
+soc 6 parking,taguig hub,4.0
+soc 6 parking,tondo hub,1.5
+soc 6 parking,soc 4,1.5
+soc 6 parking,soc 5,3.0
+soc 6 parking,soc 10,3.0
+soc 6 parking,soc 11,3.0
+soc 6 parking,soc 4 parking,2.0
+soc 6 parking,soc 10 parking,3.0
+soc 6 parking,soc 11 parking,3.0
+soc 8,tambo hub,1.5
+soc 8,plaridel hub,0.5
+soc 8,canlalay hub,1.0
+soc 8,soc 9,3.0
+soc 8,cupang hub,1.0
+soc 8,bagumbayan hub,1.5
+soc 8,balibago hub,0.5
+soc 8,im-warehouse,0.5
+soc 8,op nasugbu batangas hub,1.5
+soc 8,fti hub,1.0
+soc 8,pateros hub,1.5
+soc 8,calabuso hub,1.0
+soc 8,airport loop - teleport,3.5
+soc 8,bf homes hub,1.0
+soc 8,nasugbu hub,2.0
+soc 8,almanza uno hub,1.0
+soc 8,balayan hub,2.5
+soc 8,soc 6 parking,3.0
+soc 8,cache wh 1,0.5
+soc 8,pasay hub,1.5
+soc 8,san pedro hub,1.0
+soc 8,airport loop,2.0
+soc 8,soc 11,0.5
+soc 8,manuyo uno hub,1.5
+soc 8,airport loop - skyway,1.5
+soc 8,op calzada taguig hub,1.5
+soc 8,marcelo green hub,1.0
+soc 8,caa hub,1.5
+soc 8,santa rosa hub,1.0
+soc 8,dimasalang hub,1.0
+soc 8,airport loop - maersk - 5j,1.5
+soc 8,soc 5,0.5
+soc 8,tunasan hub,1.0
+soc 8,airport loop - iloilo,6.5
+soc 8,binan hub,1.0
+soc 8,soc 6,3.0
+soc 8,soc 5 parking,0.5
+soc 8,las pinas hub,1.5
+soc 8,ruhale hub,1.5
+soc 8,m lozada hub,1.5
+soc 8,sirang lupa hub,2.0
+soc 8,dasa hub,1.0
+soc 8,sun valley hub,1.0
+soc 8,soc 8 parking,0.5
+soc 8,op lian batangas hub,2.0
+soc 8,calzada taguig hub,1.5
+soc 8,legazpi hub,18.5
+soc 8,taguig hub,1.0
+soc 8,soc 4,3.5
+soc 8,soc 10,1.0
+soc 8,soc 4 parking,3.0
+soc 8,soc 10 parking,1.0
+soc 8,soc 11 parking,0.5
+soc 8 parking,cabuyao hub,7.5
+soc 8 parking,bagumbayan hub,0.5
+soc 8 parking,fti hub,0.5
+soc 8 parking,airport loop - teleport,0.5
+soc 8 parking,soc 8,0.5
+soc 8 parking,valenzuela hub,0.5
+soc 8 parking,calamba hub,0.5
+soc 8 parking,tunasan hub,0.5
+soc 8 parking,pateros hub,28.5
+soc 8 parking,balayan hub,2.0
+soc 8 parking,ruhale hub,0.5
+soc 8 parking,im-warehouse,0.5
+soc 8 parking,bocaue hub,6.0
+soc 8 parking,tarlac hub,0.5
+soc 8 parking,balibago hub,0.5
+soc 8 parking,pasay hub,0.5
+soc 8 parking,soc 6,3.0
+soc 8 parking,soc 11,0.5
+soc 8 parking,bulacan hub,14.0
+soc 8 parking,podium wh (people team),0.5
+soc 8 parking,burgos hub,0.5
+soc 8 parking,los banos hub,1.0
+soc 8 parking,talisay batangas hub,17.5
+soc 8 parking,makati hub,0.5
+soc 8 parking,bucal hub,1.0
+soc 8 parking,paliparan hub,0.5
+soc 8 parking,airport loop,1.5
+soc 8 parking,pulilan hub,0.5
+soc 8 parking,nasugbu hub,2.0
+soc 8 parking,santo tomas hub,0.5
+soc 8 parking,soc 6 parking,3.0
+soc 8 parking,pasig hub,3.0
+soc 8 parking,soc 5 parking,0.5
+soc 8 parking,soc 5,0.5
+soc 8 parking,amadeo hub,1.5
+soc 8 parking,bacoor hub,1.5
+soc 8 parking,calzada taguig hub,1.5
+soc 8 parking,candelaria hub,2.0
+soc 8 parking,caybiga hub,3.5
+soc 8 parking,cupang hub,1.0
+soc 8 parking,holy spirit hub,2.5
+soc 8 parking,lower qc hub,2.0
+soc 8 parking,malagasang hub,1.5
+soc 8 parking,mandaluyong hub,1.5
+soc 8 parking,marcelo green hub,1.0
+soc 8 parking,pasig-rosario hub,1.5
+soc 8 parking,salitran hub,1.0
+soc 8 parking,santa lucia hub,5.5
+soc 8 parking,taal hub,2.0
+soc 8 parking,taguig hub,1.0
+soc 8 parking,tala hub,4.0
+soc 8 parking,tanza hub,2.0
+soc 8 parking,taytay hub,2.5
+soc 8 parking,upper marikina hub,3.5
+soc 8 parking,upper qc hub,3.0
+soc 8 parking,west grace park hub,1.5
+soc 8 parking,soc 4,2.5
+soc 8 parking,soc 10,1.0
+soc 8 parking,soc 4 parking,3.0
+soc 8 parking,soc 10 parking,1.0
+soc 8 parking,soc 11 parking,0.5
+soc 9,soc 4 parking,0.5
+soc 9,phg,1.0
+soc 9,castillejos hub,3.5
+soc 9,general mamerto natividad hub,4.0
+soc 9,dasol hub,6.0
+soc 9,mariveles hub,4.0
+soc 9,santa rita hub,2.0
+soc 9,sjdm-gaya gaya hub,1.5
+soc 9,phbul2,1.5
+soc 9,malasiqui hub,4.0
+soc 9,guiguinto hub,1.5
+soc 9,bongabon hub,4.0
+soc 9,guagua hub,2.0
+soc 9,santa barbara hub,4.5
+soc 9,mfm plaridel,0.5
+soc 9,mangaldan hub,3.5
+soc 9,soc 6,1.5
+soc 9,san luis hub,6.0
+soc 9,morong-bataan hub,4.0
+soc 9,tarlac hub,3.0
+soc 9,la paz-tarlac hub,3.0
+soc 9,aliaga hub,3.0
+soc 9,binalonan hub,3.5
+soc 9,soc 5 parking,3.0
+soc 9,bulacan hub,1.5
+soc 9,phbul1,3.5
+soc 9,san isidro ne hub,2.5
+soc 9,mfm pulilan,1.0
+soc 9,jaen hub,2.5
+soc 9,san felipe hub,4.0
+soc 9,munoz ne hub,3.5
+soc 9,quezon ne hub,3.0
+soc 9,san antonio ne hub,2.5
+soc 9,samal hub,4.5
+soc 9,agoo hub,4.5
+soc 9,soc 6 parking,1.5
+soc 9,matatalaib-tarlac hub,3.0
+soc 9,urdaneta hub,3.5
+soc 9,dagupan hub,4.5
+soc 9,phu,1.0
+soc 9,umingan hub,4.0
+soc 9,anao hub,2.0
+soc 9,camiling hub,3.5
+soc 9,tayug hub,4.0
+soc 9,rosario hub,4.0
+soc 9,cabanatuan hub,3.0
+soc 9,naguilian hub,5.0
+soc 9,bolinao hub,6.5
+soc 9,mabalacat hub,2.5
+soc 9,capas hub,2.5
+soc 9,bagac hub,3.5
+soc 9,pangasinan-san carlos hub,4.5
+soc 9,santa cruz concepcion hub,5.0
+soc 9,dagupan-pantal hub,5.0
+soc 9,aguilar hub,5.5
+soc 9,alaminos hub,5.5
+soc 9,hermosa hub,3.0
+soc 9,concepcion hub,2.5
+soc 9,asingan hub,3.5
+soc 9,san leonardo hub,2.5
+soc 9,bustos hub,1.5
+soc 9,soc 5,3.0
+soc 9,alcala hub,4.5
+soc 9,soc 9 parking,0.5
+soc 9,limay hub,3.5
+soc 9,san fernando-sindalan hub,3.0
+soc 9,soc 8,3.0
+soc 9,palayan ne hub,3.5
+soc 9,gama hub,6.0
+soc 9,paniqui hub,3.5
+soc 9,basista hub,4.5
+soc 9,guimba hub,3.0
+soc 9,lubao hub,2.0
+soc 9,balaoan hub,5.0
+soc 9,talavera hub,3.5
+soc 9,im-warehouse,3.5
+soc 9,gordon heights hub,4.0
+soc 9,malolos hub,1.5
+soc 9,iba hub,5.0
+soc 9,sual hub,5.5
+soc 9,san jose hub,4.0
+soc 9,soc 8 parking,3.0
+soc 9,tubao hub,5.0
+soc 9,bayambang hub,4.0
+soc 9,porac hub,2.0
+soc 9,san fabian hub,4.5
+soc 9,subic hub,3.0
+soc 9,san carlos-san juan hub,4.5
+soc 9,gapan hub,2.5
+soc 9,masinloc hub,6.0
+soc 9,zambales hub,3.0
+soc 9,cabanatuan-lourdes hub,3.5
+soc 9,bamban hub,2.0
+soc 9,la union hub,5.5
+soc 9 parking,soc 5 parking,3.0
+soc 9 parking,san leonardo hub,2.0
+soc 9 parking,alaminos hub,5.5
+soc 9 parking,castillejos hub,4.0
+soc 9 parking,basista hub,4.5
+soc 9 parking,pangasinan-san carlos hub,4.0
+soc 9 parking,general mamerto natividad hub,3.0
+soc 9 parking,bongabon hub,2.5
+soc 9 parking,zambales hub,2.5
+soc 9 parking,morong-bataan hub,5.5
+soc 9 parking,aguilar hub,4.5
+soc 9 parking,soc 8 parking,3.0
+soc 9 parking,soc 9,0.5
+soc 9 parking,san felipe hub,4.0
+solano hub,soc 4 parking,10.0
+south caloocan hub,soc 6,1.0
+south caloocan hub,soc 6 parking,1.0
+sp del remedio hub,soc 5,1.5
+sp del remedio hub,mfm laguna,1.5
+sp del remedio hub,soc 8 parking,1.5
+sp del remedio hub,soc 5 parking,1.5
+spx batino warehouse,spx wh phixc,1.0
+spx batino warehouse,spx wh phlag3,0.5
+spx batino warehouse,soc 5 parking,0.5
+spx batino warehouse,spx wh phlag2,0.5
+spx batino warehouse,soc 5,1.0
+spx batino warehouse,spx wh phlag5,0.5
+spx wh phcav1,soc 5,2.0
+spx wh phixc,soc 5,2.0
+spx wh phixc,spx wh phlag3,1.5
+spx wh phixc,spx wh phlag5,1.0
+spx wh phixc,spx batino warehouse,2.0
+spx wh phlag1,spx wh phlag12,1.5
+spx wh phlag1,spx wh phixc,1.5
+spx wh phlag1,soc 5,1.0
+spx wh phlag1,spx batino warehouse,1.5
+spx wh phlag1,spx wh phlag2,1.0
+spx wh phlag11,soc 5,0.5
+spx wh phlag12,spx wh phlag9,1.0
+spx wh phlag2,spx wh phlag1,0.5
+spx wh phlag2,spx wh phlag3,1.0
+spx wh phlag2,spx wh phlag4,0.5
+spx wh phlag2,spx wh phlag5,0.5
+spx wh phlag2,spx wh phlag9,0.5
+spx wh phlag2,soc 5,0.5
+spx wh phlag2,spx batino warehouse,1.5
+spx wh phlag3,spx wh phlag4,0.5
+spx wh phlag3,soc 5,0.5
+spx wh phlag4,spx wh phlag3,0.5
+spx wh phlag4,spx wh phlag1,1.0
+spx wh phlag4,soc 5,0.5
+spx wh phlag4,spx batino warehouse,1.5
+spx wh phlag4,spx wh phlag2,0.5
+spx wh phlag5,spx wh phlag2,0.5
+spx wh phlag5,soc 5,1.0
+spx wh phlag9,soc 5,1.0
+spx wh phlag9,spx wh phlag5,1.0
+sta maria hub,soc 6,2.0
+sta maria hub,soc 6 parking,2.0
+sta maria hub,mabalacat hub,2.5
+sta maria hub,pandi hub,1.0
+sual hub,mfm pulilan,6.0
+sual hub,soc 6,8.5
+sual hub,bolinao hub,2.0
+sual hub,alaminos hub,0.5
+sual hub,mfm guiguinto,7.0
+subic hub,castillejos hub,0.5
+subic hub,soc 6,7.0
+subic hub,mfm pulilan,5.0
+subic hub,soc 9,5.5
+subic hub,mfm guiguinto,3.5
+subic hub,iba hub,2.5
+subic hub,soc 4,3.5
+sun valley hub,soc 8,1.5
+sun valley hub,soc 5 parking,2.5
+sun valley hub,soc 8 parking,1.5
+taal hub,soc 5 parking,2.5
+taal hub,lemery hub,0.5
+taal hub,soc 5,2.0
+taal hub,mfm laguna,4.0
+taal hub,soc 8 parking,2.0
+tacloban dc,soc 8,65.0
+tacloban dc,calbayog dc,12.0
+tagaytay hub,soc 5,1.5
+tagaytay hub,talisay batangas hub,0.5
+tagaytay hub,soc 5 parking,1.5
+tagaytay hub,soc 8 parking,1.5
+tagkawayan hub,santa elena hub,1.5
+tagkawayan hub,mfm laguna,8.5
+taguig hub,bagumbayan hub,0.5
+taguig hub,calzada taguig hub,0.5
+taguig hub,soc 8,1.0
+taguig hub,soc 8 parking,1.0
+tala hub,op tala caloocan hub,0.5
+tala hub,soc 6 parking,1.0
+tala hub,soc 6,1.0
+tala hub,soc 5,5.0
+tala hub,soc 8 parking,4.0
+talavera hub,mfm guiguinto,4.0
+talavera hub,soc 9,4.5
+talavera hub,soc 6,8.0
+talavera hub,mfm pulilan,4.0
+talavera hub,soc 4,5.5
+taliba hub,soc 6,3.0
+taliba hub,soc 6 parking,2.5
+talisay batangas hub,soc 8 parking,1.5
+talisay batangas hub,mfm laguna,1.0
+talisay batangas hub,soc 5 parking,1.5
+talisay batangas hub,op laurel batangas hub,1.0
+talisay batangas hub,malvar hub,1.0
+talisay batangas hub,soc 5,1.0
+talisay batangas hub,tagaytay hub,0.5
+tambo hub,soc 8,1.5
+tambo hub,soc 8 parking,1.5
+tambo hub,soc 5 parking,1.5
+tambo hub,pasay hub,0.5
+tambo hub,soc 5,1.5
+tanauan hub,malvar hub,0.5
+tanauan hub,im-warehouse,1.0
+tanauan hub,soc 5 parking,1.0
+tanauan hub,soc 5,1.0
+tanauan hub,soc 8 parking,1.0
+tanay hub,op pililla rizal hub,0.5
+tanay hub,soc 5,2.5
+tanay hub,soc 5 parking,2.5
+tanay hub,soc 8 parking,3.0
+tandang sora dark store,soc 5 parking,3.0
+tandang sora hub,soc 6,1.5
+tandang sora hub,soc 6 parking,1.5
+tandang sora hub,soc 5 parking,3.0
+tandang sora hub,west qc hub,0.5
+tanza hub,north tanza hub,0.5
+tanza hub,soc 5,2.5
+tanza hub,soc 5 parking,2.5
+tanza hub,naic hub,0.5
+tanza hub,soc 8,2.0
+tanza hub,soc 8 parking,2.0
+tarlac hub,soc 6,3.0
+tarlac hub,santa cruz concepcion hub,1.0
+tarlac hub,mfm guiguinto,2.5
+tarlac hub,soc 8,0.5
+tarlac hub,mfm pulilan,2.5
+tarlac hub,soc 6 parking,3.0
+tarlac hub,bamban hub,1.5
+tarlac hub,la paz-tarlac hub,0.5
+taytay dark store,soc 5 parking,0.5
+taytay hub,cainta hub,1.0
+taytay hub,soc 5,2.0
+taytay hub,soc 5 parking,2.0
+taytay hub,soc 8 parking,2.5
+tayug hub,mangaldan hub,1.5
+tayug hub,umingan hub,1.0
+tayug hub,mfm guiguinto,5.5
+tayug hub,asingan hub,0.5
+tayug hub,dagupan-pantal hub,2.0
+tayug hub,soc 6 parking,7.5
+tayug hub,soc 6,9.5
+tayug hub,mfm pulilan,4.5
+tayug hub,soc 4,4.5
+tejero hub,noveleta hub,0.5
+tejero hub,soc 5 parking,2.5
+teresa rizal hub,soc 5 parking,2.5
+teresa rizal hub,soc 5,2.0
+teresa rizal hub,soc 8 parking,2.5
+tiaong hub,mfm laguna,2.0
+tiaong hub,quezon-dolores hub,0.5
+tiaong hub,sariaya hub,1.0
+tiaong hub,soc 5,2.5
+tiaong hub,soc 8 parking,3.0
+tinajeros hub,soc 6 parking,1.0
+tinajeros hub,soc 6,1.0
+tondo hub,soc 5 parking,2.5
+tondo hub,soc 8 parking,0.5
+tondo hub,soc 11,3.0
+tondo hub,second avenue hub,0.5
+tondo hub,soc 6,1.5
+tondo hub,soc 6 parking,1.5
+trece martires hub,soc 5 parking,2.0
+trece martires hub,hugo perez hub,0.5
+trece martires hub,north tanza hub,0.5
+trece martires hub,soc 5,2.0
+trece martires hub,soc 8 parking,1.5
+tubao hub,soc 6,8.5
+tubao hub,mfm pulilan,6.0
+tubao hub,soc 6 parking,5.0
+tubao hub,rosario hub,1.5
+tubao hub,mfm guiguinto,11.0
+tubao hub,agoo hub,0.5
+tubao hub,soc 4,8.5
+tunasan hub,soc 8,1.0
+tunasan hub,marikina hub,0.5
+tunasan hub,soc 5 parking,2.0
+tunasan hub,san pedro hub,0.5
+tunasan hub,soc 8 parking,1.0
+ugong pasig hub,soc 11,1.5
+ugong pasig hub,amang rodriguez hub,0.5
+ugong pasig hub,soc 5 parking,2.0
+umingan hub,soc 6,7.5
+umingan hub,mfm guiguinto,5.5
+umingan hub,paniqui hub,1.5
+umingan hub,mfm pulilan,4.0
+umingan hub,soc 6 parking,5.5
+umingan hub,soc 9,3.0
+umingan hub,tayug hub,1.0
+umingan hub,soc 4,4.5
+umingan hub,tarlac hub,2.5
+univation hub,soc 6 parking,3.5
+upper antipolo hub,soc 5,2.0
+upper antipolo hub,soc 8,2.0
+upper antipolo hub,soc 8 parking,2.0
+upper marikina hub,soc 5,2.5
+upper marikina hub,soc 5 parking,2.5
+upper marikina hub,soc 11,3.0
+upper marikina hub,soc 6,2.0
+upper marikina hub,soc 6 parking,2.0
+upper marikina hub,soc 8,3.5
+upper qc hub,soc 6,1.0
+upper qc hub,soc 6 parking,2.5
+upper qc hub,soc 8,3.0
+upper qc hub,tala hub,1.0
+urdaneta hub,mfm guiguinto,5.0
+urdaneta hub,mfm pulilan,3.5
+urdaneta hub,soc 6 parking,5.5
+urdaneta hub,soc 6,7.0
+urdaneta hub,soc 4,5.0
+valenzuela hub,im-warehouse,2.5
+valenzuela hub,soc 8 parking,0.5
+valenzuela hub,lingunan hub,0.5
+valenzuela hub,soc 4,2.0
+valenzuela hub,soc 6,1.0
+valenzuela hub,soc 6 parking,1.0
+valenzuela hub,viente reales hub,0.5
+viente reales hub,soc 6,1.0
+viente reales hub,soc 6 parking,1.0
+viente reales hub,valenzuela hub,0.5
+vitas tondo hub,op port area metro manila hub,0.5
+vitas tondo hub,soc 11,2.0
+vitas tondo hub,soc 5 parking,2.5
+vitas tondo hub,soc 6,1.5
+vitas tondo hub,soc 6 parking,1.5
+wack wack hub,cubao hub,1.0
+wack wack hub,san juan hub,0.5
+wack wack hub,soc 6,1.5
+wack wack hub,soc 6 parking,1.5
+wack wack hub,soc 8 parking,2.5
+west grace park hub,soc 6 parking,1.5
+west grace park hub,taliba hub,1.0
+west grace park hub,soc 6,1.5
+west grace park hub,soc 5,4.0
+west qc hub,tandang sora hub,0.5
+west qc hub,soc 6,1.0
+west qc hub,soc 6 parking,1.0
+wh_sdd,mfm south,1.5
+zambales hub,soc 6,5.5
+zambales hub,mfm guiguinto,2.5
+zambales hub,soc 6 parking,5.0
+zambales hub,mfm pulilan,3.0
+zambales hub,soc 9,4.5
+zambales hub,soc 4,2.5
+zambales hub,soc 4 parking,5.0
+soc 11,camarines sur dc,12.5
+soc 11,albay dc,16.5
+airport loop,airport loop - t1,0.5
+airport loop - skyway,airport loop - t1,0.5
+airport loop - t1,soc 8,3.0
+airport loop - t1,soc 5,1.5
+alfonso hub,indang hub,1.0
+amadeo hub,indang hub,0.5
+amang rodriguez hub,im-warehouse,2.0
+amang rodriguez hub,ortigas east hub,0.5
+amparo hub,north east caloocan hub,0.5
+anao hub,mfm pulilan,1.0
+angeles hub,angeles-santo rosario hub,0.5
+angeles hub,soc 9 parking,0.5
+angeles-santo rosario hub,soc 6 parking,2.5
+angeles-santo rosario hub,soc 6,2.0
+bagac hub,soc 9,3.0
+bagumbong hub,deparo hub,0.5
+balaoan hub,soc 9 parking,6.5
+balaoan hub,soc 9,8.5
+baliuag hub,soc 9 parking,0.5
+balubad hub,soc 5,5.5
+balubad hub,soc 5 parking,4.0
+balubad hub,mfm laguna,5.0
+balubad hub,atimonan hub,0.5
+bamban hub,capas hub,0.5
+banca-victoria hub,soc 11,1.5
+banca-victoria hub,im-warehouse,1.5
+baras dark store,soc 5 parking,0.5
+batangas hub,san pascual-batangas hub,0.5
+batangas san rafael hub,soc 5 parking,0.5
+bauan hub,op bauan batangas hub,1.0
+bay hub,soc 11,1.5
+baytown hub,im-warehouse,1.5
+biclatan hub,baytown hub,0.5
+binan hub,op malaban binan hub,0.5
+binan hub,im-warehouse,1.5
+bongabon hub,soc 9 parking,4.0
+bucal hub,op makiliing calamba hub,1.0
+bucal hub,im-warehouse,0.5
+bucal hub,soc 11,1.0
+bulacan hub,soc 5 parking,2.0
+caa hub,im-warehouse,0.5
+cabanatuan hub,soc 9 parking,3.5
+cabanatuan hub,soc 5 parking,4.5
+cabanatuan-lourdes hub,soc 9 parking,3.0
+cabuyao hub,soc 11,1.0
+cabuyao hub,op pulo laguna hub,0.5
+cabuyao hub,santa rosa hub,0.5
+cache wh 1,naic hub,1.5
+cache wh 1,canlubang hub,2.0
+cache wh 1,soc 9,2.5
+cache wh 1,soc 6,4.0
+calabuso hub,nasugbu hub,2.0
+calamba hub,soc 11,1.0
+caloocan hub,northwest caloocan hub,1.0
+camarines sur dc,soc 11,12.5
+candelaria hub,soc 8,0.5
+canlalay hub,op landayan san pedro hub,0.5
+canlalay hub,soc 5,1.5
+canlubang hub,cache wh 1,2.0
+canlubang hub,pulong santa cruz hub,0.5
+castillejos hub,soc 9 parking,4.0
+caybiga hub,soc 5 parking,2.5
+congressional hub,culiat hub,0.5
+culiat hub,op sandiganbayan quezon city hub,0.5
+dagupan-pantal hub,santa barbara hub,1.0
+dasol hub,soc 9 parking,6.5
+del monte ave hub,dona imelda hub,0.5
+diamantina cabatuan hub,soc 9 parking,10.5
+dona imelda hub,soc 6 parking,1.5
+dona imelda hub,soc 5 parking,2.0
+dona imelda hub,soc 6,2.5
+east qc hub,op calzada taguig hub,4.0
+floridablanca hub,anao hub,1.5
+fti hub,op pinagsama taguig hub,0.5
+gama hub,soc 9 parking,7.0
+gapan hub,soc 9 parking,2.5
+general mamerto natividad hub,soc 9 parking,3.5
+gordon heights hub,soc 9 parking,3.5
+guimba hub,munoz ne hub,1.0
+guimba hub,soc 9 parking,3.0
+halang-naic hub,op ternate cavite hub,0.5
+halang-naic hub,soc 5 parking,4.0
+hermosa hub,soc 9,2.5
+hermosa hub,soc 9 parking,3.0
+hugo perez hub,trece martires hub,0.5
+iba hub,soc 9 parking,5.5
+im-warehouse,halang-naic hub,3.0
+im-warehouse,upper qc hub,2.0
+im-warehouse,dona imelda hub,2.0
+im-warehouse,mfm laguna,0.5
+im-warehouse,bulacan hub,2.5
+im-warehouse,naic hub,1.5
+im-warehouse,general trias hub,1.5
+im-warehouse,mabalacat-santa maria hub,3.0
+im-warehouse,fti hub,1.5
+im-warehouse,ortigas east hub,1.0
+im-warehouse,carmona hub,0.5
+im-warehouse,los banos hub,1.0
+im-warehouse,tondo hub,3.0
+im-warehouse,tanay hub,2.5
+im-warehouse,south caloocan hub,1.5
+im-warehouse,mfm cabuyao,2.0
+im-warehouse,meycauayan hub,3.0
+im-warehouse,rodriguez hub,2.0
+im-warehouse,caybiga hub,3.0
+im-warehouse,baras dark store,2.5
+im-warehouse,mfm tunasan,1.0
+im-warehouse,san pablo hub,0.5
+indang hub,soc 8,1.5
+indang hub,alfonso hub,1.0
+indang hub,op magallanes cavite hub,1.5
+indang hub,soc 5,2.0
+jaboneros hub,soc 5,1.5
+jaboneros hub,im-warehouse,1.5
+jaboneros hub,tondo hub,1.0
+la paz-tarlac hub,matatalaib-tarlac hub,1.0
+la paz-tarlac hub,tarlac hub,0.5
+la union hub,soc 9,5.0
+la union hub,rosario hub,1.5
+lemery hub,op lemery batangas hub,0.5
+liliw hub,soc 11,2.5
+limay hub,mariveles hub,0.5
+lucban hub,soc 5,2.5
+mabalacat-santa maria hub,mfm pulilan,1.5
+mabalacat-santa maria hub,soc 5 parking,4.0
+majada-canlubang hub,op canlubang laguna hub,0.5
+majada-canlubang hub,mfm laguna,0.5
+majada-canlubang hub,soc 11,0.5
+makati hub,makati-magallanes hub,1.0
+makati-magallanes hub,soc 11,1.0
+malay aklan hub,ibajay hub,1.5
+malay aklan hub,soc 8,21.5
+malolos hub,paombong hub,1.0
+mandaluyong hub,op sampaloc manila hub,1.0
+mangaldan hub,dagupan-pantal hub,0.5
+marcelo green hub,caa hub,0.5
+marikina hub,amang rodriguez hub,0.5
+marilao hub,santa maria-mahabang parang hub,0.5
+mariveles hub,soc 9 parking,4.0
+mariveles hub,soc 9,5.5
+maybunga hub,soc 8,2.0
+meycauayan hub,soc 8,1.5
+mfm cabuyao,im-warehouse,2.0
+mfm cabuyao,soc 5 parking,1.0
+mfm guiguinto,soc 9 parking,1.0
+mfm guiguinto,im-warehouse,2.5
+mfm laguna,im-warehouse,0.5
+mfm plaridel,soc 9 parking,0.5
+mfm pulilan,mfm marikina,1.5
+mfm tunasan,soc 5 parking,1.5
+mfm tunasan,im-warehouse,1.0
+minante cauayan hub,soc 6 parking,10.0
+minante cauayan hub,soc 9 parking,21.5
+mini hub lavezares,soc 5,1.5
+molino hub,im-warehouse,2.0
+morong-bataan hub,soc 9 parking,5.5
+morong-bataan hub,soc 9,4.0
+munoz ne hub,soc 9 parking,3.5
+nagcarlan hub,soc 5 parking,1.5
+nagcarlan hub,soc 11,2.0
+naguilian hub,soc 9 parking,5.5
+naguilian hub,soc 9,7.5
+naic hub,halang-naic hub,0.5
+nasugbu hub,soc 5 parking,2.0
+navotas hub,daanghari navotas hub,0.5
+northwest caloocan hub,caloocan hub,1.0
+noveleta hub,op cavite city hub,1.0
+op agoncillo batangas hub,soc 5 parking,2.5
+op agoncillo batangas hub,mfm laguna,2.0
+op agoncillo batangas hub,soc 5,2.0
+op bauan batangas hub,op mabini batangas hub,1.0
+op calzada taguig hub,soc 9 parking,0.5
+op canlubang laguna hub,soc 5 parking,1.0
+op canlubang laguna hub,soc 11,0.5
+op cavite city hub,soc 5,2.5
+op cavite city hub,soc 5 parking,2.0
+op landayan san pedro hub,soc 11,1.5
+op landayan san pedro hub,im-warehouse,1.5
+op landayan san pedro hub,soc 5 parking,1.0
+op lemery batangas hub,soc 5 parking,2.5
+op lemery batangas hub,mfm laguna,2.5
+op lemery batangas hub,soc 5,2.0
+op lian batangas hub,soc 5,2.5
+op makiliing calamba hub,im-warehouse,0.5
+op makiliing calamba hub,soc 5,1.0
+op makiliing calamba hub,soc 11,1.0
+op makiliing calamba hub,soc 5 parking,1.0
+op malaban binan hub,soc 11,1.5
+op malaban binan hub,soc 5 parking,1.5
+op nasugbu batangas hub,soc 5,2.0
+op pinagsama taguig hub,soc 8 parking,1.0
+op pinagsama taguig hub,soc 8,1.0
+op pinagsama taguig hub,soc 5 parking,1.5
+op pulo laguna hub,soc 11,1.5
+op pulo laguna hub,soc 5 parking,1.0
+op rosario batangas hub,op taysan batangas hub,1.0
+op rosario batangas hub,soc 5,1.5
+op rosario batangas hub,mfm laguna,2.0
+op sampaloc manila hub,soc 5 parking,2.0
+op sampaloc manila hub,soc 11,2.0
+op sandiganbayan quezon city hub,soc 6,2.5
+op sandiganbayan quezon city hub,soc 6 parking,2.0
+op taysan batangas hub,op laurel batangas hub,0.5
+op taysan batangas hub,op rosario batangas hub,1.0
+op ternate cavite hub,soc 5 parking,2.0
+op ternate cavite hub,soc 5,2.0
+op velasquez metro manila hub,soc 11,2.5
+op velasquez metro manila hub,soc 5 parking,2.0
+orion hub,mfm guiguinto,5.0
+orion hub,soc 9,4.0
+orion hub,soc 9 parking,3.5
+orion hub,pilar hub,0.5
+ortigas east hub,soc 5,2.0
+ortigas east hub,soc 11,2.0
+paco hub,im-warehouse,1.5
+paco hub,soc 8,1.5
+padre garcia hub,op rosario batangas hub,0.5
+pagsanjan hub,soc 11,2.5
+pakil hub,soc 11,2.5
+palanca hub,paco hub,0.5
+palanca hub,soc 8,1.5
+palayan ne hub,soc 9 parking,3.5
+pandacan hub,op santa mesa manila hub,1.0
+pangasinan dc,binalonan hub,1.0
+pangasinan-san carlos hub,mangaldan hub,1.0
+paniqui hub,quezon ne hub,1.5
+paniqui hub,camiling hub,1.0
+pasig hub,pasay hub,0.5
+payatas b hub,soc 6 parking,2.0
+payatas b hub,mfm north caloocan,0.5
+payatas b hub,op batasan hub,0.5
+payatas b hub,soc 6,1.5
+payatas hub,payatas b hub,0.5
+phb,phbul4,0.5
+phbul1,phbul2,1.0
+phixp plaridel warehouse,soc 6,1.5
+phixp plaridel warehouse,spx wh phbul1-camachilihan,1.0
+phl,soc 9,1.0
+phl,soc 5,3.5
+phl,soc 6,0.5
+phl-mto,soc 8 parking,0.5
+phlag1,soc 5,0.5
+phlag3,spx wh phlag4,0.5
+phx warehouse,phlag1,1.5
+pila hub,soc 11,1.5
+pila hub,im-warehouse,1.5
+pilar hub,soc 9 parking,3.0
+pilar hub,orion hub,0.5
+pilar hub,soc 9,2.5
+pilar hub,samal hub,1.0
+plaridel hub,soc 9 parking,0.5
+podium wh (people team),soc 8,0.5
+porac hub,mfm pulilan,1.5
+pulilan hub,plaridel hub,4.5
+pulilan-santa peregrina hub,soc 9 parking,2.0
+pulong santa cruz hub,im-warehouse,0.5
+pulong santa cruz hub,soc 11,1.0
+quezon ne hub,soc 9 parking,3.0
+rodriguez hub,soc 8,2.5
+rosario hub,soc 9,3.5
+salawag hub,paliparan hub,0.5
+samal hub,soc 9,4.0
+samal hub,soc 9 parking,3.0
+samal hub,pilar hub,1.0
+san antonio ne hub,soc 9 parking,3.0
+san fernando-sindalan hub,mfm pulilan,1.0
+san ildefonso hub,san miguel hub,1.0
+san isidro hub,op pulo laguna hub,0.5
+san isidro hub,soc 11,1.0
+san isidro ne hub,soc 9 parking,3.0
+san jose hub,soc 9 parking,4.0
+san juan hub,op sampaloc manila hub,0.5
+san leonardo hub,soc 9 parking,2.5
+san luis hub,soc 9 parking,6.0
+san luis hub,soc 9,6.0
+san miguel hub,soc 5 parking,5.5
+san pablo hub,soc 11,2.0
+san pablo hub,im-warehouse,0.5
+san pascual-batangas hub,soc 5,1.5
+san pascual-batangas hub,soc 5 parking,1.5
+san simon hub,soc 5 parking,0.5
+san simon hub,arayat hub,1.0
+santa barbara hub,umingan hub,2.0
+santa cruz hub,soc 11,2.0
+santa maria-mahabang parang hub,marilao hub,0.5
+santa rita hub,mfm pulilan,1.5
+sirang lupa hub,soc 11,1.0
+soc 11,santa cruz hub,2.0
+soc 11,south caloocan hub,0.5
+soc 11,taliba hub,3.0
+soc 11,pakil hub,2.5
+soc 11,bay hub,1.5
+soc 11,pulong santa cruz hub,1.0
+soc 11,bucal hub,1.0
+soc 11,pagsanjan hub,2.5
+soc 11,marcelo green hub,1.5
+soc 11,banca-victoria hub,1.5
+soc 11,op canlubang laguna hub,0.5
+soc 11,calamba hub,1.0
+soc 11,tejero hub,1.5
+soc 11,san pablo hub,2.0
+soc 11,op makiliing calamba hub,1.0
+soc 11,dasmarinas hub,1.0
+soc 11,canlubang hub,1.0
+soc 11,sirang lupa hub,1.0
+soc 11,liliw hub,2.5
+soc 11,san isidro hub,1.0
+soc 11,cabuyao hub,1.0
+soc 11,los banos hub,1.5
+soc 11,tanza hub,1.5
+soc 11,indang hub,2.0
+soc 11,nagcarlan hub,2.0
+soc 11,mfm north caloocan,3.0
+soc 11,sp del remedio hub,1.5
+soc 11,majada-canlubang hub,0.5
+soc 11,mfm pasig,2.0
+soc 11,op santa mesa manila hub,2.5
+soc 5,op lian batangas hub,2.5
+soc 5,balibago hub,0.5
+soc 5,gensan lagao hub,67.0
+soc 5,san pascual-batangas hub,1.5
+soc 5,op rosario batangas hub,1.5
+soc 5,indang hub,2.0
+soc 5,op agoncillo batangas hub,2.0
+soc 5,tagum hub,62.5
+soc 5,mini hub lavezares,1.5
+soc 5,op ternate cavite hub,2.0
+soc 5,quezon-dolores hub,2.0
+soc 5,op nasugbu batangas hub,2.0
+soc 5,airport loop - t1,1.5
+soc 5,op lemery batangas hub,2.0
+soc 5,san pedro hub,1.0
+soc 5 parking,mfm north caloocan,3.0
+soc 5 parking,batangas hub,1.5
+soc 5 parking,mandaluyong hub,1.5
+soc 5 parking,mfm ugong,2.0
+soc 5 parking,phl,1.5
+soc 5 parking,mfm cabuyao,1.0
+soc 5 parking,podium wh (people team),1.5
+soc 5 parking,lower qc hub,2.5
+soc 5 parking,mauban hub,3.5
+soc 5 parking,candelaria hub,2.5
+soc 5 parking,mfm guiguinto,4.0
+soc 5 parking,upper marikina hub,2.5
+soc 5 parking,pasay hub,1.5
+soc 5 parking,tanauan hub,0.5
+soc 5 parking,mfm valenzuela,2.5
+soc 5 parking,malvar hub,1.0
+soc 5 parking,canlalay hub,1.0
+soc 5 parking,bocaue hub,0.5
+soc 5 parking,mfm plaridel,3.5
+soc 5 parking,mfm marikina,2.0
+soc 5 parking,pandacan hub,0.0
+soc 5 parking,airport loop - t1,1.5
+soc 5 parking,spx batino warehouse,0.5
+soc 5 parking,batangas san rafael hub,0.5
+soc 5 parking,mfm pulilan,3.5
+soc 5 parking,mfm tipas,1.5
+soc 6,minante cauayan hub,12.0
+soc 6,angeles-santo rosario hub,2.0
+soc 6,payatas b hub,1.5
+soc 6,phb,1.0
+soc 6 parking,palayan ne hub,3.0
+soc 6 parking,mfm valenzuela,1.5
+soc 6 parking,iba hub,5.0
+soc 6 parking,mfm north caloocan,2.0
+soc 6 parking,mfm guiguinto,2.0
+soc 6 parking,mariveles hub,3.0
+soc 6 parking,meycauayan hub,1.0
+soc 6 parking,sjdm-kaypian hub,1.5
+soc 6 parking,im-warehouse,2.5
+soc 6 parking,west grace park hub,1.0
+soc 8,liloan hub,48.5
+soc 8,tanauan hub,1.0
+soc 8,coron hub,50.0
+soc 8,airport loop - t1,3.0
+soc 8,sp del remedio hub,1.5
+soc 8,malvar hub,0.5
+soc 8,tagoloan hub,62.5
+soc 8,general trias hub,1.0
+soc 8,candelaria hub,0.5
+soc 8,ibajay hub,21.5
+soc 8 parking,escoda hub,26.0
+soc 8 parking,san juan hub,0.5
+soc 8 parking,angeles hub,32.0
+soc 8 parking,san jose hub,0.5
+soc 8 parking,san simon hub,32.0
+soc 8 parking,spx batino warehouse,1.0
+soc 8 parking,tagaytay hub,0.5
+soc 8 parking,phlag8,0.5
+soc 8 parking,cache wh 1,0.5
+soc 8 parking,san pedro hub,0.5
+soc 8 parking,abra-bucay hub,0.5
+soc 8 parking,batangas hub,0.0
+soc 8 parking,canlalay hub,0.5
+soc 8 parking,malvar hub,0.5
+soc 8 parking,naic hub,0.0
+soc 8 parking,dasmarinas hub,0.5
+soc 8 parking,las pinas hub,1.0
+soc 9,angeles-santo rosario hub,2.0
+soc 9,minante cauayan hub,11.5
+soc 9,orion hub,4.0
+soc 9,mabalacat-santa maria hub,2.0
+soc 9,diamantina cabatuan hub,10.5
+soc 9 parking,porac hub,2.5
+soc 9 parking,cabanatuan-lourdes hub,3.0
+soc 9 parking,munoz ne hub,3.5
+soc 9 parking,san antonio ne hub,3.0
+soc 9 parking,mabalacat-santa maria hub,2.0
+soc 9 parking,subic hub,4.5
+soc 9 parking,cabanatuan hub,3.5
+soc 9 parking,east qc hub,2.5
+soc 9 parking,samal hub,3.0
+soc 9 parking,agoo hub,4.5
+soc 9 parking,la paz-tarlac hub,3.0
+soc 9 parking,tayug hub,4.0
+soc 9 parking,dasol hub,6.5
+soc 9 parking,la union hub,5.0
+soc 9 parking,gordon heights hub,3.5
+soc 9 parking,san fabian hub,4.5
+soc 9 parking,paniqui hub,3.0
+soc 9 parking,gama hub,7.0
+soc 9 parking,santa barbara hub,3.5
+soc 9 parking,pulilan hub,2.5
+soc 9 parking,orion hub,3.5
+soc 9 parking,naguilian hub,5.5
+soc 9 parking,bagac hub,3.5
+soc 9 parking,gapan hub,2.5
+soc 9 parking,dagupan-pantal hub,5.0
+soc 9 parking,santa cruz concepcion hub,2.5
+soc 9 parking,pilar hub,3.0
+soc 9 parking,hermosa hub,3.0
+soc 9 parking,mfm plaridel,0.5
+soc 9 parking,concepcion hub,2.5
+soc 9 parking,guimba hub,3.0
+soc 9 parking,plaridel hub,0.5
+soc 9 parking,quezon ne hub,3.0
+soc 9 parking,tubao hub,4.5
+soc 9 parking,san carlos-san juan hub,4.5
+soc 9 parking,urdaneta hub,3.5
+soc 9 parking,capas hub,2.5
+soc 9 parking,talavera hub,3.5
+soc 9 parking,asingan hub,4.0
+soc 9 parking,binalonan hub,3.5
+soc 9 parking,matatalaib-tarlac hub,3.0
+soc 9 parking,iba hub,5.5
+soc 9 parking,san fernando-sindalan hub,2.0
+soc 9 parking,mfm pulilan,2.0
+soc 9 parking,jaen hub,2.5
+soc 9 parking,mfm guiguinto,1.0
+south caloocan hub,soc 5 parking,2.0
+sp del remedio hub,soc 11,1.5
+sp del remedio hub,soc 8,1.5
+spx batino warehouse,soc 11,0.5
+spx batino warehouse,soc 9,2.0
+spx batino warehouse,spx wh phlag1,0.5
+spx batino warehouse,soc 8 parking,1.0
+spx batino warehouse,soc 8,0.5
+spx batino warehouse,soc 6,2.0
+spx wh phbul1-camachilihan,spx wh phu,1.0
+spx wh phbul1-camachilihan,soc 6,1.5
+spx wh phbul2-plaridel,phixp plaridel warehouse,1.5
+spx wh phg,spx wh phbul1-camachilihan,0.5
+spx wh phg,soc 6,2.0
+spx wh phixc,spx wh phlag1,1.5
+spx wh phlag1,phl,1.0
+spx wh phlag1,spx wh phlag5,1.0
+spx wh phlag1,spx wh phlag7,1.0
+spx wh phlag10,soc 5,1.0
+spx wh phlag10,spx wh phlag3,1.5
+spx wh phlag10,spx wh phlag12,1.0
+spx wh phlag10,spx batino warehouse,2.5
+spx wh phlag10,spx wh phlag5,1.0
+spx wh phlag10,spx wh phlag1,1.0
+spx wh phlag11,spx wh phlag5,0.5
+spx wh phlag11,spx wh phlag10,1.0
+spx wh phlag11,spx wh phlag3,0.5
+spx wh phlag12,spx batino warehouse,1.0
+spx wh phlag2,spx wh phixc,0.5
+spx wh phlag2,spx wh phlag7,1.0
+spx wh phlag2,spx wh phlag10,1.5
+spx wh phlag3,spx wh phlag8,1.0
+spx wh phlag4,spx wh phlag8,1.5
+spx wh phlag4,spx wh phlag5,0.5
+spx wh phlag5,spx wh phlag6,0.5
+spx wh phlag5,spx batino warehouse,1.0
+spx wh phlag5,spx wh phlag1,1.0
+spx wh phlag5,spx wh phixc,1.0
+spx wh phlag5,spx wh phlag3,0.5
+spx wh phlag6,spx wh phlag10,0.5
+spx wh phlag6,spx batino warehouse,0.5
+spx wh phlag6,soc 5,0.5
+spx wh phlag7,spx wh phlag10,0.5
+spx wh phlag7,soc 5,1.0
+spx wh phlag8,phlag3,0.5
+spx wh phlag8,spx wh phlag10,1.0
+spx wh phlag8,spx wh phlag2,0.5
+spx wh phlag8,spx wh phlag9,0.5
+spx wh phlag9,spx wh phlag2,1.0
+spx wh phlag9,spx wh phlag6,1.0
+spx wh phlag9,spx wh phlag10,0.5
+spx wh phu,spx wh phg,0.5
+taal hub,op agoncillo batangas hub,0.5
+tagaytay hub,alfonso hub,0.5
+talavera hub,soc 9 parking,3.5
+taliba hub,soc 5 parking,2.0
+tandang sora hub,east qc hub,0.5
+taytay hub,binangonan hub,0.5
+taytay hub,im-warehouse,1.5
+tejero hub,op cavite city hub,1.0
+tejero hub,soc 5,1.5
+teresa rizal hub,morong rizal hub,0.5
+tiaong hub,soc 5 parking,1.5
+tondo hub,op velasquez metro manila hub,0.5
+trece martires hub,soc 8,1.5
+tubao hub,soc 9 parking,4.5
+tubao hub,soc 9,7.5
+tunasan hub,cupang hub,1.0
+upper qc hub,soc 5 parking,2.5
+zambales hub,soc 9 parking,3.5
+soc 11,soc 9 parking,3.0
+soc 5,soc 9 parking,3.0
+soc 5 parking,soc 9 parking,3.0
+soc 6,soc 9 parking,1.5
+soc 6 parking,soc 9 parking,1.5
+soc 8,soc 9 parking,3.0
+soc 9,soc 11,3.0
+soc 9,soc 11 parking,3.0
+soc 9 parking,soc 6,1.5
+soc 9 parking,soc 6 parking,1.5
+soc 9 parking,soc 5,3.0
+soc 9 parking,soc 8,3.0
+origin,Destination,Tier 2
+Aklan Hub,Iloilo DC,4.00
+Aklan Hub,Malay Aklan Hub,2.50
+Aklan Hub,SOC 5 Parking,24.00
+Alcantara Hub,Odiongan Hub,1.50
+Alcantara Hub,SOC 5,41.50
+Aroroy Hub,Masbate Hub,2.50
+Aroroy Hub,MFM Laguna,42.00
+Aroroy Hub,SOC 5,80.50
+Aroroy Hub,Tugbo Hub,7.50
+Baco Hub,Calapan Hub,0.50
+Baco Hub,Puerto Galera Hub,1.00
+Bacolod DC,SOC 5 Parking,45.00
+Bacolod DC,SOC 8,39.00
+Bacolod DC,SOC 8 Parking,46.50
+Bansud Hub,Bongabong Hub,0.50
+Bansud Hub,MFM Laguna,7.50
+Bansud Hub,Oriental Mindoro-Roxas Hub,1.00
+Boac Hub,Gasan Hub,1.00
+Boac Hub,Marinduque Hub,1.00
+Boac Hub,MFM Laguna,13.00
+Bogo Hub,Liloan Hub,4.00
+Bongabong Hub,Bansud Hub,0.50
+Bongabong Hub,Bulalacao Hub,2.00
+Bongabong Hub,Oriental Mindoro-Roxas Hub,1.00
+Bulalacao Hub,Oriental Mindoro-Roxas Hub,1.00
+Bulalacao Hub,SOC 5,17.00
+Bulalacao Hub,SOC 5 Parking,9.50
+Calapan Hub,Baco Hub,0.50
+Calapan Hub,Bansud Hub,2.50
+Calapan Hub,MFM Laguna,11.00
+Calapan Hub,Puerto Galera Hub,1.50
+Calapan Hub,SOC 5 Parking,6.50
+CDO DC,SOC 8 Parking,34.00
+CDO DC,Tagoloan Hub,1.00
+Davao DC,SOC 5 Parking,24.00
+Dipolog DC,SOC 5 Parking,157.00
+Dipolog DC,SOC 8,72.50
+Dipolog DC,SOC 8 Parking,79.50
+Gasan Hub,Boac Hub,0.50
+Gasan Hub,Marinduque Hub,1.50
+Gasan Hub,MFM Laguna,13.50
+Gensan DC,SOC 5 Parking,28.00
+Gensan Lagao Hub,Gensan DC,1.00
+Ibajay Hub,Aklan Hub,1.00
+Ibajay Hub,Iloilo DC,4.00
+Ibajay Hub,SOC 5 Parking,45.00
+Iloilo DC,Aklan Hub,1.00
+Iloilo DC,Malay Aklan Hub,9.00
+Iloilo DC,SOC 5 Parking,33.00
+Iloilo DC,SOC 8,30.50
+IM-Warehouse,Bacolod DC,44.50
+IM-Warehouse,Mandaue DC,60.00
+Liloan Hub,Mandaue DC,1.00
+Magsikap Hub,Mamburao Hub,8.50
+Magsikap Hub,MFM Laguna,24.00
+Magsikap Hub,Sablayan Hub,2.00
+Magsikap Hub,San Roque Hub,1.00
+Magsikap Hub,SOC 5,19.50
+Magsikap Hub,SOC 5 Parking,11.00
+Malay Aklan Hub,Aklan Hub,2.00
+Malay Aklan Hub,Ibajay Hub,1.50
+Malay Aklan Hub,Iloilo DC,5.50
+Malay Aklan Hub,SOC 8,27.00
+Mamburao Hub,Magsikap Hub,2.50
+Mamburao Hub,MFM Laguna,8.50
+Mamburao Hub,Sablayan Hub,2.00
+Mamburao Hub,San Roque Hub,8.50
+Mamburao Hub,Tangkalan Hub,0.50
+Mandaue DC,Liloan Hub,14.00
+Mandaue DC,MDE Cache WH1,1.00
+Mandaue DC,SOC 5 Parking,40.00
+Mandaue DC,SOC 8,40.50
+Mandaue DC,SOC 8 Parking,1.00
+Marinduque Hub,Boac Hub,1.00
+Marinduque Hub,SOC 5,18.50
+Masbate Hub,Aroroy Hub,2.00
+Masbate Hub,MFM Laguna,41.50
+Masbate Hub,SOC 5,29.00
+Masbate Hub,SOC 5 Parking,21.00
+Masbate Hub,Tugbo Hub,0.50
+MDE Cache WH1,Mandaue DC,1.00
+Naujan Hub,Bansud Hub,1.50
+Naujan Hub,MFM Laguna,9.00
+Naujan Hub,Pinamalayan Hub,1.50
+Naujan Hub,Socorro Hub,1.00
+Naujan Hub,Victoria Hub,0.50
+Odiongan Hub,Alcantara Hub,1.00
+Odiongan Hub,San Agustin Hub,2.50
+Oriental Mindoro-Roxas Hub,Bansud Hub,1.00
+Oriental Mindoro-Roxas Hub,Bongabong Hub,1.00
+Oriental Mindoro-Roxas Hub,Bulalacao Hub,1.00
+Pinamalayan Hub,Oriental Mindoro-Roxas Hub,1.50
+Pinamalayan Hub,SOC 5,10.50
+Pinamalayan Hub,SOC 5 Parking,9.50
+Pinamalayan Hub,Socorro Hub,0.50
+Puerto Galera Hub,Baco Hub,1.50
+Puerto Galera Hub,Calapan Hub,1.50
+Puerto Galera Hub,SOC 5,13.50
+Puerto Galera Hub,SOC 5 Parking,7.00
+Romblon Hub,MFM Laguna,18.50
+Sablayan Hub,Magsikap Hub,1.50
+Sablayan Hub,Mamburao Hub,2.50
+Sablayan Hub,MFM Laguna,17.00
+Sablayan Hub,San Roque Hub,2.00
+Sablayan Hub,SOC 5,12.00
+Sablayan Hub,SOC 5 Parking,11.00
+Sablayan Hub,Tangkalan Hub,2.50
+San Agustin Hub,Alcantara Hub,2.50
+San Agustin Hub,MFM Laguna,15.00
+San Agustin Hub,Odiongan Hub,1.50
+San Agustin Hub,Romblon Hub,4.00
+San Roque Hub,Magsikap Hub,1.00
+San Roque Hub,Mamburao Hub,4.50
+San Roque Hub,MFM Laguna,13.00
+San Roque Hub,SOC 5,18.00
+San Roque Hub,SOC 5 Parking,12.00
+SOC 5,Alcantara Hub,15.00
+SOC 5,Aroroy Hub,39.50
+SOC 5,Bansud Hub,9.00
+SOC 5,Boac Hub,10.50
+SOC 5,Calapan Hub,8.00
+SOC 5,Davao DC,70.00
+SOC 5,Gensan DC,75.00
+SOC 5,Gensan Lagao Hub,71.00
+SOC 5,Magsikap Hub,13.00
+SOC 5,Mamburao Hub,8.00
+SOC 5,Masbate Hub,35.50
+SOC 5,Naujan Hub,7.50
+SOC 5,Odiongan Hub,19.00
+SOC 5,Oriental Mindoro-Roxas Hub,12.00
+SOC 5,Romblon Hub,22.50
+SOC 5,Sablayan Hub,11.00
+SOC 5,San Agustin Hub,17.50
+SOC 5,San Roque Hub,12.00
+SOC 5,Tagum Hub,67.50
+SOC 5,Talisay Hub,1.50
+SOC 5,Tangkalan Hub,7.50
+SOC 5,Tugbo Hub,35.50
+SOC 5,Victoria Hub,6.50
+SOC 8,Aklan Hub,27.00
+SOC 8,Bacolod DC,43.50
+SOC 8,Bogo Hub,68.50
+SOC 8,Bohol DC,73.50
+SOC 8,Calbayog DC,35.50
+SOC 8,CDO DC,75.00
+SOC 8,Coron Hub,96.50
+SOC 8,Davao DC,72.50
+SOC 8,Dipolog DC,64.50
+SOC 8,Ibajay Hub,25.50
+SOC 8,Iloilo DC,31.00
+SOC 8,Liloan Hub,65.50
+SOC 8,Malay Aklan Hub,24.00
+SOC 8,Mandaue DC,55.00
+SOC 8,Palawan DC,180.00
+SOC 8,Surigao DC,63.50
+SOC 8,Tacloban DC,49.50
+SOC 8,Tagoloan Hub,70.50
+SOC 8,Zamboanga DC,81.00
+SOC 9,Cabatuan Hub,3.00
+Socorro Hub,Pinamalayan Hub,0.50
+Socorro Hub,Victoria Hub,1.00
+Surigao DC,SOC 5 Parking,50.50
+Surigao DC,SOC 8,67.50
+Surigao DC,SOC 8 Parking,49.50
+Tagoloan Hub,CDO DC,1.00
+Tagum Hub,Davao DC,1.50
+Tangkalan Hub,Magsikap Hub,3.00
+Tangkalan Hub,Mamburao Hub,0.50
+Tangkalan Hub,MFM Laguna,13.00
+Tangkalan Hub,Sablayan Hub,1.00
+Tugbo Hub,Aroroy Hub,2.00
+Tugbo Hub,Masbate Hub,0.50
+Tugbo Hub,MFM Laguna,29.50
+Tugbo Hub,SOC 5,41.50
+Victoria Hub,Naujan Hub,0.50
+Victoria Hub,Socorro Hub,1.00
+aklan dc,iloilo dc,3.50
+aklan dc,soc 8,22.50
+aklan dc,malay aklan hub,4.00
+albay dc,soc 11,16.50
+bacolod dc,iloilo dc,8.00
+davao dc,tagum hub,1.50
+iloilo dc,aklan dc,3.50
+im-warehouse,mde cache wh1,80.00
+malay aklan hub,aklan dc,4.00
+mapaya hub,soc 5,14.00
+mapaya hub,san roque hub,0.50
+mde cache wh1,soc 8,47.00
+san roque hub,mapaya hub,0.50
+soc 8,aklan dc,22.50
+soc 8,mde cache wh1,47.00
+victoria hub,pinamalayan hub,1.50
