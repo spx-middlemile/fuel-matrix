@@ -104,9 +104,54 @@ jobs:
           print("Saved", len(rows), "coordinate rows")
           PY
 
+      - name: Download transit time (transit_time)
+        env:
+          GOOGLE_SA_KEY: ${{ secrets.GOOGLE_SA_KEY }}
+          SPREADSHEET_ID: 1HeSn378wgmsfql2xM4RcmX2GYkwl9VWP43BxdBqKU_c
+          SHEET_NAME: transit_time
+        run: |
+          pip install --quiet google-auth requests
+          python - <<'PY'
+          import os, sys, json, csv, urllib.parse
+          import requests
+          from google.oauth2 import service_account
+          from google.auth.transport.requests import Request
+
+          key = os.environ.get("GOOGLE_SA_KEY", "").strip()
+          if not key:
+              sys.exit("Walang GOOGLE_SA_KEY secret.")
+          creds = service_account.Credentials.from_service_account_info(
+              json.loads(key),
+              scopes=["https://www.googleapis.com/auth/spreadsheets.readonly"],
+          )
+          creds.refresh(Request())
+
+          sid = os.environ["SPREADSHEET_ID"]
+          rng = urllib.parse.quote(os.environ["SHEET_NAME"] + "!A:C", safe="")
+          url = f"https://sheets.googleapis.com/v4/spreadsheets/{sid}/values/{rng}"
+          r = requests.get(
+              url,
+              headers={"Authorization": "Bearer " + creds.token},
+              params={"valueRenderOption": "FORMATTED_VALUE", "majorDimension": "ROWS"},
+              timeout=120,
+          )
+          if r.status_code != 200:
+              sys.exit(f"Google Sheets API error {r.status_code}: {r.text[:500]}")
+          rows = r.json().get("values", [])
+          if len(rows) < 2:
+              sys.exit(f"Kaunti lang ang nabasang row ({len(rows)}). Tingnan ang pangalan ng tab.")
+
+          with open("transit-time.csv", "w", newline="", encoding="utf-8") as f:
+              w = csv.writer(f)
+              for row in rows:
+                  row = list(row) + [""] * (3 - len(row))
+                  w.writerow(row[:3])
+          print("Saved", len(rows), "transit-time rows")
+          PY
+
       - name: Commit if changed
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add sheet-data.csv coords.csv
+          git add sheet-data.csv coords.csv transit-time.csv
           git diff --cached --quiet || (git commit -m "Update sheet data" && git push)
