@@ -7026,10 +7026,10 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,GMA HubMFM Tunasan,GMA Hub,MFM Tunasan,MM,NCR,MM,,21,3,3,3,5,11,4,,21,,,,,,,,3,3,3,5,11,4
 1,Bayan-San Pedro HubSOC 11,Bayan-San Pedro Hub,SOC 11,GMA,SOL,GMA SOL,,22,3,3,3,6,11,4,,22,2,2,2,2,3,2,,5,5,5,8,14,6
 1,Dagupan-Pantal HubBinmaley Hub,Dagupan-Pantal Hub,Binmaley Hub,LUZ,NOL,FAR NOL,,11,1,1,2,3,6,2,,11,,,,,,,,1,1,2,3,6,2
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Agdangan HubGumaca Hub,Agdangan Hub,Gumaca Hub,LUZ,SOL,FAR SOL,,40,5,5,6,10,20,7,,40,,,,,,,,5,5,6,10,20,7
+1,Gumaca HubCatanauan Hub,Gumaca Hub,Catanauan Hub,LUZ,SOL,FAR SOL,,63,8,8,9,16,32,11,,63,,,,,,,,8,8,9,16,32,11
+1,Agdangan HubMacalelon Hub,Agdangan Hub,Macalelon Hub,LUZ,SOL,FAR SOL,,41,5,5,6,10,21,7,,41,,,,,,,,5,5,6,10,21,7
+1,Macalelon HubCatanauan Hub,Macalelon Hub,Catanauan Hub,LUZ,SOL,FAR SOL,,28,4,4,4,7,14,5,,28,,,,,,,,4,4,4,7,14,5
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
