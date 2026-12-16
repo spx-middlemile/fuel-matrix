@@ -477,7 +477,7 @@ Iba Hub,NOL,AE-052-IBA-,LM Node,LUZ,"W. Mora St., Purok 2, Palanginan, Iba, Zamb
 Ibabao-Bana Hub,NOL,AE-742-IBB-,LM Node,LUZ,"Purok 5 Brgy. Ibabao-Bana, Cabanatuan City, Nueva Ecija",6608,6608,,15.47747,120.91935,NEAR NOL
 Ibajay Hub,VIS,E-583-IBJ-,LM Node,VIS,"Colongcolong, Ibajay",4803,4803,,11.819505,122.168906,VIS
 Ilagan Hub,NOL,P-053-ILA-,LM Node,LUZ,"Gemelina Street Purok 3, Baligatan, Ilagan Isabela 3330",238,238,,17.121619,121.865422,Intra NOL RC
-Ilawod Hub,SOL,AD-788-ILW-,LM Node,LUZ,"190 Arellano Street, Daraga, Albay",6828,6828,,13.146769,123.715164,
+Ilawod Hub,SOL,Q-788-ILW-,LM Node,LUZ,"190 Arellano Street, Daraga, Albay",6828,6828,,13.146769,123.715164,
 Iligan Hub,MIN,H-104-ILG-,LM Node,MIN,Isidro Emilia Kho Rd. Saray-Tibanga Iligan City,217,217,,8.235172,124.239301,MIN
 Iligan Santa Filomena Hub,MIN,H-420-ISF-,LM Node,MIN,"Purok Talisay,Door 1, Soda Warehouse Compound, Sta. Filomena, Iligan City, Lanao del Norte, Philippines",3332,3332,,8.269733,124.260351,MIN
 Iligan Tubod Hub,MIN,H-521-ILT-,LM Node,MIN,"Macapagal Avenue, Brgy. Tubod, Iligan City, Lanao del Norte",4520,4520,,8.213014,124.229424,MIN
@@ -553,7 +553,7 @@ Lopez Hub,SOL,C-670-LOP-,LM Node,LUZ,"Lopez Bypass Road, Lopez, Quezon",5678,567
 Los Banos Hub,SOL,AD-614-LOB-,LM Node,GMA,"Kalaw Compound, Anos, Los Banos Laguna",4920,4920,,14.178545,121.23858,GMA SOL
 Lower QC Hub,NCR,AC-002-LQC-,LM Node,MM,"Phillipine Band of Mercy, 21 East Ave, Diliman, Quezon City, Metro Manila",7,7,,14.639001,121.047292,MM
 Lubao Hub,NOL,B-594-LUB-,LM Node,LUZ,"San Pablo 2nd, Lubao, Pampanga",4857,4857,,14.916267,120.545098,NEAR NOL
-Lubao-Santa Monica Hub,NOL,B-786-LSM-,LM Node,LUZ,"Santa Monica, Lubao, Pampanga",6821,6821,,14.9688,120.59299,
+Lubao-Santa Monica Hub,NOL,B-786-LSM-,LM Node,LUZ,"Santa Monica, Lubao, Pampanga",6821,6821,,14.9688,120.59299,NEAR NOL
 Lucban Hub,SOL,C-389-LBN-,LM Node,LUZ,"Tayabas Road, Brgy Tinamnan, Lucban, Quezon",3138,3138,,14.098499,121.57671,NEAR SOL
 Lucena Hub,SOL,C-027-LUC-,LM Node,LUZ,"Maharlika Highway Brgy Mayao Kanluran , Lucena City , Quezon",35,35,,13.9506,121.6407,FAR SOL
 Lupon Hub,MIN,I-419-LUO-,LM Node,MIN,"Purok Pag-asa, Bagumbayan, Lupon, Davao Oriental",3331,3331,,6.910487,126.011855,MIN
@@ -1077,7 +1077,7 @@ MLQ Hub,NCR,AC-664-MLQ-,LM Node,GMA,"Botong Francisco Road, Feliciano Compound, 
 Mabalacat Hub,NOL,B-136-MAB-,LM Node,LUZ,"Warehouse 1, H Square Clark Compound, Mabalacat - Magalang Road, Magalang, Pampanga",1151,1151,,15.241528,120.629795,NEAR NOL
 Mabalacat-Santa Maria Hub,NOL,B-702-MSM-,LM Node,LUZ,"11-D Santa Maria Libutad Mabalacat City, Pampanga",6014,6014,,15.21574,120.59498,NEAR NOL
 Mabitac Laguna Hub,SOL,AD-331-MBL-,LM Node,GMA,"Brgy. Nanguma, Mabitac, Laguna",2725,2725,,14.44125,121.423242,GMA SOL
-Macalelon Hub,SOL,C-789-MCL-,LM Node,LUZ,"Olongtao Ibaba, Macalelon, Quezon",6829,6829,,13.733152,122.179326,
+Macalelon Hub,SOL,C-789-MCL-,LM Node,LUZ,"Olongtao Ibaba, Macalelon, Quezon",6829,6829,,13.733152,122.179326,FAR SOL
 Mactan Hub,VIS,F-087-MTN-,LM Node,VIS,Firecrash Airport Rd Bankal Lapu-Lapu City,599,599,,10.310183,123.987386,VIS
 Maddela Hub,NOL,P-222-MAD-,LM Node,LUZ,"Purok 5, Villa Hermosa Norte, Maddela, Quirino",1801,1801,,16.366292,121.675165,Intra NOL RC
 Magalang Hub,NOL,B-311-MAG-,LM Node,LUZ,"BlueshipResort San Pedro 2, Magalang, Pampanga, 2011",2644,2644,,15.216456,120.651747,NEAR NOL

@@ -7008,18 +7008,18 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Santa Rosa HubFTI Hub,Santa Rosa Hub,FTI Hub,MM,NCR,MM,,41,5,5,6,10,21,7,,41,,,,,,,,5,5,6,10,21,7
 1,MFM PulilanSan Roque-Tarlac Hub,MFM Pulilan,San Roque-Tarlac Hub,LUZ,NOL,FAR NOL,,91,11,11,13,23,46,17,,91,,,,,,,,11,11,13,23,46,17
 1,Upper GMA HubSOC 8 Parking,Upper GMA Hub,SOC 8 Parking,GMA,SOL,GMA SOL,,20,3,3,3,5,10,4,,20,2,2,2,2,3,2,,5,5,5,7,13,6
-1,Pasay HubCabuyao Hub,Pasay Hub,Cabuyao Hub,GMA,SOL,GMA SOL,,42,5,5,6,11,21,8,,42,,,,,,,,5,5,6,11,21,8
+1,Pasay HubCabuyao Hub,Pasay Hub,Cabuyao Hub,GMA,SOL,GMA SOL,,44,6,6,6,11,22,8,,44,,,,,,,,6,6,6,11,22,8
 1,Bayan-San Pedro HubSan Pedro Hub,Bayan-San Pedro Hub,San Pedro Hub,GMA,SOL,GMA SOL,,5,1,1,1,1,3,1,,5,,,,,,,,1,1,1,1,3,1
 1,IM-WarehouseBatangas-San Juan Hub,IM-Warehouse,Batangas-San Juan Hub,LUZ,SOL,FAR SOL,,70,9,9,10,18,35,13,,70,,,,,,,,9,9,10,18,35,13
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,IM-WarehouseEast QC Hub,IM-Warehouse,East QC Hub,MM,NCR,MM,,69,9,9,10,17,35,13,,69,,,,,,,,9,9,10,17,35,13
+1,SOC 6Lubao-Santa Monica Hub,SOC 6,Lubao-Santa Monica Hub,LUZ,NOL,FAR NOL,,66,8,8,9,17,33,12,,66,2,2,2,2,3,2,,10,10,11,19,36,14
+1,Lubao-Santa Monica HubSOC 6 Parking,Lubao-Santa Monica Hub,SOC 6 Parking,GMA,NOL,GMA NOL,,65,8,8,9,16,33,12,,65,2,2,2,2,3,2,,10,10,11,18,36,14
+1,SOC 8 ParkingMFM Valenzuela,SOC 8 Parking,MFM Valenzuela,MM,NCR,MM,,62,8,8,9,16,31,11,,62,2,2,2,2,3,2,,10,10,11,18,34,13
+1,MFM CabuyaoMFM Tunasan,MFM Cabuyao,MFM Tunasan,MM,NCR,MM,,21,3,3,3,5,11,4,,21,,,,,,,,3,3,3,5,11,4
+1,MFM TunasanSOC 9,MFM Tunasan,SOC 9,GMA,NOL,GMA NOL,,74,9,9,11,19,37,13,,74,2,2,2,2,3,2,,11,11,13,21,40,15
+1,SOC 9Binmaley Hub,SOC 9,Binmaley Hub,LUZ,NOL,FAR NOL,,197,25,25,28,49,99,36,,197,2,2,2,2,3,2,,27,27,30,51,102,38
+1,Cabuyao HubPasay Hub,Cabuyao Hub,Pasay Hub,MM,NCR,MM,,44,6,6,6,11,22,8,,44,,,,,,,,6,6,6,11,22,8
+1,San Fabian HubDagupan-Pantal Hub,San Fabian Hub,Dagupan-Pantal Hub,LUZ,NOL,FAR NOL,,15,2,2,2,4,8,3,,15,,,,,,,,2,2,2,4,8,3
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
@@ -7194,7 +7194,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 11OP Norzagaray Bulacan Hub,SOC 11,OP Norzagaray Bulacan Hub,GMA,NOL,GMA NOL,,,0,0,0,0,0,0,,,2,2,2,2,3,2,,2,2,2,2,3,2
 1,SOC 11San Matias Hub,SOC 11,San Matias Hub,LUZ,NOL,FAR NOL,,,0,0,0,0,0,0,,,2,2,2,2,3,2,,2,2,2,2,3,2
 1,SOC 5Balubad Hub,SOC 5,Balubad Hub,LUZ,SOL,FAR SOL,,126,16,16,18,32,63,23,,126,2,2,2,2,3,2,,18,18,20,34,66,25
-1,Bansud HubBongabon Hub,Bansud Hub,Bongabon Hub,LUZ,NOL,FAR NOL,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-1,Bongabon HubOriental Mindoro-Roxas Hub,Bongabon Hub,Oriental Mindoro-Roxas Hub,LUZ,SOL,FAR SOL,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-1,SOC 5Bongabong Hub,SOC 5,Bongabong Hub,LUZ,SOL,FAR SOL,,,0,0,0,0,0,0,,,2,2,2,2,3,2,,2,2,2,2,3,2
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Bansud HubBongabon Hub,Bansud Hub,Bongabon Hub,LUZ,NOL,FAR NOL,,378,47,47,54,95,189,69,,378,,,,,,,,47,47,54,95,189,69
+1,Bongabon HubOriental Mindoro-Roxas Hub,Bongabon Hub,Oriental Mindoro-Roxas Hub,LUZ,SOL,FAR SOL,,417,52,52,60,104,209,76,,417,,,,,,,,52,52,60,104,209,76
+1,SOC 5Bongabong Hub,SOC 5,Bongabong Hub,LUZ,SOL,FAR SOL,,207,26,26,30,52,104,38,,207,2,2,2,2,3,2,,28,28,32,54,107,40
+1,Bulalacao HubBongabong Hub,Bulalacao Hub,Bongabong Hub,LUZ,SOL,FAR SOL,,65,8,8,9,16,33,12,,65,,,,,,,,8,8,9,16,33,12
