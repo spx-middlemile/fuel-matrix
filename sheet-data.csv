@@ -7030,7 +7030,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Gumaca HubCatanauan Hub,Gumaca Hub,Catanauan Hub,LUZ,SOL,FAR SOL,,63,8,8,9,16,32,11,,63,,,,,,,,8,8,9,16,32,11
 1,Agdangan HubMacalelon Hub,Agdangan Hub,Macalelon Hub,LUZ,SOL,FAR SOL,,41,5,5,6,10,21,7,,41,,,,,,,,5,5,6,10,21,7
 1,Macalelon HubCatanauan Hub,Macalelon Hub,Catanauan Hub,LUZ,SOL,FAR SOL,,28,4,4,4,7,14,5,,28,,,,,,,,4,4,4,7,14,5
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,San Dionisio HubSOC 11,San Dionisio Hub,SOC 11,GMA,SOL,GMA SOL,,38,5,5,5,10,19,7,,38,2,2,2,2,3,2,,7,7,7,12,22,9
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
@@ -7234,8 +7234,10 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 11OP Tala Caloocan Hub,SOC 11,OP Tala Caloocan Hub,MM,NCR,MM,,,0,0,0,0,0,0,,,2,2,2,2,3,2,,2,2,2,2,3,2
 1,SOC 11OP Norzagaray Bulacan Hub,SOC 11,OP Norzagaray Bulacan Hub,GMA,NOL,GMA NOL,,,0,0,0,0,0,0,,,2,2,2,2,3,2,,2,2,2,2,3,2
 1,SOC 11San Matias Hub,SOC 11,San Matias Hub,LUZ,NOL,FAR NOL,,,0,0,0,0,0,0,,,2,2,2,2,3,2,,2,2,2,2,3,2
-1,SOC 5Balubad Hub,SOC 5,Balubad Hub,LUZ,SOL,FAR SOL,,126,16,16,18,32,63,23,,126,2,2,2,2,3,2,,18,18,20,34,66,25
-1,Bansud HubBongabon Hub,Bansud Hub,Bongabon Hub,LUZ,NOL,FAR NOL,,378,47,47,54,95,189,69,,378,,,,,,,,47,47,54,95,189,69
-1,Bongabon HubOriental Mindoro-Roxas Hub,Bongabon Hub,Oriental Mindoro-Roxas Hub,LUZ,SOL,FAR SOL,,417,52,52,60,104,209,76,,417,,,,,,,,52,52,60,104,209,76
-1,SOC 5Bongabong Hub,SOC 5,Bongabong Hub,LUZ,SOL,FAR SOL,,207,26,26,30,52,104,38,,207,2,2,2,2,3,2,,28,28,32,54,107,40
-1,Bulalacao HubBongabong Hub,Bulalacao Hub,Bongabong Hub,LUZ,SOL,FAR SOL,,65,8,8,9,16,33,12,,65,,,,,,,,8,8,9,16,33,12
+1,SOC 5Balubad Hub,SOC 5,Balubad Hub,LUZ,SOL,FAR SOL,,,0,0,0,0,0,0,,,2,2,2,2,3,2,,2,2,2,2,3,2
+1,Bansud HubBongabon Hub,Bansud Hub,Bongabon Hub,LUZ,NOL,FAR NOL,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Bongabon HubOriental Mindoro-Roxas Hub,Bongabon Hub,Oriental Mindoro-Roxas Hub,LUZ,SOL,FAR SOL,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,SOC 5Bongabong Hub,SOC 5,Bongabong Hub,LUZ,SOL,FAR SOL,,,0,0,0,0,0,0,,,2,2,2,2,3,2,,2,2,2,2,3,2
+1,Bulalacao HubBongabong Hub,Bulalacao Hub,Bongabong Hub,LUZ,SOL,FAR SOL,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,SOC 8Aklan DC,SOC 8,Aklan DC,VIS,VIS,VIS,,366,46,46,52,92,183,67,,366,2,2,2,2,3,2,,48,48,54,94,186,69
+1,Aklan DCSOC 5 Parking,Aklan DC,SOC 5 Parking,GMA,SOL,GMA SOL,,364,46,46,52,91,182,66,,364,2,2,2,2,3,2,,48,48,54,93,185,68
