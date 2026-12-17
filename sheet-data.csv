@@ -7036,7 +7036,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,MFM GuiguintoMFM Plaridel,MFM Guiguinto,MFM Plaridel,GMA,NOL,GMA NOL,,10,1,1,1,3,5,2,,10,,,,,,,,1,1,1,3,5,2
 1,Binangonan HubDarangan Hub,Binangonan Hub,Darangan Hub,GMA,SOL,GMA SOL,,3,0,0,0,1,2,1,,3,,,,,,,,0,0,0,1,2,1
 1,IM-WarehouseBayan-San Pedro Hub,IM-Warehouse,Bayan-San Pedro Hub,GMA,SOL,GMA SOL,,24,3,3,3,6,12,4,,24,,,,,,,,3,3,3,6,12,4
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Tayabas HubPagbilao Hub,Tayabas Hub,Pagbilao Hub,LUZ,SOL,FAR SOL,,18,2,2,3,5,9,3,,18,,,,,,,,2,2,3,5,9,3
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
@@ -7237,7 +7237,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 5Balubad Hub,SOC 5,Balubad Hub,LUZ,SOL,FAR SOL,,126,16,16,18,32,63,23,,126,2,2,2,2,3,2,,18,18,20,34,66,25
 1,Bansud HubBongabon Hub,Bansud Hub,Bongabon Hub,LUZ,NOL,FAR NOL,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 1,Bongabon HubOriental Mindoro-Roxas Hub,Bongabon Hub,Oriental Mindoro-Roxas Hub,LUZ,SOL,FAR SOL,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-1,SOC 5Bongabong Hub,SOC 5,Bongabong Hub,LUZ,SOL,FAR SOL,,,0,0,0,0,0,0,,,2,2,2,2,3,2,,2,2,2,2,3,2
-1,Bulalacao HubBongabong Hub,Bulalacao Hub,Bongabong Hub,LUZ,SOL,FAR SOL,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,SOC 5Bongabong Hub,SOC 5,Bongabong Hub,LUZ,SOL,FAR SOL,,207,26,26,30,52,104,38,,207,2,2,2,2,3,2,,28,28,32,54,107,40
+1,Bulalacao HubBongabong Hub,Bulalacao Hub,Bongabong Hub,LUZ,SOL,FAR SOL,,65,8,8,9,16,33,12,,65,,,,,,,,8,8,9,16,33,12
 1,SOC 8Aklan DC,SOC 8,Aklan DC,VIS,VIS,VIS,,366,46,46,52,92,183,67,,366,2,2,2,2,3,2,,48,48,54,94,186,69
 1,Aklan DCSOC 5 Parking,Aklan DC,SOC 5 Parking,GMA,SOL,GMA SOL,,364,46,46,52,91,182,66,,364,2,2,2,2,3,2,,48,48,54,93,185,68
