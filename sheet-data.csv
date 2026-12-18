@@ -7051,7 +7051,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Concepcion HubSOC 9 Parking,Concepcion Hub,SOC 9 Parking,GMA,NOL,GMA NOL,,82,10,10,12,21,41,15,,82,2,2,2,2,3,2,,12,12,14,23,44,17
 1,SOC 9 ParkingArayat Hub,SOC 9 Parking,Arayat Hub,LUZ,NOL,FAR NOL,,44,6,6,6,11,22,8,,44,2,2,2,2,3,2,,8,8,8,13,25,10
 1,Arayat HubConcepcion Hub,Arayat Hub,Concepcion Hub,LUZ,NOL,FAR NOL,,33,4,4,5,8,17,6,,33,,,,,,,,4,4,5,8,17,6
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Binan HubBayan-San Pedro Hub,Binan Hub,Bayan-San Pedro Hub,GMA,SOL,GMA SOL,,5,1,1,1,1,3,1,,5,,,,,,,,1,1,1,1,3,1
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
