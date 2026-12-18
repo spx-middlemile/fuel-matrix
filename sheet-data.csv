@@ -7041,11 +7041,11 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Mamatid-Cabuyao HubSOC 8 Parking,Mamatid-Cabuyao Hub,SOC 8 Parking,GMA,SOL,GMA SOL,,4,1,1,1,1,2,1,,4,2,2,2,2,3,2,,3,3,3,3,5,3
 1,Ruhale HubOP Pinagsama Taguig Hub,Ruhale Hub,OP Pinagsama Taguig Hub,MM,NCR,MM,,12,2,2,2,3,6,2,,12,,,,,,,,2,2,2,3,6,2
 1,OP Pinagsama Taguig HubOP Calzada Taguig Hub,OP Pinagsama Taguig Hub,OP Calzada Taguig Hub,MM,NCR,MM,,7,1,1,1,2,4,1,,7,,,,,,,,1,1,1,2,4,1
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Samal HubLimay Hub,Samal Hub,Limay Hub,LUZ,NOL,FAR NOL,,30,4,4,4,8,15,5,,30,,,,,,,,4,4,4,8,15,5
+1,Pulilan HubArayat Hub,Pulilan Hub,Arayat Hub,LUZ,NOL,FAR NOL,,46,6,6,7,12,23,8,,46,,,,,,,,6,6,7,12,23,8
+1,Arayat HubSOC 9 Parking,Arayat Hub,SOC 9 Parking,GMA,NOL,GMA NOL,,44,6,6,6,11,22,8,,44,2,2,2,2,3,2,,8,8,8,13,25,10
+1,Angeles-Santo Rosario HubDau Hub,Angeles-Santo Rosario Hub,Dau Hub,LUZ,NOL,FAR NOL,,6,1,1,1,2,3,1,,6,,,,,,,,1,1,1,2,3,1
+1,Dau HubMagalang Hub,Dau Hub,Magalang Hub,LUZ,NOL,FAR NOL,,9,1,1,1,2,5,2,,9,,,,,,,,1,1,1,2,5,2
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
