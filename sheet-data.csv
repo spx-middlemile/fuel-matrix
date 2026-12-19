@@ -2316,9 +2316,9 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 6Rosario Hub,SOC 6,Rosario Hub,LUZ,NOL,FAR NOL,,190,24,24,27,48,95,35,,190,2,2,2,2,3,2,,26,26,29,50,98,37
 1,Rosario HubTubao Hub,Rosario Hub,Tubao Hub,LUZ,NOL,FAR NOL,,29,4,4,4,7,15,5,,29,,,,,,,,4,4,4,7,15,5
 1,Tubao HubMFM Guiguinto,Tubao Hub,MFM Guiguinto,GMA,NOL,GMA NOL,,198,25,25,28,50,99,36,,198,,,,,,,,25,25,28,50,99,36
-1,SOC 6Mangatarem Hub,SOC 6,Mangatarem Hub,LUZ,NOL,FAR NOL,,157,20,20,22,39,79,29,,157,2,2,2,2,3,2,,22,22,24,41,82,31
+1,SOC 6Mangatarem Hub,SOC 6,Mangatarem Hub,LUZ,NOL,FAR NOL,,173,22,22,25,43,87,31,,173,2,2,2,2,3,2,,24,24,27,45,90,33
 1,Mangatarem HubAguilar Hub,Mangatarem Hub,Aguilar Hub,LUZ,NOL,FAR NOL,,14,2,2,2,4,7,3,,14,,,,,,,,2,2,2,4,7,3
-1,Aguilar HubSOC 6,Aguilar Hub,SOC 6,GMA,NOL,GMA NOL,,171,21,21,24,43,86,31,,171,2,2,2,2,3,2,,23,23,26,45,89,33
+1,Aguilar HubSOC 6,Aguilar Hub,SOC 6,GMA,NOL,GMA NOL,,187,23,23,27,47,94,34,,187,2,2,2,2,3,2,,25,25,29,49,97,36
 1,Tala HubOP Tala Caloocan Hub,Tala Hub,OP Tala Caloocan Hub,MM,NCR,MM,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
 1,SOC 6Santa Barbara Hub,SOC 6,Santa Barbara Hub,LUZ,NOL,FAR NOL,,190,24,24,27,48,95,35,,190,2,2,2,2,3,2,,26,26,29,50,98,37
 1,Santa Barbara HubSOC 6,Santa Barbara Hub,SOC 6,GMA,NOL,GMA NOL,,190,24,24,27,48,95,35,,190,2,2,2,2,3,2,,26,26,29,50,98,37
@@ -2359,11 +2359,11 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Santa Rita HubBacolor Hub,Santa Rita Hub,Bacolor Hub,LUZ,NOL,FAR NOL,,7,1,1,1,2,4,1,,7,,,,,,,,1,1,1,2,4,1
 1,SPX Batino WarehouseSOC 6,SPX Batino Warehouse,SOC 6,GMA,NOL,GMA NOL,,76,10,10,11,19,38,14,,76,2,2,2,2,3,2,,12,12,13,21,41,16
 1,Lower QC HubCubao Hub,Lower QC Hub,Cubao Hub,MM,NCR,MM,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
-1,SOC 6Aguilar Hub,SOC 6,Aguilar Hub,LUZ,NOL,FAR NOL,,171,21,21,24,43,86,31,,171,2,2,2,2,3,2,,23,23,26,45,89,33
+1,SOC 6Aguilar Hub,SOC 6,Aguilar Hub,LUZ,NOL,FAR NOL,,187,23,23,27,47,94,34,,187,2,2,2,2,3,2,,25,25,29,49,97,36
 1,Alaminos HubSual Hub,Alaminos Hub,Sual Hub,LUZ,NOL,FAR NOL,,20,3,3,3,5,10,4,,20,,,,,,,,3,3,3,5,10,4
 1,SOC 6MFM Marikina,SOC 6,MFM Marikina,MM,NCR,MM,,28,4,4,4,7,14,5,,28,2,2,2,2,3,2,,6,6,6,9,17,7
 1,MFM MarikinaSOC 6,MFM Marikina,SOC 6,GMA,NOL,GMA NOL,,28,4,4,4,7,14,5,,28,2,2,2,2,3,2,,6,6,6,9,17,7
-1,Mangatarem HubSOC 6,Mangatarem Hub,SOC 6,GMA,NOL,GMA NOL,,157,20,20,22,39,79,29,,157,2,2,2,2,3,2,,22,22,24,41,82,31
+1,Mangatarem HubSOC 6,Mangatarem Hub,SOC 6,GMA,NOL,GMA NOL,,173,22,22,25,43,87,31,,173,2,2,2,2,3,2,,24,24,27,45,90,33
 1,Alcala HubSOC 6,Alcala Hub,SOC 6,GMA,NOL,GMA NOL,,165,21,21,24,41,83,30,,165,2,2,2,2,3,2,,23,23,26,43,86,32
 1,Agoo HubSOC 6,Agoo Hub,SOC 6,GMA,NOL,GMA NOL,,219,27,27,31,55,110,40,,219,2,2,2,2,3,2,,29,29,33,57,113,42
 1,Angat HubBustos Hub,Angat Hub,Bustos Hub,GMA,NOL,GMA NOL,,15,2,2,2,4,8,3,,15,,,,,,,,2,2,2,4,8,3
