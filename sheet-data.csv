@@ -7061,8 +7061,8 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,IM-WarehouseGumaca Hub,IM-Warehouse,Gumaca Hub,LUZ,SOL,FAR SOL,,146,18,18,21,37,73,27,,146,,,,,,,,18,18,21,37,73,27
 1,IM-WarehouseMacalelon Hub,IM-Warehouse,Macalelon Hub,LUZ,SOL,FAR SOL,,203,25,25,29,51,102,37,,203,,,,,,,,25,25,29,51,102,37
 1,Macalelon HubSOC 5 Parking,Macalelon Hub,SOC 5 Parking,GMA,SOL,GMA SOL,,193,24,24,28,48,97,35,,193,2,2,2,2,3,2,,26,26,30,50,100,37
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Lubao HubLubao-Santa Monica Hub,Lubao Hub,Lubao-Santa Monica Hub,LUZ,NOL,FAR NOL,,11,1,1,2,3,6,2,,11,,,,,,,,1,1,2,3,6,2
+1,Darangan HubIM-Warehouse,Darangan Hub,IM-Warehouse,GMA,SOL,GMA SOL,,58,7,7,8,15,29,11,,58,,,,,,,,7,7,8,15,29,11
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
