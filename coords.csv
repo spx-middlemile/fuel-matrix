@@ -82,7 +82,7 @@ Balibago Dark Store,SOL,Balibago Dark Store,SC Node,GMA,"Lot 15 Meridian Industr
 Balibago Hub,SOL,AD-448-BBG-,LM Node,GMA,"Lot 15 Meridian Industrial Complex, Brgy. Macabling, Santo Rosa, Laguna",3508,3508,,14.295854,121.095018,GMA SOL
 Balingasa Hub,NCR,U-466-BAS-,LM Node,MM,78 Balingasa Road Quezon City,3619,3619,,14.651727,121.001089,MM
 Baliuag Hub,NOL,B-392-BLG-,LM Node,GMA,"6D Polaris Industrial Estate - DRT Hi Way, Baliwag, 3006 Bulacan",3142,3142,,14.939053,120.88579,GMA NOL
-Baliwag-San Roque Hub,NOL,B-745-BSR-,LM Node,GMA,"San Roque, Baliwag, Bulacan",6644,6644,,14.993239,120.942992,GMA NOL
+Baliwag-San Roque Hub,NOL,B-745-BSR-,LM Node,GMA,"San Roque, Baliwag, Bulacan",6644,6644,,14.993239,120.8921,GMA NOL
 Baltao Hub,NCR,AC-443-BTO-,LM Node,GMA,"WH 5C, Baltao Compound, Ortigas Ave Ext, Barangay San Isidro, Taytay Rizal",3425,3425,,14.581535,121.138752,MM/GMA
 Balubad Hub,SOL,C-716-BAD-,LM Node,LUZ,"    Purok Tayuman 1, Barangay Balubad Atimonan, Quezon",6197,6197,,13.986496,121.949051,FAR SOL
 Bamban Hub,NOL,B-597-BMN-,LM Node,LUZ,"KM 101 Mc Arthur Highway Bgry, Anupul Bamban Tarlac",4861,4861,,15.284383,120.568474,NEAR NOL
@@ -1107,7 +1107,7 @@ Mandaragat Hub,SOL,R-411-MDT-,LM Node,LUZ,"Lapu-Lapu St. New Buncag, Brgy. Manda
 Mandaue DC,VIS,MDE DC-08,RC Node,VIS,"Marciano Quizon St. Corner R. Colina St., Brgy Alang-Alang, Mandaue City",54,54,,10.338865,123.948356,VIS
 Mandaue Hub,VIS,F-088-MDE-,LM Node,VIS,"B. Suico Street, Tingub Mandaue City, Cebu",55,55,,10.36017,123.936404,VIS
 Mandurriao Hub,VIS,E-394-MRR-,LM Node,VIS,"Guzman St San Miguel, National Road, Mandurriao, Iloilo City, 5000 Iloilo",3144,3144,,10.721688,122.533155,VIS
-Mangaldan Hub,NOL,AE-226-MLD-,LM Node,LUZ,"National Highway, Malabago, Mangaldan Pangasinan",1848,1848,,16.056476,120.391358,FAR NOL
+Mangaldan Hub,NOL,AE-226-MLD-,LM Node,LUZ,Banaoang Mangaldan Pangasinan,1848,1848,,16.052299,120.40241,FAR NOL
 Mangatarem Hub,NOL,B-353-MTM-,LM Node,LUZ,"Barangay Arellano, Poblacion, Mangatarem, Pangasinan",2825,2825,,15.788498,120.29102,FAR NOL
 Manila LM Hub,NCR,MNL HUB,LM Node,MM,"1460 Laborest Ext., Brgy 957, Zone 93, Pandacan, Manila",15,15,,14.58631,121.003487,
 Mankayan Hub,NOL,B-778-MKY-,LM Node,LUZ,"Aurora Street, Poblacion, Mankayan, Benguet",6811,6811,,16.858726,120.792044,
@@ -1990,7 +1990,7 @@ Tacloban Downtown Hub,VIS,K-399-TCD-,LM Node,VIS,"Sagkahan, Brgy. 56-A, Tacloban
 Tacloban Hub,VIS,G-096-TAC-,LM Node,VIS,"Zone 4 Brgy.110 Utap Tacloban City
 ",220,220,,11.220775,124.987704,VIS
 Tacloban Marasbaras Hub,VIS,G-563-TMS-,LM Node,VIS,"Brgy. 79 Marasbaras, Tacloban City, Leyte",4690,4690,,11.205187,125.009786,VIS
-Taclobo-DGT Hub,VIS,D-608-TCL-,LM Node,VIS,"189 San Jose Ext, Dumaguete City, 6200 Negros Oriental",4906,4906,,9.312005,123.298934,VIS
+Taclobo-DGT Hub,VIS,D-608-TCL-,LM Node,VIS,"Jose Romero Road, Dumaguete-Valencia Road, Barangay Junob, Dumaguete City, Negros Oriental, Philippines",4906,4906,,9.297203,123.283339,VIS
 Tacurong Hub,MIN,X-111-TCR-,LM Node,MIN,"National Highway, Brgy. San Emmanuel, Tacurong City",443,443,,6.695518,124.702665,MIN
 Taft-Daet Hub,SOL,Q-707-TDH-,LM Node,LUZ,"Dulong Bayan cor Taft Ilaod St Barangay 1 Daet, Camarines Norte",6032,6032,,14.110949,122.95838,FAR SOL
 Tagaytay Hub,SOL,C-378-TGY-,LM Node,GMA,"Tagaytay Masonic Lodge, Aguinaldo Hiway corner Golden Rd. Maitim 2nd East, Tagaytay City Cavite",3075,3075,,14.126727,120.95873,GMA SOL
