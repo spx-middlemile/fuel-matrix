@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Fuel Matrix - Admin overview</title>
+<style>
+:root{--bg:#f4f1ee;--card:#fff;--ink:#1d1a18;--muted:#6b625c;--line:#e3dcd6;--accent:#e8402a;--ok-bg:#e3f4ea;--ok:#17633a;--bad-bg:#fde4e0;--bad:#a3261a;--wait-bg:#fff1d6;--wait:#8a5a00;--info-bg:#e8eefc;--info:#27428f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:24px 16px 48px}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;justify-content:space-between;margin-bottom:20px}
+h1{margin:0;font-size:1.6rem;color:var(--accent)}
+.sub{margin:4px 0 0;color:var(--muted);font-size:.9rem}
+button{font:inherit;font-weight:600;background:var(--accent);color:#fff;border:0;border-radius:8px;padding:10px 18px;min-height:44px;cursor:pointer}
+button:disabled{opacity:.6;cursor:default}
+button:focus-visible{outline:3px solid #1f6fb8;outline-offset:2px}
+section{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:12px;padding:18px;margin-bottom:20px}
+h2{margin:0 0 10px;font-size:1.2rem}
+h3{margin:18px 0 6px;font-size:1rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px}
+.chip{border-radius:999px;padding:4px 12px;font-size:.85rem;font-weight:600;background:var(--info-bg);color:var(--info)}
+.chip.wait,.st.wait{background:var(--wait-bg);color:var(--wait)}
+.chip.ok,.st.ok{background:var(--ok-bg);color:var(--ok)}
+.chip.bad,.st.bad{background:var(--bad-bg);color:var(--bad)}
+.st{display:inline-block;border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;background:var(--info-bg);color:var(--info);white-space:nowrap}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.92rem;min-width:520px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.8rem;color:var(--muted);font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.empty,.note{color:var(--muted);font-size:.92rem;margin:6px 0}
+.err{color:var(--bad);font-weight:600}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <h1>Fuel Matrix - Admin overview</h1>
+      <p class="sub" id="meta">Loading...</p>
+    </div>
+    <button type="button" id="refresh">Refresh</button>
+  </header>
+  <div id="out" aria-live="polite"></div>
+  <p class="note">This page only shows routes, dates and statuses from the Status feed tabs. It does not show who submitted a request.</p>
+</main>
+<script>
+/* Paste the published CSV link of each "Status feed" tab here (the same links as in index.html, drylease.html and wetlease.html). */
+var FEEDS={correction:"https://docs.google.com/spreadsheets/d/e/2PACX-1vTF8Q5RgHkIIESUZbgRw0csUeyEEmcAqiNaevXKsamPSZn9_JlWdsp9laVt85vlT1nvhEl7IYQJaHDx/pub?gid=765262334&single=true&output=csv",newroute:"https://docs.google.com/spreadsheets/d/e/2PACX-1vTF8Q5RgHkIIESUZbgRw0csUeyEEmcAqiNaevXKsamPSZn9_JlWdsp9laVt85vlT1nvhEl7IYQJaHDx/pub?gid=1170468506&single=true&output=csv",notransit:"https://docs.google.com/spreadsheets/d/e/2PACX-1vTF8Q5RgHkIIESUZbgRw0csUeyEEmcAqiNaevXKsamPSZn9_JlWdsp9laVt85vlT1nvhEl7IYQJaHDx/pub?gid=712226348&single=true&output=csv"};
+var TITLES={correction:"Distance corrections",newroute:"New route requests",notransit:"No transit time"};
+var TOP_N=15, PENDING_N=10;
+
+function parseCSV(text){
+  var rows=[],row=[],cur="",q=false,i,c;
+  for(i=0;i<text.length;i++){
+    c=text[i];
+    if(q){ if(c==='"'){ if(text[i+1]==='"'){cur+='"';i++;} else q=false; } else cur+=c; }
+    else if(c==='"') q=true;
+    else if(c===","){ row.push(cur); cur=""; }
+    else if(c==="\n"){ row.push(cur); rows.push(row); row=[]; cur=""; }
+    else if(c==="\r"){}
+    else cur+=c;
+  }
+  if(cur!==""||row.length){ row.push(cur); rows.push(row); }
+  return rows;
+}
+function tsOf(t){
+  var m=String(t||"").match(/(\d{1,2})\/(\d{1,2})\/(\d{4})(?:\s+(\d{1,2}):(\d{2})(?::(\d{2}))?)?/);
+  return m?new Date(+m[3],+m[1]-1,+m[2],+(m[4]||0),+(m[5]||0),+(m[6]||0)).getTime():0;
+}
+function stNorm(s){
+  s=String(s||"").trim();
+  if(!s) return {t:"Pending",c:"wait"};
+  if(/^(done|approved|accepted|complete|completed|resolved|ok)\b/i.test(s)) return {t:"Done",c:"ok"};
+  if(/reject|declin|denied|invalid/i.test(s)) return {t:"Rejected",c:"bad"};
+  return {t:s,c:"info"};
+}
+function keyOf(o,d){ return (o+"|"+d).toLowerCase().replace(/[^a-z0-9|]/g,""); }
+function el(tag,cls,text){ var e=document.createElement(tag); if(cls) e.className=cls; if(text!=null) e.textContent=text; return e; }
+function dayOf(t){ return String(t||"").split(" ")[0]; }
+
+function load(kind){
+  var u=FEEDS[kind];
+  if(!u) return Promise.resolve({off:true});
+  return fetch(u,{cache:"no-store"}).then(function(res){
+    if(!res.ok) throw new Error("HTTP "+res.status);
+    return res.text();
+  }).then(function(txt){
+    var rows=[];
+    parseCSV(txt).forEach(function(r,i){
+      var o=(r[1]||"").trim(), d=(r[2]||"").trim();
+      if(r.length<3||!o||!d||/^origin$/i.test(o)) return;
+      rows.push({ts:(r[0]||"").trim(),t:tsOf(r[0]),i:i,origin:o,dest:d,status:(r[3]||"").trim(),remarks:(r[4]||"").trim()});
+    });
+    return {rows:rows};
+  });
+}
+function groups(rows){
+  var map={};
+  rows.forEach(function(r){
+    var k=keyOf(r.origin,r.dest), g=map[k];
+    if(!g) g=map[k]={origin:r.origin,dest:r.dest,count:0,last:r,pendingSince:0};
+    g.count++;
+    if(r.t>g.last.t||(r.t===g.last.t&&r.i>g.last.i)){ g.last=r; g.origin=r.origin; g.dest=r.dest; }
+    if(stNorm(r.status).c==="wait" && (!g.pendingSince||(r.t&&r.t<g.pendingSince))) g.pendingSince=r.t||g.pendingSince||1;
+  });
+  return Object.keys(map).map(function(k){ return map[k]; });
+}
+function table(head,numCols,rows){
+  var wrap=el("div","scroll"), t=el("table"), th=el("thead"), hr=el("tr"), tb=el("tbody");
+  head.forEach(function(h,i){ hr.appendChild(el("th",numCols.indexOf(i)>=0?"n":"",h)); });
+  th.appendChild(hr); t.appendChild(th);
+  rows.forEach(function(cells){
+    var tr=el("tr");
+    cells.forEach(function(c,i){
+      var td=el("td",numCols.indexOf(i)>=0?"n":"");
+      if(c&&c.badge){ td.appendChild(el("span","st "+c.cls,c.text)); if(c.remarks) td.appendChild(el("div","note",c.remarks)); }
+      else td.textContent=c;
+      tr.appendChild(td);
+    });
+    tb.appendChild(tr);
+  });
+  t.appendChild(tb); wrap.appendChild(t); return wrap;
+}
+function badge(r){ var s=stNorm(r.status); return {badge:1,cls:s.c,text:s.t,remarks:r.remarks}; }
+function section(kind,res){
+  var sec=el("section"); sec.appendChild(el("h2","",TITLES[kind]));
+  if(res.off){ sec.appendChild(el("p","empty","Not connected yet. Paste the Status feed link for this tab near the top of this file (FEEDS).")); return sec; }
+  if(res.error){ sec.appendChild(el("p","err","Could not load this feed ("+res.error+"). Check that the link is published as CSV.")); return sec; }
+  var rows=res.rows;
+  if(!rows.length){ sec.appendChild(el("p","empty","No requests yet.")); return sec; }
+  var c={wait:0,ok:0,bad:0,info:0};
+  rows.forEach(function(r){ c[stNorm(r.status).c]++; });
+  var chips=el("div","chips");
+  chips.appendChild(el("span","chip",rows.length+" total"));
+  chips.appendChild(el("span","chip wait",c.wait+" pending"));
+  chips.appendChild(el("span","chip ok",c.ok+" done"));
+  chips.appendChild(el("span","chip bad",c.bad+" rejected"));
+  if(c.info) chips.appendChild(el("span","chip",c.info+" other"));
+  sec.appendChild(chips);
+  var gs=groups(rows);
+  sec.appendChild(el("h3","","Most reported routes"));
+  var top=gs.slice().sort(function(a,b){ return b.count-a.count||b.last.t-a.last.t; }).slice(0,TOP_N);
+  sec.appendChild(table(["Route","Times reported","Last reported","Latest status"],[1],top.map(function(g){
+    return [g.origin+" \u2192 "+g.dest,g.count,dayOf(g.last.ts),badge(g.last)];
+  })));
+  var pend=gs.filter(function(g){ return stNorm(g.last.status).c==="wait"; }).sort(function(a,b){ return (a.pendingSince||1e15)-(b.pendingSince||1e15); }).slice(0,PENDING_N);
+  sec.appendChild(el("h3","","Oldest pending"));
+  if(!pend.length) sec.appendChild(el("p","empty","Nothing is waiting. Well done!"));
+  else sec.appendChild(table(["Route","Waiting since","Days waiting"],[2],pend.map(function(g){
+    var days=g.pendingSince>1?Math.floor((Date.now()-g.pendingSince)/86400000):"";
+    return [g.origin+" \u2192 "+g.dest,g.pendingSince>1?new Date(g.pendingSince).toLocaleDateString("en-US"):"-",days];
+  })));
+  return sec;
+}
+function run(){
+  var btn=document.getElementById("refresh"), out=document.getElementById("out"), meta=document.getElementById("meta");
+  btn.disabled=true; meta.textContent="Loading...";
+  var kinds=["correction","newroute","notransit"];
+  Promise.all(kinds.map(function(k){
+    return load(k).catch(function(e){ return {error:String(e.message||e)}; });
+  })).then(function(results){
+    out.textContent="";
+    kinds.forEach(function(k,i){ out.appendChild(section(k,results[i])); });
+    meta.textContent="Updated "+new Date().toLocaleString("en-US",{dateStyle:"medium",timeStyle:"short"})+". Google can take a few minutes to publish new rows.";
+    btn.disabled=false;
+  });
+}
+document.getElementById("refresh").addEventListener("click",run);
+run();
+</script>
+</body>
+</html>
