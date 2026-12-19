@@ -7064,8 +7064,8 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Lubao HubLubao-Santa Monica Hub,Lubao Hub,Lubao-Santa Monica Hub,LUZ,NOL,FAR NOL,,11,1,1,2,3,6,2,,11,,,,,,,,1,1,2,3,6,2
 1,Darangan HubIM-Warehouse,Darangan Hub,IM-Warehouse,GMA,SOL,GMA SOL,,58,7,7,8,15,29,11,,58,,,,,,,,7,7,8,15,29,11
 1,SOC 8 ParkingAirport Loop - T1,SOC 8 Parking,Airport Loop - T1,MM,NCR,MM,,38,5,5,5,10,19,7,,38,2,2,2,2,3,2,,7,7,7,12,22,9
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,SOC 9Magalang Hub,SOC 9,Magalang Hub,LUZ,NOL,FAR NOL,,64,8,8,9,16,32,12,,64,2,2,2,2,3,2,,10,10,11,18,35,14
+1,Upper GMA HubMFM Laguna,Upper GMA Hub,MFM Laguna,GMA,SOL,GMA SOL,,20,3,3,3,5,10,4,,20,,,,,,,,3,3,3,5,10,4
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
