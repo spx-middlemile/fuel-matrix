@@ -7070,8 +7070,8 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Carmona HubPagsanjan Hub,Carmona Hub,Pagsanjan Hub,GMA,SOL,GMA SOL,,71,9,9,10,18,36,13,,71,,,,,,,,9,9,10,18,36,13
 1,MFM ValenzuelaSOC 8,MFM Valenzuela,SOC 8,GMA,SOL,GMA SOL,,65,8,8,9,16,33,12,,65,2,2,2,2,3,2,,10,10,11,18,36,14
 1,SOC 8SOC 9 Parking,SOC 8,SOC 9 Parking,GMA,NOL,GMA NOL,,91,11,11,13,23,46,17,,91,2,2,2,2,3,2,,13,13,15,25,49,19
-1,MFM GuiguintoSOC 8,MFM Guiguinto,SOC 8,GMA,SOL,GMA SOL,,,0,0,0,0,0,0,,,2,2,2,2,3,2,,2,2,2,2,3,2
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,MFM GuiguintoSOC 8,MFM Guiguinto,SOC 8,GMA,SOL,GMA SOL,,86,11,11,12,22,43,16,,86,2,2,2,2,3,2,,13,13,14,24,46,18
+1,Balibago HubMFM Cabuyao,Balibago Hub,MFM Cabuyao,GMA,SOL,GMA SOL,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
