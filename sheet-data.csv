@@ -7076,10 +7076,10 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,San Roque HubSOC 6 Parking,San Roque Hub,SOC 6 Parking,GMA,NOL,GMA NOL,,368,46,46,53,92,184,67,,368,2,2,2,2,3,2,,48,48,55,94,187,69
 1,SOC 6Panay Hub,SOC 6,Panay Hub,MM,NCR,MM,,22,3,3,3,6,11,4,,22,2,2,2,2,3,2,,5,5,5,8,14,6
 1,Panay HubSOC 6,Panay Hub,SOC 6,GMA,NOL,GMA NOL,,22,3,3,3,6,11,4,,22,2,2,2,2,3,2,,5,5,5,8,14,6
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,SOC 9 ParkingLingayen Hub,SOC 9 Parking,Lingayen Hub,LUZ,NOL,FAR NOL,,204,26,26,29,51,102,37,,204,2,2,2,2,3,2,,28,28,31,53,105,39
+1,Sual HubLingayen Hub,Sual Hub,Lingayen Hub,LUZ,NOL,FAR NOL,,23,3,3,3,6,12,4,,23,,,,,,,,3,3,3,6,12,4
+1,Alaminos HubSOC 9 Parking,Alaminos Hub,SOC 9 Parking,GMA,NOL,GMA NOL,,218,27,27,31,55,109,40,,218,2,2,2,2,3,2,,29,29,33,57,112,42
+1,Talavera HubBongabon Hub,Talavera Hub,Bongabon Hub,LUZ,NOL,FAR NOL,,41,5,5,6,10,21,7,,41,,,,,,,,5,5,6,10,21,7
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
