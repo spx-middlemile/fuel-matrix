@@ -7071,11 +7071,11 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,MFM ValenzuelaSOC 8,MFM Valenzuela,SOC 8,GMA,SOL,GMA SOL,,65,8,8,9,16,33,12,,65,2,2,2,2,3,2,,10,10,11,18,36,14
 1,SOC 8SOC 9 Parking,SOC 8,SOC 9 Parking,GMA,NOL,GMA NOL,,91,11,11,13,23,46,17,,91,2,2,2,2,3,2,,13,13,15,25,49,19
 1,MFM GuiguintoSOC 8,MFM Guiguinto,SOC 8,GMA,SOL,GMA SOL,,86,11,11,12,22,43,16,,86,2,2,2,2,3,2,,13,13,14,24,46,18
-1,Balibago HubMFM Cabuyao,Balibago Hub,MFM Cabuyao,GMA,SOL,GMA SOL,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-1,Tarlac HubSan Roque Hub,Tarlac Hub,San Roque Hub,LUZ,SOL,FAR SOL,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-1,San Roque HubSOC 6 Parking,San Roque Hub,SOC 6 Parking,GMA,NOL,GMA NOL,,,0,0,0,0,0,0,,,2,2,2,2,3,2,,2,2,2,2,3,2
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Balibago HubMFM Cabuyao,Balibago Hub,MFM Cabuyao,GMA,SOL,GMA SOL,,11,1,1,2,3,6,2,,11,,,,,,,,1,1,2,3,6,2
+1,Tarlac HubSan Roque Hub,Tarlac Hub,San Roque Hub,LUZ,SOL,FAR SOL,,472,59,59,67,118,236,86,,472,,,,,,,,59,59,67,118,236,86
+1,San Roque HubSOC 6 Parking,San Roque Hub,SOC 6 Parking,GMA,NOL,GMA NOL,,368,46,46,53,92,184,67,,368,2,2,2,2,3,2,,48,48,55,94,187,69
+1,SOC 6Panay Hub,SOC 6,Panay Hub,MM,NCR,MM,,22,3,3,3,6,11,4,,22,2,2,2,2,3,2,,5,5,5,8,14,6
+1,Panay HubSOC 6,Panay Hub,SOC 6,GMA,NOL,GMA NOL,,22,3,3,3,6,11,4,,22,2,2,2,2,3,2,,5,5,5,8,14,6
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
