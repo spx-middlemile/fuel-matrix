@@ -2068,10 +2068,10 @@ West Grace Park Hub,NCR,U-463-WGP-,LM Node,MM,"16 Balong Bato St. Poblacion, Cal
 West QC Hub,NCR,U-260-WQC-,LM Node,MM,"685 Tandang Sora Ave., Tandang Sora, Quezon City (Across Hilda Village, Metropolitan St.)",2201,2201,,14.681206,121.027776,
 Zambales Hub,NOL,AE-071-ZAM-,LM Node,LUZ,"KDIC Building National Highway, Old Cabalan, Olongapo City, Zambales",36,36,,14.848949,120.306574,NEAR NOL
 Zamboanga DC,MIN,ZRC DC-08,RC Node,MIN,"Don Alfaro St., Tetuan, Zamboanga City, Zamboanga Del Sur",5752,5752,,6.912825,122.091508,MIN
-Zamboanga Hub,MIN,S-114-ZBG-,LM Node,MIN,MCLL Highway Putik Zamboanga City,583,583,,6.93832,122.094955,MIN
-Zamboanga Santa Maria Hub,MIN,S-564-ZSM-,LM Node,MIN,"B2, LB Compound, Veterans Ave Ext., Zamboanga City",4691,4691,,6.927869,122.07751,MIN
+Zamboanga Hub,MIN,S-114-ZBG-,LM Node,MIN,"Yubenco Starmall, Putik, Zamboanga City",583,583,,6.934697,122.090927,MIN
+Zamboanga Santa Maria Hub,MIN,S-564-ZSM-,LM Node,MIN,"B2, LB Compound, Veterans Ave Ext., Zamboanga City",4691,4691,,6.927909,122.077768,MIN
 Zamboanga Tetuan Hub,MIN,S-573-ZMT-,LM Node,MIN,MCLL Highway Putik Zamboanga City,4729,4729,,6.93832,122.094955,MIN
-Zamboanga-San Jose Gusu Hub,MIN,S-297-ZBG-SJG-,LM Node,MIN,Urban Drive San Jose Gusu Zamboanga City,2390,2390,,6.921337,122.047938,MIN
+Zamboanga-San Jose Gusu Hub,MIN,S-297-ZBG-SJG-,LM Node,MIN,Urban Drive San Jose Gusu Zamboanga City,2390,2390,,6.921332,122.050513,MIN
 Zone-Dasma Hub,SOL,C-762-ZDH-,LM Node,GMA,"Barangay Zone 1, Dasmarinas, Cavite",6750,6750,,14.332488,120.937994,GMA SOL
 [AM] NSS Card Fulfillment,SOL,[AM] NSS Card Fulfillment,LM Node,GMA,"Summertree - Light Industry & Science Park 1, Ion Street, corner East Road, Cabuyao, 4025",6182,6182,,14.236384,121.111315,
 [Virtual ]SPX Return Reverse,NCR,SPX_Reverse,SC Node,MM,"12 ADB Ave, Ortigas Center, Mandaluyong, 1550 Metro Manila",2645,2645,,14.584908,121.059433,
