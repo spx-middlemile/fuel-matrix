@@ -6948,7 +6948,6 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 5Highway 2000 Hub,SOC 5,Highway 2000 Hub,GMA,SOL,GMA SOL,,49,6,6,7,12,25,9,,49,2,2,2,2,3,2,,8,8,9,14,28,11
 1,SOC 11Bayan-San Pedro Hub,SOC 11,Bayan-San Pedro Hub,GMA,SOL,GMA SOL,,22,3,3,3,6,11,4,,22,2,2,2,2,3,2,,5,5,5,8,14,6
 1,MFM TunasanMFM Tipas,MFM Tunasan,MFM Tipas,MM,NCR,MM,,22,3,3,3,6,11,4,,22,,,,,,,,3,3,3,6,11,4
-1,Hermosa HubDinalupihan Hub,Hermosa Hub,Dinalupihan Hub,LUZ,NOL,FAR NOL,,6,1,1,1,2,3,1,,6,,,,,,,,1,1,1,2,3,1
 1,San Pascual-Batangas HubBatangas Hub,San Pascual-Batangas Hub,Batangas Hub,LUZ,SOL,FAR SOL,,9,1,1,1,2,5,2,,9,,,,,,,,1,1,1,2,5,2
 1,Tubao HubRosario-La Union Hub,Tubao Hub,Rosario-La Union Hub,LUZ,NOL,FAR NOL,,15,2,2,2,4,8,3,,15,,,,,,,,2,2,2,4,8,3
 1,San Roque HubMapaya Hub,San Roque Hub,Mapaya Hub,LUZ,SOL,FAR SOL,,10,1,1,1,3,5,2,,10,,,,,,,,1,1,1,3,5,2
@@ -7082,7 +7081,39 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Talavera HubBongabon Hub,Talavera Hub,Bongabon Hub,LUZ,NOL,FAR NOL,,41,5,5,6,10,21,7,,41,,,,,,,,5,5,6,10,21,7
 1,Bongabon HubGeneral Mamerto Natividad Hub,Bongabon Hub,General Mamerto Natividad Hub,LUZ,NOL,FAR NOL,,20,3,3,3,5,10,4,,20,,,,,,,,3,3,3,5,10,4
 1,Calumpang HubSOC 8 Parking,Calumpang Hub,SOC 8 Parking,GMA,SOL,GMA SOL,,79,10,10,11,20,40,14,,79,2,2,2,2,3,2,,12,12,13,22,43,16
-,,,,,,,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
+1,Dinalupihan HubHermosa Hub,Dinalupihan Hub,Hermosa Hub,LUZ,NOL,FAR NOL,,6,1,1,1,2,3,1,,6,,,,,,,,1,1,1,2,3,1
+1,Burgos HubSOC 8,Burgos Hub,SOC 8,GMA,SOL,GMA SOL,,71,9,9,10,18,36,13,,71,2,2,2,2,3,2,,11,11,12,20,39,15
+1,San Jose HubTalavera Hub,San Jose Hub,Talavera Hub,LUZ,NOL,FAR NOL,,26,3,3,4,7,13,5,,26,,,,,,,,3,3,4,7,13,5
+1,GMA HubSOC 11,GMA Hub,SOC 11,GMA,SOL,GMA SOL,,26,3,3,4,7,13,5,,26,2,2,2,2,3,2,,5,5,6,9,16,7
+1,MFM North CaloocanMarket-Santa Rosa Hub,MFM North Caloocan,Market-Santa Rosa Hub,GMA,SOL,GMA SOL,,70,9,9,10,18,35,13,,70,,,,,,,,9,9,10,18,35,13
+1,Canlubang HubSanta Cruz Hub,Canlubang Hub,Santa Cruz Hub,GMA,SOL,GMA SOL,,43,5,5,6,11,22,8,,43,,,,,,,,5,5,6,11,22,8
+1,Palayan NE HubCabanatuan Hub,Palayan NE Hub,Cabanatuan Hub,LUZ,NOL,FAR NOL,,17,2,2,2,4,9,3,,17,,,,,,,,2,2,2,4,9,3
+1,Iba HubBagac Hub,Iba Hub,Bagac Hub,LUZ,NOL,FAR NOL,,133,17,17,19,33,67,24,,133,,,,,,,,17,17,19,33,67,24
+1,SOC 8 ParkingCalumpang Hub,SOC 8 Parking,Calumpang Hub,LUZ,SOL,FAR SOL,,79,10,10,11,20,40,14,,79,2,2,2,2,3,2,,12,12,13,22,43,16
+1,Hermosa HubDinalupihan Hub,Hermosa Hub,Dinalupihan Hub,LUZ,NOL,FAR NOL,,6,1,1,1,2,3,1,,6,,,,,,,,1,1,1,2,3,1
+1,Bongabon HubTalavera Hub,Bongabon Hub,Talavera Hub,LUZ,NOL,FAR NOL,,41,5,5,6,10,21,7,,41,,,,,,,,5,5,6,10,21,7
+1,General Mamerto Natividad HubBongabon Hub,General Mamerto Natividad Hub,Bongabon Hub,LUZ,NOL,FAR NOL,,20,3,3,3,5,10,4,,20,,,,,,,,3,3,3,5,10,4
+1,SOC 8Burgos Hub,SOC 8,Burgos Hub,GMA,NCR,MM/GMA,,71,9,9,10,18,36,13,,71,2,2,2,2,3,2,,11,11,12,20,39,15
+1,Talavera HubSan Jose Hub,Talavera Hub,San Jose Hub,LUZ,NOL,FAR NOL,,26,3,3,4,7,13,5,,26,,,,,,,,3,3,4,7,13,5
+1,SOC 11GMA Hub,SOC 11,GMA Hub,GMA,SOL,GMA SOL,,26,3,3,4,7,13,5,,26,2,2,2,2,3,2,,5,5,6,9,16,7
+1,Market-Santa Rosa HubMFM North Caloocan,Market-Santa Rosa Hub,MFM North Caloocan,MM,NCR,MM,,70,9,9,10,18,35,13,,70,,,,,,,,9,9,10,18,35,13
+1,Santa Cruz HubCanlubang Hub,Santa Cruz Hub,Canlubang Hub,GMA,SOL,GMA SOL,,43,5,5,6,11,22,8,,43,,,,,,,,5,5,6,11,22,8
+1,Cabanatuan HubPalayan NE Hub,Cabanatuan Hub,Palayan NE Hub,LUZ,NOL,FAR NOL,,17,2,2,2,4,9,3,,17,,,,,,,,2,2,2,4,9,3
+1,Bagac HubIba Hub,Bagac Hub,Iba Hub,LUZ,NOL,FAR NOL,,133,17,17,19,33,67,24,,133,,,,,,,,17,17,19,33,67,24
+1,Ibabao-Bana HubCabanatuan-Lourdes Hub,Ibabao-Bana Hub,Cabanatuan-Lourdes Hub,LUZ,NOL,FAR NOL,,15,2,2,2,4,8,3,,15,,,,,,,,2,2,2,4,8,3
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
