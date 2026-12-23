@@ -5919,7 +5919,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,San Isidro NE HubSOC 9 Parking,San Isidro NE Hub,SOC 9 Parking,GMA,NOL,GMA NOL,,58,7,7,8,15,29,11,,58,2,2,2,2,3,2,,9,9,10,17,32,13
 1,Guimba HubSOC 9 Parking,Guimba Hub,SOC 9 Parking,GMA,NOL,GMA NOL,,128,16,16,18,32,64,23,,128,2,2,2,2,3,2,,18,18,20,34,67,25
 1,Samal HubPulilan Hub,Samal Hub,Pulilan Hub,GMA,NOL,GMA NOL,,75,9,9,11,19,38,14,,75,,,,,,,,9,9,11,19,38,14
-1,SOC 9 ParkingJaen Hub,SOC 9 Parking,Jaen Hub,LUZ,NOL,FAR NOL,,59,7,7,8,15,30,11,,59,2,2,2,2,3,2,,9,9,10,17,33,13
+1,SOC 9 ParkingJaen Hub,SOC 9 Parking,Jaen Hub,LUZ,NOL,FAR NOL,,60,8,8,9,15,30,11,,60,2,2,2,2,3,2,,10,10,11,17,33,13
 1,SOC 5Indang Hub,SOC 5,Indang Hub,GMA,SOL,GMA SOL,,53,7,7,8,13,27,10,,53,2,2,2,2,3,2,,9,9,10,15,30,12
 1,Indang HubMFM Laguna,Indang Hub,MFM Laguna,GMA,SOL,GMA SOL,,50,6,6,7,13,25,9,,50,,,,,,,,6,6,7,13,25,9
 1,Tagaytay HubOP Laurel Batangas Hub,Tagaytay Hub,OP Laurel Batangas Hub,LUZ,SOL,FAR SOL,,20,3,3,3,5,10,4,,20,,,,,,,,3,3,3,5,10,4
@@ -7101,8 +7101,8 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Cabanatuan HubPalayan NE Hub,Cabanatuan Hub,Palayan NE Hub,LUZ,NOL,FAR NOL,,17,2,2,2,4,9,3,,17,,,,,,,,2,2,2,4,9,3
 1,Bagac HubIba Hub,Bagac Hub,Iba Hub,LUZ,NOL,FAR NOL,,133,17,17,19,33,67,24,,133,,,,,,,,17,17,19,33,67,24
 1,Ibabao-Bana HubCabanatuan-Lourdes Hub,Ibabao-Bana Hub,Cabanatuan-Lourdes Hub,LUZ,NOL,FAR NOL,,15,2,2,2,4,8,3,,15,,,,,,,,2,2,2,4,8,3
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Jaen HubSOC 9 Parking,Jaen Hub,SOC 9 Parking,GMA,NOL,GMA NOL,,60,8,8,9,15,30,11,,60,2,2,2,2,3,2,,10,10,11,17,33,13
+1,OP Lemery Batangas HubSOC 8,OP Lemery Batangas Hub,SOC 8,GMA,SOL,GMA SOL,,69,9,9,10,17,35,13,,69,2,2,2,2,3,2,,11,11,12,19,38,15
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
