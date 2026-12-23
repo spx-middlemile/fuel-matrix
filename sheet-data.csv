@@ -7103,7 +7103,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Ibabao-Bana HubCabanatuan-Lourdes Hub,Ibabao-Bana Hub,Cabanatuan-Lourdes Hub,LUZ,NOL,FAR NOL,,15,2,2,2,4,8,3,,15,,,,,,,,2,2,2,4,8,3
 1,Jaen HubSOC 9 Parking,Jaen Hub,SOC 9 Parking,GMA,NOL,GMA NOL,,60,8,8,9,15,30,11,,60,2,2,2,2,3,2,,10,10,11,17,33,13
 1,OP Lemery Batangas HubSOC 8,OP Lemery Batangas Hub,SOC 8,GMA,SOL,GMA SOL,,69,9,9,10,17,35,13,,69,2,2,2,2,3,2,,11,11,12,19,38,15
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Dagupan HubBinmaley Hub,Dagupan Hub,Binmaley Hub,LUZ,NOL,FAR NOL,,8,1,1,1,2,4,1,,8,,,,,,,,1,1,1,2,4,1
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
