@@ -54,8 +54,8 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Biclatan HubSOC 5,Biclatan Hub,SOC 5,GMA,SOL,GMA SOL,,37,5,5,5,9,19,7,,37,2,2,2,2,3,2,,7,7,7,11,22,9
 1,SOC 5Binan Hub,SOC 5,Binan Hub,GMA,SOL,GMA SOL,,17,2,2,2,4,9,3,,17,2,2,2,2,3,2,,4,4,4,6,12,5
 1,Binan HubSOC 5,Binan Hub,SOC 5,GMA,SOL,GMA SOL,,17,2,2,2,4,9,3,,17,2,2,2,2,3,2,,4,4,4,6,12,5
-1,SOC 5Binangonan Hub,SOC 5,Binangonan Hub,GMA,NCR,MM/GMA,,54,7,7,8,14,27,10,,54,2,2,2,2,3,2,,9,9,10,16,30,12
-1,Binangonan HubSOC 5,Binangonan Hub,SOC 5,GMA,SOL,GMA SOL,,54,7,7,8,14,27,10,,54,2,2,2,2,3,2,,9,9,10,16,30,12
+1,SOC 5Binangonan Hub,SOC 5,Binangonan Hub,GMA,NCR,MM/GMA,,57,7,7,8,14,29,10,,57,2,2,2,2,3,2,,9,9,10,16,32,12
+1,Binangonan HubSOC 5,Binangonan Hub,SOC 5,GMA,SOL,GMA SOL,,57,7,7,8,14,29,10,,57,2,2,2,2,3,2,,9,9,10,16,32,12
 1,SOC 5Bocaue Hub,SOC 5,Bocaue Hub,GMA,NOL,GMA NOL,,80,10,10,11,20,40,15,,80,2,2,2,2,3,2,,12,12,13,22,43,17
 1,Bocaue HubSOC 5,Bocaue Hub,SOC 5,GMA,SOL,GMA SOL,,80,10,10,11,20,40,15,,80,2,2,2,2,3,2,,12,12,13,22,43,17
 1,SOC 5Bulacan Hub,SOC 5,Bulacan Hub,GMA,NOL,GMA NOL,,83,10,10,12,21,42,15,,83,2,2,2,2,3,2,,12,12,14,23,45,17
@@ -846,7 +846,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Bay HubSOC 5 Parking,Bay Hub,SOC 5 Parking,GMA,SOL,GMA SOL,,19,2,2,3,5,10,3,,19,2,2,2,2,3,2,,4,4,5,7,13,5
 1,Biclatan HubSOC 5 Parking,Biclatan Hub,SOC 5 Parking,GMA,SOL,GMA SOL,,37,5,5,5,9,19,7,,37,2,2,2,2,3,2,,7,7,7,11,22,9
 1,Binan HubSOC 5 Parking,Binan Hub,SOC 5 Parking,GMA,SOL,GMA SOL,,17,2,2,2,4,9,3,,17,2,2,2,2,3,2,,4,4,4,6,12,5
-1,Binangonan HubSOC 5 Parking,Binangonan Hub,SOC 5 Parking,GMA,SOL,GMA SOL,,56,7,7,8,14,28,10,,56,2,2,2,2,3,2,,9,9,10,16,31,12
+1,Binangonan HubSOC 5 Parking,Binangonan Hub,SOC 5 Parking,GMA,SOL,GMA SOL,,57,7,7,8,14,29,10,,57,2,2,2,2,3,2,,9,9,10,16,32,12
 1,Bulacan HubSOC 5 Parking,Bulacan Hub,SOC 5 Parking,GMA,SOL,GMA SOL,,83,10,10,12,21,42,15,,83,2,2,2,2,3,2,,12,12,14,23,45,17
 1,Bulan HubSOC 5 Parking,Bulan Hub,SOC 5 Parking,GMA,SOL,GMA SOL,,528,66,66,75,132,264,96,,528,2,2,2,2,3,2,,68,68,77,134,267,98
 1,Cabuyao HubSOC 5 Parking,Cabuyao Hub,SOC 5 Parking,GMA,SOL,GMA SOL,,8,1,1,1,2,4,1,,8,2,2,2,2,3,2,,3,3,3,4,7,3
@@ -4487,7 +4487,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 5 ParkingBatangas-San Juan Hub,SOC 5 Parking,Batangas-San Juan Hub,LUZ,SOL,FAR SOL,,70,9,9,10,18,35,13,,70,2,2,2,2,3,2,,11,11,12,20,38,15
 1,SOC 5 ParkingBay Hub,SOC 5 Parking,Bay Hub,GMA,SOL,GMA SOL,,19,2,2,3,5,10,3,,19,2,2,2,2,3,2,,4,4,5,7,13,5
 1,SOC 5 ParkingBiclatan Hub,SOC 5 Parking,Biclatan Hub,GMA,SOL,GMA SOL,,37,5,5,5,9,19,7,,37,2,2,2,2,3,2,,7,7,7,11,22,9
-1,SOC 5 ParkingBinangonan Hub,SOC 5 Parking,Binangonan Hub,GMA,NCR,MM/GMA,,56,7,7,8,14,28,10,,56,2,2,2,2,3,2,,9,9,10,16,31,12
+1,SOC 5 ParkingBinangonan Hub,SOC 5 Parking,Binangonan Hub,GMA,NCR,MM/GMA,,57,7,7,8,14,29,10,,57,2,2,2,2,3,2,,9,9,10,16,32,12
 1,SOC 5 ParkingBulacan Hub,SOC 5 Parking,Bulacan Hub,GMA,NOL,GMA NOL,,83,10,10,12,21,42,15,,83,2,2,2,2,3,2,,12,12,14,23,45,17
 1,SOC 5 ParkingCabuyao Hub,SOC 5 Parking,Cabuyao Hub,GMA,SOL,GMA SOL,,8,1,1,1,2,4,1,,8,2,2,2,2,3,2,,3,3,3,4,7,3
 1,SOC 5 ParkingCainta Hub,SOC 5 Parking,Cainta Hub,MM,NCR,MM,,52,7,7,7,13,26,9,,52,2,2,2,2,3,2,,9,9,9,15,29,11
@@ -5209,7 +5209,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SJDM-Gaya Gaya HubSOC 5 Parking,SJDM-Gaya Gaya Hub,SOC 5 Parking,GMA,SOL,GMA SOL,,83,10,10,12,21,42,15,,83,2,2,2,2,3,2,,12,12,14,23,45,17
 1,IM-WarehouseTaliba Hub,IM-Warehouse,Taliba Hub,MM,NCR,MM,,55,7,7,8,14,28,10,,55,,,,,,,,7,7,8,14,28,10
 1,Taliba HubSOC 5 Parking,Taliba Hub,SOC 5 Parking,GMA,SOL,GMA SOL,,55,7,7,8,14,28,10,,55,2,2,2,2,3,2,,9,9,10,16,31,12
-1,IM-WarehouseBinangonan Hub,IM-Warehouse,Binangonan Hub,GMA,NCR,MM/GMA,,55,7,7,8,14,28,10,,55,,,,,,,,7,7,8,14,28,10
+1,IM-WarehouseBinangonan Hub,IM-Warehouse,Binangonan Hub,GMA,NCR,MM/GMA,,57,7,7,8,14,29,10,,57,,,,,,,,7,7,8,14,29,10
 1,Naic HubOP Ternate Cavite Hub,Naic Hub,OP Ternate Cavite Hub,GMA,SOL,GMA SOL,,12,2,2,2,3,6,2,,12,,,,,,,,2,2,2,3,6,2
 1,OP Ternate Cavite HubOP Magallanes Cavite Hub,OP Ternate Cavite Hub,OP Magallanes Cavite Hub,GMA,SOL,GMA SOL,,20,3,3,3,5,10,4,,20,,,,,,,,3,3,3,5,10,4
 1,OP Magallanes Cavite HubSOC 5 Parking,OP Magallanes Cavite Hub,SOC 5 Parking,GMA,SOL,GMA SOL,,66,8,8,9,17,33,12,,66,2,2,2,2,3,2,,10,10,11,19,36,14
@@ -5310,7 +5310,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 9Pangasinan-San Carlos Hub,SOC 9,Pangasinan-San Carlos Hub,LUZ,NOL,FAR NOL,,186,23,23,27,47,93,34,,186,2,2,2,2,3,2,,25,25,29,49,96,36
 1,SOC 9San Carlos-San Juan Hub,SOC 9,San Carlos-San Juan Hub,LUZ,NOL,FAR NOL,,185,23,23,26,46,93,34,,185,2,2,2,2,3,2,,25,25,28,48,96,36
 1,SOC 9Umingan Hub,SOC 9,Umingan Hub,LUZ,NOL,FAR NOL,,177,22,22,25,44,89,32,,177,2,2,2,2,3,2,,24,24,27,46,92,34
-1,Binangonan HubIM-Warehouse,Binangonan Hub,IM-Warehouse,GMA,SOL,GMA SOL,,55,7,7,8,14,28,10,,55,,,,,,,,7,7,8,14,28,10
+1,Binangonan HubIM-Warehouse,Binangonan Hub,IM-Warehouse,GMA,SOL,GMA SOL,,57,7,7,8,14,29,10,,57,,,,,,,,7,7,8,14,29,10
 1,SOC 9San Felipe Hub,SOC 9,San Felipe Hub,LUZ,NOL,FAR NOL,,174,22,22,25,44,87,32,,174,2,2,2,2,3,2,,24,24,27,46,90,34
 1,SOC 9Gordon Heights Hub,SOC 9,Gordon Heights Hub,LUZ,NOL,FAR NOL,,137,17,17,20,34,69,25,,137,2,2,2,2,3,2,,19,19,22,36,72,27
 1,SOC 9Zambales Hub,SOC 9,Zambales Hub,LUZ,NOL,FAR NOL,,137,17,17,20,34,69,25,,137,2,2,2,2,3,2,,19,19,22,36,72,27
@@ -6468,13 +6468,13 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Parada HubViente Reales Hub,Parada Hub,Viente Reales Hub,MM,NCR,MM,,6,1,1,1,2,3,1,,6,,,,,,,,1,1,1,2,3,1
 1,Taytay HubOP Cupang Antipolo Hub,Taytay Hub,OP Cupang Antipolo Hub,MM,NCR,MM,,15,2,2,2,4,8,3,,15,,,,,,,,2,2,2,4,8,3
 1,OP Cupang Antipolo HubSOC 5,OP Cupang Antipolo Hub,SOC 5,GMA,SOL,GMA SOL,,59,7,7,8,15,30,11,,59,2,2,2,2,3,2,,9,9,10,17,33,13
-1,Lingunan HubParada Hub,Lingunan Hub,Parada Hub,MM,NCR,MM,,3,0,0,0,1,2,1,,3,,,,,,,,0,0,0,1,2,1
+1,Lingunan HubParada Hub,Lingunan Hub,Parada Hub,MM,NCR,MM,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
 1,OP Cupang Antipolo HubSOC 5 Parking,OP Cupang Antipolo Hub,SOC 5 Parking,GMA,SOL,GMA SOL,,59,7,7,8,15,30,11,,59,2,2,2,2,3,2,,9,9,10,17,33,13
 1,SOC 11Pasig Dark Store,SOC 11,Pasig Dark Store,MM,NCR,MM,,47,6,6,7,12,24,9,,47,2,2,2,2,3,2,,8,8,9,14,27,11
 1,Pasig Dark StorePasig Hub,Pasig Dark Store,Pasig Hub,MM,NCR,MM,,7,1,1,1,2,4,1,,7,,,,,,,,1,1,1,2,4,1
 1,SOC 11Arnaiz Dark Store,SOC 11,Arnaiz Dark Store,MM,NCR,MM,,44,6,6,6,11,22,8,,44,2,2,2,2,3,2,,8,8,8,13,25,10
 1,Arnaiz Dark StoreArnaiz Hub,Arnaiz Dark Store,Arnaiz Hub,MM,NCR,MM,,0,0,0,0,0,0,0,,0,,,,,,,,0,0,0,0,0,0
-1,Arnaiz HubPio Del Pilar Hub,Arnaiz Hub,Pio Del Pilar Hub,MM,NCR,MM,,2,0,0,0,1,1,0,,2,,,,,,,,0,0,0,1,1,0
+1,Arnaiz HubPio Del Pilar Hub,Arnaiz Hub,Pio Del Pilar Hub,MM,NCR,MM,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
 1,Pio Del Pilar HubSOC 5 Parking,Pio Del Pilar Hub,SOC 5 Parking,GMA,SOL,GMA SOL,,43,5,5,6,11,22,8,,43,2,2,2,2,3,2,,7,7,8,13,25,10
 1,SOC 8Bucal Hub,SOC 8,Bucal Hub,GMA,SOL,GMA SOL,,11,1,1,2,3,6,2,,11,2,2,2,2,3,2,,3,3,4,5,9,4
 1,SOC 11Redgold Dark Store,SOC 11,Redgold Dark Store,GMA,SOL,GMA SOL,,60,8,8,9,15,30,11,,60,2,2,2,2,3,2,,10,10,11,17,33,13
@@ -6505,7 +6505,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Mangaldan HubSOC 9 Parking,Mangaldan Hub,SOC 9 Parking,GMA,NOL,GMA NOL,,187,23,23,27,47,94,34,,187,2,2,2,2,3,2,,25,25,29,49,97,36
 1,MFM PlaridelSOC 8 Parking,MFM Plaridel,SOC 8 Parking,GMA,SOL,GMA SOL,,85,11,11,12,21,43,15,,85,2,2,2,2,3,2,,13,13,14,23,46,17
 1,SOC 11Culiat Hub,SOC 11,Culiat Hub,MM,NCR,MM,,64,8,8,9,16,32,12,,64,2,2,2,2,3,2,,10,10,11,18,35,14
-1,Culiat HubPasong Tamo Hub,Culiat Hub,Pasong Tamo Hub,MM,NCR,MM,,3,0,0,0,1,2,1,,3,,,,,,,,0,0,0,1,2,1
+1,Culiat HubPasong Tamo Hub,Culiat Hub,Pasong Tamo Hub,MM,NCR,MM,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
 1,Pasong Tamo HubSOC 5 Parking,Pasong Tamo Hub,SOC 5 Parking,GMA,SOL,GMA SOL,,71,9,9,10,18,36,13,,71,2,2,2,2,3,2,,11,11,12,20,39,15
 1,SOC 6 ParkingMFM Marikina,SOC 6 Parking,MFM Marikina,MM,NCR,MM,,30,4,4,4,8,15,5,,30,2,2,2,2,3,2,,6,6,6,10,18,7
 1,Los Banos HubIM-Warehouse,Los Banos Hub,IM-Warehouse,GMA,SOL,GMA SOL,,15,2,2,2,4,8,3,,15,,,,,,,,2,2,2,4,8,3
@@ -6513,7 +6513,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Mariveles HubMFM Pulilan,Mariveles Hub,MFM Pulilan,GMA,NOL,GMA NOL,,143,18,18,20,36,72,26,,143,,,,,,,,18,18,20,36,72,26
 1,SOC 5MFM Ugong,SOC 5,MFM Ugong,MM,NCR,MM,,68,9,9,10,17,34,12,,68,2,2,2,2,3,2,,11,11,12,19,37,14
 1,Tanay HubOP Agoncillo Batangas Hub,Tanay Hub,OP Agoncillo Batangas Hub,LUZ,SOL,FAR SOL,,143,18,18,20,36,72,26,,143,,,,,,,,18,18,20,36,72,26
-1,BF Homes HubMarcelo Green Hub,BF Homes Hub,Marcelo Green Hub,MM,NCR,MM,,3,0,0,0,1,2,1,,3,,,,,,,,0,0,0,1,2,1
+1,BF Homes HubMarcelo Green Hub,BF Homes Hub,Marcelo Green Hub,MM,NCR,MM,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
 1,Almanza Uno HubSOC 11,Almanza Uno Hub,SOC 11,GMA,SOL,GMA SOL,,32,4,4,5,8,16,6,,32,2,2,2,2,3,2,,6,6,7,10,19,8
 1,SOC 11OP Sampaloc Manila Hub,SOC 11,OP Sampaloc Manila Hub,MM,NCR,MM,,52,7,7,7,13,26,9,,52,2,2,2,2,3,2,,9,9,9,15,29,11
 1,Pio Del Pilar HubSOC 11,Pio Del Pilar Hub,SOC 11,GMA,SOL,GMA SOL,,43,5,5,6,11,22,8,,43,2,2,2,2,3,2,,7,7,8,13,25,10
@@ -6554,7 +6554,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Pangasinan DCSOC 9 Parking,Pangasinan DC,SOC 9 Parking,GMA,NOL,GMA NOL,,151,19,19,22,38,76,27,,151,2,2,2,2,3,2,,21,21,24,40,79,29
 1,SPX WH PangasinanSOC 9 Parking,SPX WH Pangasinan,SOC 9 Parking,GMA,NOL,GMA NOL,,147,18,18,21,37,74,27,,147,2,2,2,2,3,2,,20,20,23,39,77,29
 1,Market-Santa Rosa HubBalibago Hub,Market-Santa Rosa Hub,Balibago Hub,GMA,SOL,GMA SOL,,6,1,1,1,2,3,1,,6,,,,,,,,1,1,1,2,3,1
-1,Guiguinto HubMFM Guiguinto,Guiguinto Hub,MFM Guiguinto,GMA,NOL,GMA NOL,,3,0,0,0,1,2,1,,3,,,,,,,,0,0,0,1,2,1
+1,Guiguinto HubMFM Guiguinto,Guiguinto Hub,MFM Guiguinto,GMA,NOL,GMA NOL,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
 1,Las Pinas HubSOC 11,Las Pinas Hub,SOC 11,GMA,SOL,GMA SOL,,33,4,4,5,8,17,6,,33,2,2,2,2,3,2,,6,6,7,10,20,8
 1,SOC 11Market-Santa Rosa Hub,SOC 11,Market-Santa Rosa Hub,GMA,SOL,GMA SOL,,16,2,2,2,4,8,3,,16,2,2,2,2,3,2,,4,4,4,6,11,5
 1,Market-Santa Rosa HubMajada-Canlubang Hub,Market-Santa Rosa Hub,Majada-Canlubang Hub,GMA,SOL,GMA SOL,,20,3,3,3,5,10,4,,20,,,,,,,,3,3,3,5,10,4
@@ -6577,7 +6577,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 5MFM Cabuyao,SOC 5,MFM Cabuyao,GMA,SOL,GMA SOL,,6,1,1,1,2,3,1,,6,2,2,2,2,3,2,,3,3,3,4,6,3
 1,Calumpang HubLucban Hub,Calumpang Hub,Lucban Hub,LUZ,SOL,FAR SOL,,19,2,2,3,5,10,3,,19,,,,,,,,2,2,3,5,10,3
 1,Marikina HubRedgold Dark Store,Marikina Hub,Redgold Dark Store,GMA,SOL,GMA SOL,,7,1,1,1,2,4,1,,7,,,,,,,,1,1,1,2,4,1
-1,Mercedes HubPasig Dark Store,Mercedes Hub,Pasig Dark Store,MM,NCR,MM,,3,0,0,0,1,2,1,,3,,,,,,,,0,0,0,1,2,1
+1,Mercedes HubPasig Dark Store,Mercedes Hub,Pasig Dark Store,MM,NCR,MM,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
 1,Pasig Dark StoreSOC 5 Parking,Pasig Dark Store,SOC 5 Parking,GMA,SOL,GMA SOL,,47,6,6,7,12,24,9,,47,2,2,2,2,3,2,,8,8,9,14,27,11
 1,OP Bauan Batangas HubSOC 5 Parking,OP Bauan Batangas Hub,SOC 5 Parking,GMA,SOL,GMA SOL,,65,8,8,9,16,33,12,,65,2,2,2,2,3,2,,10,10,11,18,36,14
 1,Pakil HubSOC 11,Pakil Hub,SOC 11,GMA,SOL,GMA SOL,,59,7,7,8,15,30,11,,59,2,2,2,2,3,2,,9,9,10,17,33,13
@@ -6613,8 +6613,8 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,San Juan HubSan Juan Dark Store,San Juan Hub,San Juan Dark Store,MM,NCR,MM,,0,0,0,0,0,0,0,,0,,,,,,,,0,0,0,0,0,0
 1,Pandacan HubOP Sampaloc Manila Hub,Pandacan Hub,OP Sampaloc Manila Hub,MM,NCR,MM,,5,1,1,1,1,3,1,,5,,,,,,,,1,1,1,1,3,1
 1,Santo Tomas HubQuezon-Dolores Hub,Santo Tomas Hub,Quezon-Dolores Hub,LUZ,SOL,FAR SOL,,29,4,4,4,7,15,5,,29,,,,,,,,4,4,4,7,15,5
-1,Paco HubOP Santa Mesa Manila Hub,Paco Hub,OP Santa Mesa Manila Hub,MM,NCR,MM,,3,0,0,0,1,2,1,,3,,,,,,,,0,0,0,1,2,1
-1,Pio Del Pilar HubArnaiz Hub,Pio Del Pilar Hub,Arnaiz Hub,MM,NCR,MM,,2,0,0,0,1,1,0,,2,,,,,,,,0,0,0,1,1,0
+1,Paco HubOP Santa Mesa Manila Hub,Paco Hub,OP Santa Mesa Manila Hub,MM,NCR,MM,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
+1,Pio Del Pilar HubArnaiz Hub,Pio Del Pilar Hub,Arnaiz Hub,MM,NCR,MM,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
 1,IM-WarehouseUpper GMA Hub,IM-Warehouse,Upper GMA Hub,GMA,SOL,GMA SOL,,23,3,3,3,6,12,4,,23,,,,,,,,3,3,3,6,12,4
 1,Upper GMA HubSOC 5 Parking,Upper GMA Hub,SOC 5 Parking,GMA,SOL,GMA SOL,,23,3,3,3,6,12,4,,23,2,2,2,2,3,2,,5,5,5,8,15,6
 1,IM-WarehouseViente Reales Hub,IM-Warehouse,Viente Reales Hub,MM,NCR,MM,,64,8,8,9,16,32,12,,64,,,,,,,,8,8,9,16,32,12
@@ -6716,7 +6716,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Marcelo Green Dark StoreDasa Hub,Marcelo Green Dark Store,Dasa Hub,MM,NCR,MM,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
 1,Dasa HubMarcelo Green Dark Store,Dasa Hub,Marcelo Green Dark Store,MM,NCR,MM,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
 1,Plaridel HubSOC 8 Parking,Plaridel Hub,SOC 8 Parking,GMA,SOL,GMA SOL,,86,11,11,12,22,43,16,,86,2,2,2,2,3,2,,13,13,14,24,46,18
-1,North East Caloocan HubNovaliches Hub,North East Caloocan Hub,Novaliches Hub,MM,NCR,MM,,2,0,0,0,1,1,0,,2,,,,,,,,0,0,0,1,1,0
+1,North East Caloocan HubNovaliches Hub,North East Caloocan Hub,Novaliches Hub,MM,NCR,MM,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
 1,Novaliches HubSOC 6 Parking,Novaliches Hub,SOC 6 Parking,GMA,NOL,GMA NOL,,14,2,2,2,4,7,3,,14,2,2,2,2,3,2,,4,4,4,6,10,5
 1,SOC 6Pasong Tamo Hub,SOC 6,Pasong Tamo Hub,MM,NCR,MM,,20,3,3,3,5,10,4,,20,2,2,2,2,3,2,,5,5,5,7,13,6
 1,Pasong Tamo HubSOC 6 Parking,Pasong Tamo Hub,SOC 6 Parking,GMA,NOL,GMA NOL,,19,2,2,3,5,10,3,,19,2,2,2,2,3,2,,4,4,5,7,13,5
@@ -6771,7 +6771,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 8 ParkingUpper QC Hub,SOC 8 Parking,Upper QC Hub,MM,NCR,MM,,66,8,8,9,17,33,12,,66,2,2,2,2,3,2,,10,10,11,19,36,14
 1,Upper QC HubSOC 8 Parking,Upper QC Hub,SOC 8 Parking,GMA,SOL,GMA SOL,,66,8,8,9,17,33,12,,66,2,2,2,2,3,2,,10,10,11,19,36,14
 1,SPX WH PangasinanSOC 6 Parking,SPX WH Pangasinan,SOC 6 Parking,GMA,NOL,GMA NOL,,159,20,20,23,40,80,29,,159,2,2,2,2,3,2,,22,22,25,42,83,31
-1,Darangan HubBinangonan Hub,Darangan Hub,Binangonan Hub,GMA,NCR,MM/GMA,,3,0,0,0,1,2,1,,3,,,,,,,,0,0,0,1,2,1
+1,Darangan HubBinangonan Hub,Darangan Hub,Binangonan Hub,GMA,NCR,MM/GMA,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
 1,San Antonio-Zambales HubCastillejos Hub,San Antonio-Zambales Hub,Castillejos Hub,LUZ,NOL,FAR NOL,,13,2,2,2,3,7,2,,13,,,,,,,,2,2,2,3,7,2
 1,Baliwag-San Roque HubSOC 6,Baliwag-San Roque Hub,SOC 6,GMA,NOL,GMA NOL,,37,5,5,5,9,19,7,,37,2,2,2,2,3,2,,7,7,7,11,22,9
 1,Market-Santa Rosa HubSOC 11,Market-Santa Rosa Hub,SOC 11,GMA,SOL,GMA SOL,,16,2,2,2,4,8,3,,16,2,2,2,2,3,2,,4,4,4,6,11,5
@@ -6838,7 +6838,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,IM-WarehouseMFM Punturin,IM-Warehouse,MFM Punturin,MM,NCR,MM,,70,9,9,10,18,35,13,,70,,,,,,,,9,9,10,18,35,13
 1,MFM PunturinSOC 5 Parking,MFM Punturin,SOC 5 Parking,GMA,SOL,GMA SOL,,70,9,9,10,18,35,13,,70,2,2,2,2,3,2,,11,11,12,20,38,15
 1,Baytown HubM Santos Hub,Baytown Hub,M Santos Hub,GMA,SOL,GMA SOL,,12,2,2,2,3,6,2,,12,,,,,,,,2,2,2,3,6,2
-1,Taytay HubHighway 2000 Hub,Taytay Hub,Highway 2000 Hub,GMA,SOL,GMA SOL,,2,0,0,0,1,1,0,,2,,,,,,,,0,0,0,1,1,0
+1,Taytay HubHighway 2000 Hub,Taytay Hub,Highway 2000 Hub,GMA,SOL,GMA SOL,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
 1,Rosario HubRosario-La Union Hub,Rosario Hub,Rosario-La Union Hub,LUZ,NOL,FAR NOL,,12,2,2,2,3,6,2,,12,,,,,,,,2,2,2,3,6,2
 1,Rosario-La Union HubTubao Hub,Rosario-La Union Hub,Tubao Hub,LUZ,NOL,FAR NOL,,15,2,2,2,4,8,3,,15,,,,,,,,2,2,2,4,8,3
 1,SOC 6Novaliches Hub,SOC 6,Novaliches Hub,MM,NCR,MM,,10,1,1,1,3,5,2,,10,2,2,2,2,3,2,,3,3,3,5,8,4
@@ -6907,10 +6907,10 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Binan HubSOC 6 Parking,Binan Hub,SOC 6 Parking,GMA,NOL,GMA NOL,,62,8,8,9,16,31,11,,62,2,2,2,2,3,2,,10,10,11,18,34,13
 1,IM-WarehouseMarilao-Abangan Hub,IM-Warehouse,Marilao-Abangan Hub,GMA,NOL,GMA NOL,,74,9,9,11,19,37,13,,74,,,,,,,,9,9,11,19,37,13
 1,Marilao-Abangan HubSOC 5 Parking,Marilao-Abangan Hub,SOC 5 Parking,GMA,SOL,GMA SOL,,75,9,9,11,19,38,14,,75,2,2,2,2,3,2,,11,11,13,21,41,16
-1,Manuyo Uno HubSan Dionisio Hub,Manuyo Uno Hub,San Dionisio Hub,MM,NCR,MM,,2,0,0,0,1,1,0,,2,,,,,,,,0,0,0,1,1,0
+1,Manuyo Uno HubSan Dionisio Hub,Manuyo Uno Hub,San Dionisio Hub,MM,NCR,MM,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
 1,San Dionisio HubSOC 5 Parking,San Dionisio Hub,SOC 5 Parking,GMA,SOL,GMA SOL,,38,5,5,5,10,19,7,,38,2,2,2,2,3,2,,7,7,7,12,22,9
 1,SOC 5MFM Pasig,SOC 5,MFM Pasig,MM,NCR,MM,,47,6,6,7,12,24,9,,47,2,2,2,2,3,2,,8,8,9,14,27,11
-1,Marilao HubMarilao-Abangan Hub,Marilao Hub,Marilao-Abangan Hub,GMA,NOL,GMA NOL,,3,0,0,0,1,2,1,,3,,,,,,,,0,0,0,1,2,1
+1,Marilao HubMarilao-Abangan Hub,Marilao Hub,Marilao-Abangan Hub,GMA,NOL,GMA NOL,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
 1,Marilao-Abangan HubSOC 6 Parking,Marilao-Abangan Hub,SOC 6 Parking,GMA,NOL,GMA NOL,,8,1,1,1,2,4,1,,8,2,2,2,2,3,2,,3,3,3,4,7,3
 1,Marilao-Abangan HubSOC 6,Marilao-Abangan Hub,SOC 6,GMA,NOL,GMA NOL,,8,1,1,1,2,4,1,,8,2,2,2,2,3,2,,3,3,3,4,7,3
 1,IM-WarehouseSan Dionisio Hub,IM-Warehouse,San Dionisio Hub,MM,NCR,MM,,38,5,5,5,10,19,7,,38,,,,,,,,5,5,5,10,19,7
@@ -6918,7 +6918,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Rosario-La Union HubMFM Pulilan,Rosario-La Union Hub,MFM Pulilan,GMA,NOL,GMA NOL,,172,22,22,25,43,86,31,,172,,,,,,,,22,22,25,43,86,31
 1,Bamban Hub[AM] NSS Card Fulfillment,Bamban Hub,[AM] NSS Card Fulfillment,GMA,SOL,GMA SOL,,143,18,18,20,36,72,26,,143,,,,,,,,18,18,20,36,72,26
 1,[AM] NSS Card FulfillmentSOC 6 Parking,[AM] NSS Card Fulfillment,SOC 6 Parking,GMA,NOL,GMA NOL,,71,9,9,10,18,36,13,,71,2,2,2,2,3,2,,11,11,12,20,39,15
-1,San Roque-Tarlac HubMatatalaib-Tarlac Hub,San Roque-Tarlac Hub,Matatalaib-Tarlac Hub,LUZ,NOL,FAR NOL,,3,0,0,0,1,2,1,,3,,,,,,,,0,0,0,1,2,1
+1,San Roque-Tarlac HubMatatalaib-Tarlac Hub,San Roque-Tarlac Hub,Matatalaib-Tarlac Hub,LUZ,NOL,FAR NOL,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
 1,MFM Guiguinto[AM] NSS Card Fulfillment,MFM Guiguinto,[AM] NSS Card Fulfillment,GMA,SOL,GMA SOL,,85,11,11,12,21,43,15,,85,,,,,,,,11,11,12,21,43,15
 1,Sirang Lupa HubSan Isidro Hub,Sirang Lupa Hub,San Isidro Hub,GMA,SOL,GMA SOL,,6,1,1,1,2,3,1,,6,,,,,,,,1,1,1,2,3,1
 1,MFM ValenzuelaSOC 8 Parking,MFM Valenzuela,SOC 8 Parking,GMA,SOL,GMA SOL,,62,8,8,9,16,31,11,,62,2,2,2,2,3,2,,10,10,11,18,34,13
@@ -6927,8 +6927,8 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,PHLAG8MFM Laguna,PHLAG8,MFM Laguna,GMA,SOL,GMA SOL,,5,1,1,1,1,3,1,,5,,,,,,,,1,1,1,1,3,1
 1,SOC 9 ParkingPampanga Hub,SOC 9 Parking,Pampanga Hub,LUZ,NOL,FAR NOL,,59,7,7,8,15,30,11,,59,2,2,2,2,3,2,,9,9,10,17,33,13
 1,Pampanga HubSOC 9 Parking,Pampanga Hub,SOC 9 Parking,GMA,NOL,GMA NOL,,59,7,7,8,15,30,11,,59,2,2,2,2,3,2,,9,9,10,17,33,13
-1,PHLAG8MFM Cabuyao,PHLAG8,MFM Cabuyao,GMA,SOL,GMA SOL,,2,0,0,0,1,1,0,,2,,,,,,,,0,0,0,1,1,0
-1,Matatalaib-Tarlac HubSan Roque-Tarlac Hub,Matatalaib-Tarlac Hub,San Roque-Tarlac Hub,LUZ,NOL,FAR NOL,,3,0,0,0,1,2,1,,3,,,,,,,,0,0,0,1,2,1
+1,PHLAG8MFM Cabuyao,PHLAG8,MFM Cabuyao,GMA,SOL,GMA SOL,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
+1,Matatalaib-Tarlac HubSan Roque-Tarlac Hub,Matatalaib-Tarlac Hub,San Roque-Tarlac Hub,LUZ,NOL,FAR NOL,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
 1,San Roque-Tarlac HubTarlac Hub,San Roque-Tarlac Hub,Tarlac Hub,LUZ,NOL,FAR NOL,,7,1,1,1,2,4,1,,7,,,,,,,,1,1,1,2,4,1
 1,SOC 9 ParkingBayambang Hub,SOC 9 Parking,Bayambang Hub,LUZ,NOL,FAR NOL,,169,21,21,24,42,85,31,,169,2,2,2,2,3,2,,23,23,26,44,88,33
 1,SOC 5 ParkingSPX WH PHLAG11,SOC 5 Parking,SPX WH PHLAG11,GMA,SOL,GMA SOL,,15,2,2,2,4,8,3,,15,2,2,2,2,3,2,,4,4,4,6,11,5
@@ -6938,9 +6938,9 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 5 ParkingSPX WH PHLAG13,SOC 5 Parking,SPX WH PHLAG13,GMA,SOL,GMA SOL,,4,1,1,1,1,2,1,,4,2,2,2,2,3,2,,3,3,3,3,5,3
 1,SPX WH PHLAG13MFM Laguna,SPX WH PHLAG13,MFM Laguna,GMA,SOL,GMA SOL,,8,1,1,1,2,4,1,,8,,,,,,,,1,1,1,2,4,1
 1,SOC 5 ParkingSPX WH PHLAG7,SOC 5 Parking,SPX WH PHLAG7,GMA,SOL,GMA SOL,,21,3,3,3,5,11,4,,21,2,2,2,2,3,2,,5,5,5,7,14,6
-1,SPX WH PHLAG7MFM Laguna,SPX WH PHLAG7,MFM Laguna,GMA,SOL,GMA SOL,,2,0,0,0,1,1,0,,2,,,,,,,,0,0,0,1,1,0
+1,SPX WH PHLAG7MFM Laguna,SPX WH PHLAG7,MFM Laguna,GMA,SOL,GMA SOL,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
 1,SOC 5 ParkingSPX WH PHLAG9,SOC 5 Parking,SPX WH PHLAG9,GMA,SOL,GMA SOL,,4,1,1,1,1,2,1,,4,2,2,2,2,3,2,,3,3,3,3,5,3
-1,SPX WH PHLAG9MFM Laguna,SPX WH PHLAG9,MFM Laguna,GMA,SOL,GMA SOL,,3,0,0,0,1,2,1,,3,,,,,,,,0,0,0,1,2,1
+1,SPX WH PHLAG9MFM Laguna,SPX WH PHLAG9,MFM Laguna,GMA,SOL,GMA SOL,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
 1,SOC 5 ParkingSPX WH PHLAG12,SOC 5 Parking,SPX WH PHLAG12,GMA,SOL,GMA SOL,,23,3,3,3,6,12,4,,23,2,2,2,2,3,2,,5,5,5,8,15,6
 1,SPX WH PHLAG12MFM Laguna,SPX WH PHLAG12,MFM Laguna,GMA,SOL,GMA SOL,,19,2,2,3,5,10,3,,19,,,,,,,,2,2,3,5,10,3
 1,SOC 6PHL,SOC 6,PHL,GMA,SOL,GMA SOL,,79,10,10,11,20,40,14,,79,2,2,2,2,3,2,,12,12,13,22,43,16
@@ -6959,7 +6959,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 8 ParkingPasig-Rosario Hub,SOC 8 Parking,Pasig-Rosario Hub,MM,NCR,MM,,50,6,6,7,13,25,9,,50,2,2,2,2,3,2,,8,8,9,15,28,11
 1,MFM PulilanMFM North Caloocan,MFM Pulilan,MFM North Caloocan,MM,NCR,MM,,42,5,5,6,11,21,8,,42,,,,,,,,5,5,6,11,21,8
 1,Bacoor HubDaang Hari Hub,Bacoor Hub,Daang Hari Hub,GMA,SOL,GMA SOL,,8,1,1,1,2,4,1,,8,,,,,,,,1,1,1,2,4,1
-1,Paco HubOP Santa Ana Manila Hub,Paco Hub,OP Santa Ana Manila Hub,MM,NCR,MM,,2,0,0,0,1,1,0,,2,,,,,,,,0,0,0,1,1,0
+1,Paco HubOP Santa Ana Manila Hub,Paco Hub,OP Santa Ana Manila Hub,MM,NCR,MM,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
 1,Pandi-Batia HubMFM Guiguinto,Pandi-Batia Hub,MFM Guiguinto,GMA,NOL,GMA NOL,,12,2,2,2,3,6,2,,12,,,,,,,,2,2,2,3,6,2
 1,Binmaley HubLingayen Hub,Binmaley Hub,Lingayen Hub,LUZ,NOL,FAR NOL,,8,1,1,1,2,4,1,,8,,,,,,,,1,1,1,2,4,1
 1,Loma De Gato Dark StoreSOC 6 Parking,Loma De Gato Dark Store,SOC 6 Parking,GMA,NOL,GMA NOL,,8,1,1,1,2,4,1,,8,2,2,2,2,3,2,,3,3,3,4,7,3
@@ -6970,13 +6970,13 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 5 Parking[AM] NSS Card Fulfillment,SOC 5 Parking,[AM] NSS Card Fulfillment,GMA,SOL,GMA SOL,,6,1,1,1,2,3,1,,6,2,2,2,2,3,2,,3,3,3,4,6,3
 1,[AM] NSS Card FulfillmentMFM Marikina,[AM] NSS Card Fulfillment,MFM Marikina,MM,NCR,MM,,53,7,7,8,13,27,10,,53,,,,,,,,7,7,8,13,27,10
 1,SOC 5 ParkingBaytown Hub,SOC 5 Parking,Baytown Hub,GMA,NCR,MM/GMA,,50,6,6,7,13,25,9,,50,2,2,2,2,3,2,,8,8,9,15,28,11
-1,PHLAG8PHLAG4,PHLAG8,PHLAG4,GMA,SOL,GMA SOL,,3,0,0,0,1,2,1,,3,,,,,,,,0,0,0,1,2,1
-1,PHLAG4MFM Cabuyao,PHLAG4,MFM Cabuyao,GMA,SOL,GMA SOL,,2,0,0,0,1,1,0,,2,,,,,,,,0,0,0,1,1,0
+1,PHLAG8PHLAG4,PHLAG8,PHLAG4,GMA,SOL,GMA SOL,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
+1,PHLAG4MFM Cabuyao,PHLAG4,MFM Cabuyao,GMA,SOL,GMA SOL,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
 1,PHLAG4SPX WH PHLAG4,PHLAG4,SPX WH PHLAG4,GMA,SOL,GMA SOL,,0,0,0,0,0,0,0,,0,,,,,,,,0,0,0,0,0,0
-1,SPX WH PHLAG4MFM Cabuyao,SPX WH PHLAG4,MFM Cabuyao,GMA,SOL,GMA SOL,,2,0,0,0,1,1,0,,2,,,,,,,,0,0,0,1,1,0
+1,SPX WH PHLAG4MFM Cabuyao,SPX WH PHLAG4,MFM Cabuyao,GMA,SOL,GMA SOL,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
 1,SOC 5 ParkingSPX WH PHLAG4,SOC 5 Parking,SPX WH PHLAG4,GMA,SOL,GMA SOL,,5,1,1,1,1,3,1,,5,2,2,2,2,3,2,,3,3,3,3,6,3
 1,OP Magallanes Cavite HubSOC 8,OP Magallanes Cavite Hub,SOC 8,GMA,SOL,GMA SOL,,55,7,7,8,14,28,10,,55,2,2,2,2,3,2,,9,9,10,16,31,12
-1,Novaliches HubMFM North Caloocan,Novaliches Hub,MFM North Caloocan,MM,NCR,MM,,2,0,0,0,1,1,0,,2,,,,,,,,0,0,0,1,1,0
+1,Novaliches HubMFM North Caloocan,Novaliches Hub,MFM North Caloocan,MM,NCR,MM,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
 1,Magalang HubMFM Pulilan,Magalang Hub,MFM Pulilan,GMA,NOL,GMA NOL,,46,6,6,7,12,23,8,,46,,,,,,,,6,6,7,12,23,8
 1,SOC 6 ParkingMFM Laguna,SOC 6 Parking,MFM Laguna,GMA,SOL,GMA SOL,,72,9,9,10,18,36,13,,72,2,2,2,2,3,2,,11,11,12,20,39,15
 1,Guiguinto HubMalolos Hub,Guiguinto Hub,Malolos Hub,GMA,NOL,GMA NOL,,6,1,1,1,2,3,1,,6,,,,,,,,1,1,1,2,3,1
@@ -7033,7 +7033,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 6 ParkingNovaliches Hub,SOC 6 Parking,Novaliches Hub,MM,NCR,MM,,14,2,2,2,4,7,3,,14,2,2,2,2,3,2,,4,4,4,6,10,5
 1,Villasis HubAlcala Hub,Villasis Hub,Alcala Hub,LUZ,NOL,FAR NOL,,14,2,2,2,4,7,3,,14,,,,,,,,2,2,2,4,7,3
 1,MFM GuiguintoMFM Plaridel,MFM Guiguinto,MFM Plaridel,GMA,NOL,GMA NOL,,10,1,1,1,3,5,2,,10,,,,,,,,1,1,1,3,5,2
-1,Binangonan HubDarangan Hub,Binangonan Hub,Darangan Hub,GMA,SOL,GMA SOL,,3,0,0,0,1,2,1,,3,,,,,,,,0,0,0,1,2,1
+1,Binangonan HubDarangan Hub,Binangonan Hub,Darangan Hub,GMA,SOL,GMA SOL,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
 1,IM-WarehouseBayan-San Pedro Hub,IM-Warehouse,Bayan-San Pedro Hub,GMA,SOL,GMA SOL,,24,3,3,3,6,12,4,,24,,,,,,,,3,3,3,6,12,4
 1,Tayabas HubPagbilao Hub,Tayabas Hub,Pagbilao Hub,LUZ,SOL,FAR SOL,,18,2,2,3,5,9,3,,18,,,,,,,,2,2,3,5,9,3
 1,OP Canlubang Laguna HubSOC 8 Parking,OP Canlubang Laguna Hub,SOC 8 Parking,GMA,SOL,GMA SOL,,4,1,1,1,1,2,1,,4,2,2,2,2,3,2,,3,3,3,3,5,3
@@ -7104,6 +7104,26 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Jaen HubSOC 9 Parking,Jaen Hub,SOC 9 Parking,GMA,NOL,GMA NOL,,60,8,8,9,15,30,11,,60,2,2,2,2,3,2,,10,10,11,17,33,13
 1,OP Lemery Batangas HubSOC 8,OP Lemery Batangas Hub,SOC 8,GMA,SOL,GMA SOL,,69,9,9,10,17,35,13,,69,2,2,2,2,3,2,,11,11,12,19,38,15
 1,Dagupan HubBinmaley Hub,Dagupan Hub,Binmaley Hub,LUZ,NOL,FAR NOL,,8,1,1,1,2,4,1,,8,,,,,,,,1,1,1,2,4,1
+1,FTI HubSOC 11,FTI Hub,SOC 11,GMA,SOL,GMA SOL,,39,5,5,6,10,20,7,,39,2,2,2,2,3,2,,7,7,8,12,23,9
+1,Taytay HubTaytay Dark Store,Taytay Hub,Taytay Dark Store,GMA,NCR,MM/GMA,,0,0,0,0,0,0,0,,0,,,,,,,,0,0,0,0,0,0
+1,Tandang Sora Dark StoreSOC 6,Tandang Sora Dark Store,SOC 6,GMA,NOL,GMA NOL,,17,2,2,2,4,9,3,,17,2,2,2,2,3,2,,4,4,4,6,12,5
+1,Camanava Dark StoreSOC 6,Camanava Dark Store,SOC 6,GMA,NOL,GMA NOL,,16,2,2,2,4,8,3,,16,2,2,2,2,3,2,,4,4,4,6,11,5
+1,Tanay HubTanay Dark Store,Tanay Hub,Tanay Dark Store,GMA,SOL,GMA SOL,,0,0,0,0,0,0,0,,0,,,,,,,,0,0,0,0,0,0
+1,IM-WarehouseAlbay DC,IM-Warehouse,Albay DC,LUZ,SOL,FAR SOL,,427,53,53,61,107,214,78,,427,,,,,,,,53,53,61,107,214,78
+1,Ruhale HubSOC 11,Ruhale Hub,SOC 11,GMA,SOL,GMA SOL,,42,5,5,6,11,21,8,,42,2,2,2,2,3,2,,7,7,8,13,24,10
+1,Binangonan Dark StoreSOC 5,Binangonan Dark Store,SOC 5,GMA,SOL,GMA SOL,,57,7,7,8,14,29,10,,57,2,2,2,2,3,2,,9,9,10,16,32,12
+1,Camanava HubCamanava Dark Store,Camanava Hub,Camanava Dark Store,MM,NCR,MM,,0,0,0,0,0,0,0,,0,,,,,,,,0,0,0,0,0,0
+1,SOC 11OP Landayan San Pedro Hub,SOC 11,OP Landayan San Pedro Hub,GMA,SOL,GMA SOL,,22,3,3,3,6,11,4,,22,2,2,2,2,3,2,,5,5,5,8,14,6
+1,Taytay Dark StoreHighway 2000 Hub,Taytay Dark Store,Highway 2000 Hub,GMA,SOL,GMA SOL,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
+1,Binangonan HubBinangonan Dark Store,Binangonan Hub,Binangonan Dark Store,GMA,SOL,GMA SOL,,0,0,0,0,0,0,0,,0,,,,,,,,0,0,0,0,0,0
+1,Balibago Dark StoreSOC 11,Balibago Dark Store,SOC 11,GMA,SOL,GMA SOL,,13,2,2,2,3,7,2,,13,2,2,2,2,3,2,,4,4,4,5,10,4
+1,Villasis HubMalasiqui Hub,Villasis Hub,Malasiqui Hub,LUZ,NOL,FAR NOL,,13,2,2,2,3,7,2,,13,,,,,,,,2,2,2,3,7,2
+1,Tanay Dark StoreOP Pililla Rizal Hub,Tanay Dark Store,OP Pililla Rizal Hub,GMA,NCR,MM/GMA,,13,2,2,2,3,7,2,,13,,,,,,,,2,2,2,3,7,2
+1,PHL-MTOSOC 5,PHL-MTO,SOC 5,GMA,SOL,GMA SOL,,3,0,0,0,1,2,1,,3,2,2,2,2,3,2,,2,2,2,3,5,3
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
@@ -7273,7 +7293,6 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Baco HubPuerto Galera Hub,Baco Hub,Puerto Galera Hub,LUZ,SOL,FAR SOL,,37,5,5,5,9,19,7,,37,,,,,,,,5,5,5,9,19,7
 1,Puerto Galera HubBaco Hub,Puerto Galera Hub,Baco Hub,LUZ,SOL,FAR SOL,,37,5,5,5,9,19,7,,37,,,,,,,,5,5,5,9,19,7
 1,Baco HubCalapan Hub,Baco Hub,Calapan Hub,LUZ,SOL,FAR SOL,,6,1,1,1,2,3,1,,6,,,,,,,,1,1,1,2,3,1
-1,San Roque HubMagsaysay Hub,San Roque Hub,Magsaysay Hub,LUZ,SOL,FAR SOL,,0,0,0,0,0,0,0,,0,,,,,,,,0,0,0,0,0,0
 1,Magsaysay HubSOC 5 Parking,Magsaysay Hub,SOC 5 Parking,GMA,SOL,GMA SOL,,301,38,38,43,75,151,55,,301,2,2,2,2,3,2,,40,40,45,77,154,57
 1, Cabatuan HubSOC 9 Parking, Cabatuan Hub,SOC 9 Parking,GMA,NOL,GMA NOL,,18,2,2,3,5,9,3,,18,2,2,2,2,3,2,,4,4,5,7,12,5
 1,Oriental Mindoro-Roxas HubSOC 5 Parking,Oriental Mindoro-Roxas Hub,SOC 5 Parking,GMA,SOL,GMA SOL,,10,1,1,1,3,5,2,,10,2,2,2,2,3,2,,3,3,3,5,8,4
@@ -7284,17 +7303,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Romblon HubMFM Laguna,Romblon Hub,MFM Laguna,GMA,SOL,GMA SOL,,277,35,35,40,69,139,50,,277,,,,,,,,35,35,40,69,139,50
 1,Gasan HubMFM Laguna,Gasan Hub,MFM Laguna,GMA,SOL,GMA SOL,,174,22,22,25,44,87,32,,174,,,,,,,,22,22,25,44,87,32
 1,SOC 11Canumay East Hub,SOC 11,Canumay East Hub,MM,NCR,MM,,670,84,84,96,168,335,122,,670,2,2,2,2,3,2,,86,86,98,170,338,124
-1,SOC 11Camanava Hub,SOC 11,Camanava Hub,MM,NCR,MM,,,0,0,0,0,0,0,,,2,2,2,2,3,2,,2,2,2,2,3,2
-1,SOC 11Northwest Caloocan Hub,SOC 11,Northwest Caloocan Hub,MM,NCR,MM,,#N/A (Did not find value 'SOC 11Northwest Caloocan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Northwest Caloocan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Northwest Caloocan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Northwest Caloocan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Northwest Caloocan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Northwest Caloocan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Northwest Caloocan Hub' in XLOOKUP evaluation.),,#N/A (Did not find value 'SOC 11Northwest Caloocan Hub' in XLOOKUP evaluation.),2,2,2,2,3,2,,#N/A (Did not find value 'SOC 11Northwest Caloocan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Northwest Caloocan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Northwest Caloocan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Northwest Caloocan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Northwest Caloocan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Northwest Caloocan Hub' in XLOOKUP evaluation.)
-1,SOC 11Bolinao Hub,SOC 11,Bolinao Hub,LUZ,NOL,FAR NOL,,#N/A (Did not find value 'SOC 11Bolinao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Bolinao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Bolinao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Bolinao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Bolinao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Bolinao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Bolinao Hub' in XLOOKUP evaluation.),,#N/A (Did not find value 'SOC 11Bolinao Hub' in XLOOKUP evaluation.),2,2,2,2,3,2,,#N/A (Did not find value 'SOC 11Bolinao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Bolinao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Bolinao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Bolinao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Bolinao Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11Bolinao Hub' in XLOOKUP evaluation.)
-1,SOC 11OP Batasan Hub,SOC 11,OP Batasan Hub,MM,NCR,MM,,#N/A (Did not find value 'SOC 11OP Batasan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11OP Batasan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11OP Batasan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11OP Batasan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11OP Batasan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11OP Batasan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11OP Batasan Hub' in XLOOKUP evaluation.),,#N/A (Did not find value 'SOC 11OP Batasan Hub' in XLOOKUP evaluation.),2,2,2,2,3,2,,#N/A (Did not find value 'SOC 11OP Batasan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11OP Batasan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11OP Batasan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11OP Batasan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11OP Batasan Hub' in XLOOKUP evaluation.),#N/A (Did not find value 'SOC 11OP Batasan Hub' in XLOOKUP evaluation.)
-1,SOC 11Payatas B Hub,SOC 11,Payatas B Hub,MM,NCR,MM,,,0,0,0,0,0,0,,,2,2,2,2,3,2,,2,2,2,2,3,2
-1,SOC 11OP Tala Caloocan Hub,SOC 11,OP Tala Caloocan Hub,MM,NCR,MM,,,0,0,0,0,0,0,,,2,2,2,2,3,2,,2,2,2,2,3,2
-1,SOC 11OP Norzagaray Bulacan Hub,SOC 11,OP Norzagaray Bulacan Hub,GMA,NOL,GMA NOL,,,0,0,0,0,0,0,,,2,2,2,2,3,2,,2,2,2,2,3,2
-1,SOC 11San Matias Hub,SOC 11,San Matias Hub,LUZ,NOL,FAR NOL,,,0,0,0,0,0,0,,,2,2,2,2,3,2,,2,2,2,2,3,2
 1,SOC 5Balubad Hub,SOC 5,Balubad Hub,LUZ,SOL,FAR SOL,,126,16,16,18,32,63,23,,126,2,2,2,2,3,2,,18,18,20,34,66,25
-1,Bansud HubBongabon Hub,Bansud Hub,Bongabon Hub,LUZ,NOL,FAR NOL,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-1,Bongabon HubOriental Mindoro-Roxas Hub,Bongabon Hub,Oriental Mindoro-Roxas Hub,LUZ,SOL,FAR SOL,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 1,SOC 5Bongabong Hub,SOC 5,Bongabong Hub,LUZ,SOL,FAR SOL,,207,26,26,30,52,104,38,,207,2,2,2,2,3,2,,28,28,32,54,107,40
 1,Bulalacao HubBongabong Hub,Bulalacao Hub,Bongabong Hub,LUZ,SOL,FAR SOL,,65,8,8,9,16,33,12,,65,,,,,,,,8,8,9,16,33,12
 1,SOC 8Aklan DC,SOC 8,Aklan DC,VIS,VIS,VIS,,366,46,46,52,92,183,67,,366,2,2,2,2,3,2,,48,48,54,94,186,69
