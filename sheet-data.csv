@@ -7123,9 +7123,9 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Camanava Dark StoreSOC 6 Parking,Camanava Dark Store,SOC 6 Parking,GMA,NOL,GMA NOL,,15,2,2,2,4,8,3,,15,2,2,2,2,3,2,,4,4,4,6,11,5
 1,Bay HubBay Dark Store,Bay Hub,Bay Dark Store,GMA,SOL,GMA SOL,,0,0,0,0,0,0,0,,0,,,,,,,,0,0,0,0,0,0
 1,Bay Dark StoreSOC 5 Parking,Bay Dark Store,SOC 5 Parking,GMA,SOL,GMA SOL,,18,2,2,3,5,9,3,,18,2,2,2,2,3,2,,4,4,5,7,12,5
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,IM-WarehouseJaboneros Hub,IM-Warehouse,Jaboneros Hub,MM,NCR,MM,,52,7,7,7,13,26,9,,52,,,,,,,,7,7,7,13,26,9
+1,Binangonan Dark StoreSOC 5 Parking,Binangonan Dark Store,SOC 5 Parking,GMA,SOL,GMA SOL,,59,7,7,8,15,30,11,,59,2,2,2,2,3,2,,9,9,10,17,33,13
+1,Lingayen HubUrdaneta Hub,Lingayen Hub,Urdaneta Hub,LUZ,NOL,FAR NOL,,44,6,6,6,11,22,8,,44,,,,,,,,6,6,6,11,22,8
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
