@@ -7127,9 +7127,9 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Binangonan Dark StoreSOC 5 Parking,Binangonan Dark Store,SOC 5 Parking,GMA,SOL,GMA SOL,,59,7,7,8,15,30,11,,59,2,2,2,2,3,2,,9,9,10,17,33,13
 1,Lingayen HubUrdaneta Hub,Lingayen Hub,Urdaneta Hub,LUZ,NOL,FAR NOL,,44,6,6,6,11,22,8,,44,,,,,,,,6,6,6,11,22,8
 1,MFM MarikinaIM-Warehouse,MFM Marikina,IM-Warehouse,GMA,SOL,GMA SOL,,56,7,7,8,14,28,10,,56,,,,,,,,7,7,8,14,28,10
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,MFM PulilanCache WH 1,MFM Pulilan,Cache WH 1,GMA,SOL,GMA SOL,,92,12,12,13,23,46,17,,92,,,,,,,,12,12,13,23,46,17
+1,Cache WH 1SOC 9 Parking,Cache WH 1,SOC 9 Parking,GMA,NOL,GMA NOL,,90,11,11,13,23,45,16,,90,2,2,2,2,3,2,,13,13,15,25,48,18
+1,OP Batasan HubPayatas B Hub,OP Batasan Hub,Payatas B Hub,MM,NCR,MM,,8,1,1,1,2,4,1,,8,,,,,,,,1,1,1,2,4,1
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
