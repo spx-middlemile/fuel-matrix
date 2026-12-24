@@ -7126,7 +7126,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,IM-WarehouseJaboneros Hub,IM-Warehouse,Jaboneros Hub,MM,NCR,MM,,52,7,7,7,13,26,9,,52,,,,,,,,7,7,7,13,26,9
 1,Binangonan Dark StoreSOC 5 Parking,Binangonan Dark Store,SOC 5 Parking,GMA,SOL,GMA SOL,,59,7,7,8,15,30,11,,59,2,2,2,2,3,2,,9,9,10,17,33,13
 1,Lingayen HubUrdaneta Hub,Lingayen Hub,Urdaneta Hub,LUZ,NOL,FAR NOL,,44,6,6,6,11,22,8,,44,,,,,,,,6,6,6,11,22,8
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,MFM MarikinaIM-Warehouse,MFM Marikina,IM-Warehouse,GMA,SOL,GMA SOL,,56,7,7,8,14,28,10,,56,,,,,,,,7,7,8,14,28,10
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
