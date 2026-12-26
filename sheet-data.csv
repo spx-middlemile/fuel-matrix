@@ -7144,7 +7144,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 5 ParkingMamatid-Cabuyao Hub,SOC 5 Parking,Mamatid-Cabuyao Hub,GMA,SOL,GMA SOL,,4,1,1,1,1,2,1,,4,2,2,2,2,3,2,,3,3,3,3,5,3
 1,SOC 5 ParkingMarket-Santa Rosa Hub,SOC 5 Parking,Market-Santa Rosa Hub,GMA,SOL,GMA SOL,,17,2,2,2,4,9,3,,17,2,2,2,2,3,2,,4,4,4,6,12,5
 1,SOC 8 ParkingAlmanza Uno Hub,SOC 8 Parking,Almanza Uno Hub,MM,NCR,MM,,29,4,4,4,7,15,5,,29,2,2,2,2,3,2,,6,6,6,9,18,7
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Angeles-Santo Rosario HubAngeles Hub,Angeles-Santo Rosario Hub,Angeles Hub,LUZ,NOL,FAR NOL,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
