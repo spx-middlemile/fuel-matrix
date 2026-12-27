@@ -7151,7 +7151,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 9Ibabao-Bana Hub,SOC 9,Ibabao-Bana Hub,LUZ,NOL,FAR NOL,,71,9,9,10,18,36,13,,71,2,2,2,2,3,2,,11,11,12,20,39,15
 1,Zambales HubMasinloc Hub,Zambales Hub,Masinloc Hub,LUZ,NOL,FAR NOL,,112,14,14,16,28,56,20,,112,,,,,,,,14,14,16,28,56,20
 1,Bayambang HubPangasinan-San Carlos Hub,Bayambang Hub,Pangasinan-San Carlos Hub,LUZ,NOL,FAR NOL,,17,2,2,2,4,9,3,,17,,,,,,,,2,2,2,4,9,3
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,SOC 8San Pascual-Batangas Hub,SOC 8,San Pascual-Batangas Hub,LUZ,SOL,FAR SOL,,62,8,8,9,16,31,11,,62,2,2,2,2,3,2,,10,10,11,18,34,13
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
