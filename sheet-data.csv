@@ -7148,8 +7148,8 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Del Monte Ave HubSecond Avenue Hub,Del Monte Ave Hub,Second Avenue Hub,MM,NCR,MM,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
 1,SOC 9 ParkingLubao Hub,SOC 9 Parking,Lubao Hub,LUZ,NOL,FAR NOL,,64,8,8,9,16,32,12,,64,2,2,2,2,3,2,,10,10,11,18,35,14
 1,Lubao HubSOC 9 Parking,Lubao Hub,SOC 9 Parking,GMA,NOL,GMA NOL,,64,8,8,9,16,32,12,,64,2,2,2,2,3,2,,10,10,11,18,35,14
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,SOC 9Ibabao-Bana Hub,SOC 9,Ibabao-Bana Hub,LUZ,NOL,FAR NOL,,71,9,9,10,18,36,13,,71,2,2,2,2,3,2,,11,11,12,20,39,15
+1,Zambales HubMasinloc Hub,Zambales Hub,Masinloc Hub,LUZ,NOL,FAR NOL,,112,14,14,16,28,56,20,,112,,,,,,,,14,14,16,28,56,20
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
