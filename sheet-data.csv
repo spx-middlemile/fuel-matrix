@@ -7152,11 +7152,16 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Zambales HubMasinloc Hub,Zambales Hub,Masinloc Hub,LUZ,NOL,FAR NOL,,112,14,14,16,28,56,20,,112,,,,,,,,14,14,16,28,56,20
 1,Bayambang HubPangasinan-San Carlos Hub,Bayambang Hub,Pangasinan-San Carlos Hub,LUZ,NOL,FAR NOL,,17,2,2,2,4,9,3,,17,,,,,,,,2,2,2,4,9,3
 1,SOC 8San Pascual-Batangas Hub,SOC 8,San Pascual-Batangas Hub,LUZ,SOL,FAR SOL,,62,8,8,9,16,31,11,,62,2,2,2,2,3,2,,10,10,11,18,34,13
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Marilao-Abangan HubSanta Maria-Mahabang Parang Hub,Marilao-Abangan Hub,Santa Maria-Mahabang Parang Hub,GMA,NOL,GMA NOL,,8,1,1,1,2,4,1,,8,,,,,,,,1,1,1,2,4,1
+1,Panay HubMFM Marikina,Panay Hub,MFM Marikina,MM,NCR,MM,,9,1,1,1,2,5,2,,9,,,,,,,,1,1,1,2,5,2
+1,Cabanatuan-Lourdes HubIbabao-Bana Hub,Cabanatuan-Lourdes Hub,Ibabao-Bana Hub,LUZ,NOL,FAR NOL,,15,2,2,2,4,8,3,,15,,,,,,,,2,2,2,4,8,3
+1,Meycauayan HubBocaue Hub,Meycauayan Hub,Bocaue Hub,GMA,NOL,GMA NOL,,10,1,1,1,3,5,2,,10,,,,,,,,1,1,1,3,5,2
+1,Baliuag HubSan Miguel Hub,Baliuag Hub,San Miguel Hub,GMA,NOL,GMA NOL,,32,4,4,5,8,16,6,,32,,,,,,,,4,4,5,8,16,6
+1,Tarlac HubPaniqui Hub,Tarlac Hub,Paniqui Hub,LUZ,NOL,FAR NOL,,25,3,3,4,6,13,5,,25,,,,,,,,3,3,4,6,13,5
+1,Pulilan-Santa Peregrina HubBaliuag Hub,Pulilan-Santa Peregrina Hub,Baliuag Hub,GMA,NOL,GMA NOL,,8,1,1,1,2,4,1,,8,,,,,,,,1,1,1,2,4,1
+1,Zambales HubGordon Heights Hub,Zambales Hub,Gordon Heights Hub,LUZ,NOL,FAR NOL,,3,0,0,0,1,2,1,,3,,,,,,,,0,0,0,1,2,1
+1,Palayan NE HubSan Luis Hub,Palayan NE Hub,San Luis Hub,LUZ,NOL,FAR NOL,,91,11,11,13,23,46,17,,91,,,,,,,,11,11,13,23,46,17
+1,Magalang HubLa Paz-Tarlac Hub,Magalang Hub,La Paz-Tarlac Hub,LUZ,NOL,FAR NOL,,42,5,5,6,11,21,8,,42,,,,,,,,5,5,6,11,21,8
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
