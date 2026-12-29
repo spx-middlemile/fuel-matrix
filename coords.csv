@@ -1377,6 +1377,7 @@ OP Luna La Union Hub,NOL,O-444-PGN-opr-,LM Node,LUZ,"15 Nera St, Alcala (Pob.), 
 OP Lutayan Sultan Kudarat Hub,MIN,X-107-KOR-TNT-opr-,LM Node,MIN,"Brgy. Tamnag, Lutayan, Sultan Kudarat",4819,4819,,6.586413,124.886681,
 OP Luuk Sulu Hub,MIN,AA-690-ZRC-opr-LUK-opr-,LM Node,MIN,"Tubig-Puti (Pob.) National Highway, Luuk, Bangsamoro Autonomous Region in Muslim Mindanao 7404, Philippines",5050,5050,,5.969745,121.313293,
 OP Maasin City Southern Leyte Hub,VIS,G-166-HIL-opr-,LM Node,VIS,"4RMP+GC6 Maasin City, Southern Leyte",3280,3280,,10.13379,124.836024,
+OP Mabalacat Pampanga Hub,NOL,B-305-DAU-MBT-opr-,LM Node,LUZ,"WG Building, Lot 3 Block 30, Mac Arthur Highway Dolores, Mabalacat, Pampanga",6834,6834,,15.238,120.568907,
 OP Mabinay Negros Oriental Hub,VIS,D-086-KAB-MBY-opr-,LM Node,VIS,"PWGH+93V Mabinay, Negros Oriental",3162,3162,,9.725994,122.927679,
 OP Mabini Batangas Hub,SOL,C-724-SOC-opr-,LM Node,LUZ,"R & M Building, Anilao Proper Mabini  Batangas",3159,3159,,13.760744,120.92793,NEAR SOL
 OP Mabini Pangasinan Hub,NOL,O-444-PGN-MBN-opr-,LM Node,LUZ,"Purok 1, Brgy Calzada, Mabini Pangasinan",4901,4901,,16.072369,119.935773,
@@ -1469,7 +1470,7 @@ OP Placer Masbate Hub,SOL,C-435-TBO-opr-,LM Node,LUZ,"Brgy. Poblacion, Placer, M
 OP Plaridel Misamis Occidental Hub,MIN,S-223-ORQ-PAE-opr-,LM Node,MIN,"JP86+VG6, Orbita, Plaridel, Misamis Occidental",5428,5428,,8.617,123.711,
 OP Poblacion Lanao Del Norte Hub,MIN,S-572-TNB-TBD-opr-,LM Node,MIN,"2QVR+VJP Tubod, Lanao del Norte",6215,6215,,8.0447,123.791579,
 OP Poblacion Taytay Palawan Hub,SOL,R-644-RPP-TYY-opr-,LM Node,LUZ,"Sitio Montevista Brgy. Poblacion Taytay,Palawan",5138,5138,,10.815612,119.498491,
-OP Pogo Pangasinan Hub,NOL,O-444-PGN-MLD-opr-,LM Node,LUZ,"131 national highway brgy POGO, mangaldan pangasinan",6826,6826,,16.094104,120.392688,
+OP Pogo Pangasinan Hub,NOL,AE-226-MLD-MLD-opr-,LM Node,LUZ,"131 national highway brgy POGO, mangaldan pangasinan",6826,6826,,16.094104,120.392688,
 OP Polillo Quezon Hub,SOL,C-447-RAL-opr-,LM Node,LUZ,"Mh del pilar street, Poblacion polillo quezon",4638,4638,,14.719206,121.938934,
 OP Poro Cebu Hub,VIS,F-083-DAN-opr-,LM Node,VIS,"Teguis Poro, Camotes Cebu",4856,4856,,10.643329,124.402641,
 OP Port Area Metro Manila Hub,NCR,AD-723-SOC-TDO-opr-,LM Node,MM,"131 Malaya St. San Rafael Village Barangay 126 Tondo, Manila",4562,4562,,14.634315,120.963902,MM
