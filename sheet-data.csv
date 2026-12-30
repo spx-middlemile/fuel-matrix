@@ -5139,7 +5139,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Burgos HubSOC 4 Parking,Burgos Hub,SOC 4 Parking,GMA,NOL,GMA NOL,,45,6,6,6,11,23,8,,45,2,2,2,2,3,2,,8,8,8,13,26,10
 1,SOC 8 ParkingBagumbayan Hub,SOC 8 Parking,Bagumbayan Hub,MM,NCR,MM,,34,4,4,5,9,17,6,,34,2,2,2,2,3,2,,6,6,7,11,20,8
 1,Baltao HubSOC 4 Parking,Baltao Hub,SOC 4 Parking,GMA,NOL,GMA NOL,,49,6,6,7,12,25,9,,49,2,2,2,2,3,2,,8,8,9,14,28,11
-1,Taliba HubSOC 6 Parking,Taliba Hub,SOC 6 Parking,GMA,NOL,GMA NOL,,23,3,3,3,6,12,4,,23,2,2,2,2,3,2,,5,5,5,8,15,6
+1,Taliba HubSOC 6 Parking,Taliba Hub,SOC 6 Parking,GMA,NOL,GMA NOL,,24,3,3,3,6,12,4,,24,2,2,2,2,3,2,,5,5,5,8,15,6
 1,Imus HubIM-Warehouse,Imus Hub,IM-Warehouse,GMA,SOL,GMA SOL,,36,5,5,5,9,18,7,,36,,,,,,,,5,5,5,9,18,7
 1,SOC 8 ParkingRodriguez Hub,SOC 8 Parking,Rodriguez Hub,GMA,NCR,MM/GMA,,71,9,9,10,18,36,13,,71,2,2,2,2,3,2,,11,11,12,20,39,15
 1,Rodriguez HubSOC 8 Parking,Rodriguez Hub,SOC 8 Parking,GMA,SOL,GMA SOL,,71,9,9,10,18,36,13,,71,2,2,2,2,3,2,,11,11,12,20,39,15
@@ -7173,9 +7173,9 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Dagupan HubUrdaneta Hub,Dagupan Hub,Urdaneta Hub,LUZ,NOL,FAR NOL,,31,4,4,4,8,16,6,,31,,,,,,,,4,4,4,8,16,6
 1,Subic HubMasinloc Hub,Subic Hub,Masinloc Hub,LUZ,NOL,FAR NOL,,96,12,12,14,24,48,17,,96,,,,,,,,12,12,14,24,48,17
 1,Quezon NE HubMunoz NE Hub,Quezon NE Hub,Munoz NE Hub,LUZ,NOL,FAR NOL,,25,3,3,4,6,13,5,,25,,,,,,,,3,3,4,6,13,5
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,SOC 9 ParkingMFM Valenzuela,SOC 9 Parking,MFM Valenzuela,MM,NCR,MM,,33,4,4,5,8,17,6,,33,2,2,2,2,3,2,,6,6,7,10,20,8
+1,SOC 6 ParkingPanay Hub,SOC 6 Parking,Panay Hub,MM,NCR,MM,,21,3,3,3,5,11,4,,21,2,2,2,2,3,2,,5,5,5,7,14,6
+1,SOC 6 ParkingTaliba Hub,SOC 6 Parking,Taliba Hub,MM,NCR,MM,,24,3,3,3,6,12,4,,24,2,2,2,2,3,2,,5,5,5,8,15,6
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
