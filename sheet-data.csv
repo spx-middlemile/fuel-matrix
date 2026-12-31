@@ -7176,11 +7176,11 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 9 ParkingMFM Valenzuela,SOC 9 Parking,MFM Valenzuela,MM,NCR,MM,,33,4,4,5,8,17,6,,33,2,2,2,2,3,2,,6,6,7,10,20,8
 1,SOC 6 ParkingPanay Hub,SOC 6 Parking,Panay Hub,MM,NCR,MM,,21,3,3,3,5,11,4,,21,2,2,2,2,3,2,,5,5,5,7,14,6
 1,SOC 6 ParkingTaliba Hub,SOC 6 Parking,Taliba Hub,MM,NCR,MM,,24,3,3,3,6,12,4,,24,2,2,2,2,3,2,,5,5,5,8,15,6
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Bulacan HubMeycauayan Hub,Bulacan Hub,Meycauayan Hub,GMA,NOL,GMA NOL,,17,2,2,2,4,9,3,,17,,,,,,,,2,2,2,4,9,3
+1,Meycauayan HubMarilao-Abangan Hub,Meycauayan Hub,Marilao-Abangan Hub,GMA,NOL,GMA NOL,,4,1,1,1,1,2,1,,4,,,,,,,,1,1,1,1,2,1
+1,Munoz NE HubJaen Hub,Munoz NE Hub,Jaen Hub,LUZ,NOL,FAR NOL,,51,6,6,7,13,26,9,,51,,,,,,,,6,6,7,13,26,9
+1,Guimba HubCabanatuan-Lourdes Hub,Guimba Hub,Cabanatuan-Lourdes Hub,LUZ,NOL,FAR NOL,,43,5,5,6,11,22,8,,43,,,,,,,,5,5,6,11,22,8
+1,Castillejos HubMorong-Bataan Hub,Castillejos Hub,Morong-Bataan Hub,LUZ,NOL,FAR NOL,,50,6,6,7,13,25,9,,50,,,,,,,,6,6,7,13,25,9
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
