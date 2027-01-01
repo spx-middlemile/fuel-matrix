@@ -6886,7 +6886,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Dinalupihan HubSOC 6 Parking,Dinalupihan Hub,SOC 6 Parking,GMA,NOL,GMA NOL,,86,11,11,12,22,43,16,,86,2,2,2,2,3,2,,13,13,14,24,46,18
 1,SOC 9 ParkingRosario-La Union Hub,SOC 9 Parking,Rosario-La Union Hub,LUZ,NOL,FAR NOL,,189,24,24,27,47,95,34,,189,2,2,2,2,3,2,,26,26,29,49,98,36
 1,SOC 9Dinalupihan Hub,SOC 9,Dinalupihan Hub,LUZ,NOL,FAR NOL,,75,9,9,11,19,38,14,,75,2,2,2,2,3,2,,11,11,13,21,41,16
-1,Dinalupihan HubSOC 9 Parking,Dinalupihan Hub,SOC 9 Parking,GMA,NOL,GMA NOL,,74,9,9,11,19,37,13,,74,2,2,2,2,3,2,,11,11,13,21,40,15
+1,Dinalupihan HubSOC 9 Parking,Dinalupihan Hub,SOC 9 Parking,GMA,NOL,GMA NOL,,77,10,10,11,19,39,14,,77,2,2,2,2,3,2,,12,12,13,21,42,16
 1,Alcala HubVillasis Hub,Alcala Hub,Villasis Hub,LUZ,NOL,FAR NOL,,14,2,2,2,4,7,3,,14,,,,,,,,2,2,2,4,7,3
 1,SOC 6 ParkingPandi-Batia Hub,SOC 6 Parking,Pandi-Batia Hub,GMA,NOL,GMA NOL,,17,2,2,2,4,9,3,,17,2,2,2,2,3,2,,4,4,4,6,12,5
 1,Sta Maria HubMFM North Caloocan,Sta Maria Hub,MFM North Caloocan,MM,NCR,MM,,24,3,3,3,6,12,4,,24,,,,,,,,3,3,3,6,12,4
@@ -7181,8 +7181,8 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Munoz NE HubJaen Hub,Munoz NE Hub,Jaen Hub,LUZ,NOL,FAR NOL,,51,6,6,7,13,26,9,,51,,,,,,,,6,6,7,13,26,9
 1,Guimba HubCabanatuan-Lourdes Hub,Guimba Hub,Cabanatuan-Lourdes Hub,LUZ,NOL,FAR NOL,,43,5,5,6,11,22,8,,43,,,,,,,,5,5,6,11,22,8
 1,Castillejos HubMorong-Bataan Hub,Castillejos Hub,Morong-Bataan Hub,LUZ,NOL,FAR NOL,,50,6,6,7,13,25,9,,50,,,,,,,,6,6,7,13,25,9
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,SOC 9 ParkingDinalupihan Hub,SOC 9 Parking,Dinalupihan Hub,LUZ,NOL,FAR NOL,,77,10,10,11,19,39,14,,77,2,2,2,2,3,2,,12,12,13,21,42,16
+1,Dinalupihan HubIbabao-Bana Hub,Dinalupihan Hub,Ibabao-Bana Hub,LUZ,NOL,FAR NOL,,119,15,15,17,30,60,22,,119,,,,,,,,15,15,17,30,60,22
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
