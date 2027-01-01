@@ -7183,9 +7183,9 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Castillejos HubMorong-Bataan Hub,Castillejos Hub,Morong-Bataan Hub,LUZ,NOL,FAR NOL,,50,6,6,7,13,25,9,,50,,,,,,,,6,6,7,13,25,9
 1,SOC 9 ParkingDinalupihan Hub,SOC 9 Parking,Dinalupihan Hub,LUZ,NOL,FAR NOL,,77,10,10,11,19,39,14,,77,2,2,2,2,3,2,,12,12,13,21,42,16
 1,Dinalupihan HubIbabao-Bana Hub,Dinalupihan Hub,Ibabao-Bana Hub,LUZ,NOL,FAR NOL,,119,15,15,17,30,60,22,,119,,,,,,,,15,15,17,30,60,22
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,OP Port Area Metro Manila HubMFM Pulilan,OP Port Area Metro Manila Hub,MFM Pulilan,GMA,NOL,GMA NOL,,46,6,6,7,12,23,8,,46,,,,,,,,6,6,7,12,23,8
+1, Batangas-Bolbok HubLemery Hub, Batangas-Bolbok Hub,Lemery Hub,LUZ,SOL,FAR SOL,,27,3,3,4,7,14,5,,27,,,,,,,,3,3,4,7,14,5
+1,Jaboneros HubOP Velasquez Metro Manila Hub,Jaboneros Hub,OP Velasquez Metro Manila Hub,MM,NCR,MM,,6,1,1,1,2,3,1,,6,,,,,,,,1,1,1,2,3,1
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
