@@ -7186,8 +7186,8 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,OP Port Area Metro Manila HubMFM Pulilan,OP Port Area Metro Manila Hub,MFM Pulilan,GMA,NOL,GMA NOL,,46,6,6,7,12,23,8,,46,,,,,,,,6,6,7,12,23,8
 1, Batangas-Bolbok HubLemery Hub, Batangas-Bolbok Hub,Lemery Hub,LUZ,SOL,FAR SOL,,27,3,3,4,7,14,5,,27,,,,,,,,3,3,4,7,14,5
 1,Jaboneros HubOP Velasquez Metro Manila Hub,Jaboneros Hub,OP Velasquez Metro Manila Hub,MM,NCR,MM,,6,1,1,1,2,3,1,,6,,,,,,,,1,1,1,2,3,1
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Northwest Caloocan HubNovaliches Hub,Northwest Caloocan Hub,Novaliches Hub,MM,NCR,MM,,6,1,1,1,2,3,1,,6,,,,,,,,1,1,1,2,3,1
+1,Nasugbu HubOP Nasugbu Batangas Hub,Nasugbu Hub,OP Nasugbu Batangas Hub,LUZ,SOL,FAR SOL,,17,2,2,2,4,9,3,,17,,,,,,,,2,2,2,4,9,3
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
