@@ -7188,8 +7188,8 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,Jaboneros HubOP Velasquez Metro Manila Hub,Jaboneros Hub,OP Velasquez Metro Manila Hub,MM,NCR,MM,,6,1,1,1,2,3,1,,6,,,,,,,,1,1,1,2,3,1
 1,Northwest Caloocan HubNovaliches Hub,Northwest Caloocan Hub,Novaliches Hub,MM,NCR,MM,,6,1,1,1,2,3,1,,6,,,,,,,,1,1,1,2,3,1
 1,Nasugbu HubOP Nasugbu Batangas Hub,Nasugbu Hub,OP Nasugbu Batangas Hub,LUZ,SOL,FAR SOL,,17,2,2,2,4,9,3,,17,,,,,,,,2,2,2,4,9,3
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Santa Barbara HubPangasinan-San Carlos Hub,Santa Barbara Hub,Pangasinan-San Carlos Hub,LUZ,NOL,FAR NOL,,15,2,2,2,4,8,3,,15,,,,,,,,2,2,2,4,8,3
+1,Kapangan HubBuguias hub,Kapangan Hub,Buguias hub,LUZ,NOL,FAR NOL,,91,11,11,13,23,46,17,,91,,,,,,,,11,11,13,23,46,17
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
